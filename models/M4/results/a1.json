@@ -1,0 +1,76 @@
+{
+ "cohorts": {
+  "2011-2014": {
+   "n": 53,
+   "events": 53,
+   "withdrawn": 0,
+   "censored": 0,
+   "median_days": 502,
+   "p75_days": 533,
+   "cif_decision_at_days": {
+    "365": 0.0,
+    "730": 0.9622641509433961,
+    "1095": 0.981132075471698,
+    "1461": 0.9999999999999999
+   },
+   "days_to_cif_050": 502
+  },
+  "2015-2018": {
+   "n": 40,
+   "events": 39,
+   "withdrawn": 1,
+   "censored": 0,
+   "median_days": 506,
+   "p75_days": 628,
+   "cif_decision_at_days": {
+    "365": 0.0,
+    "730": 0.8250000000000001,
+    "1095": 0.9000000000000001,
+    "1461": 0.9250000000000002
+   },
+   "days_to_cif_050": 506
+  },
+  "2019-2022": {
+   "n": 50,
+   "events": 49,
+   "withdrawn": 0,
+   "censored": 1,
+   "median_days": 562,
+   "p75_days": 835,
+   "cif_decision_at_days": {
+    "365": 0.0,
+    "730": 0.7000000000000003,
+    "1095": 0.9400000000000005,
+    "1461": 0.9600000000000005
+   },
+   "days_to_cif_050": 562
+  },
+  "2023-2026": {
+   "n": 69,
+   "events": 45,
+   "withdrawn": 2,
+   "censored": 22,
+   "median_days": 533,
+   "p75_days": 657,
+   "cif_decision_at_days": {
+    "365": 0.0,
+    "730": 0.9136723714210959,
+    "1095": 0.9572250489023448,
+    "1461": 0.9572250489023448
+   },
+   "days_to_cif_050": 534
+  }
+ },
+ "excluded": {
+  "no application date": 77,
+  "application year 2010": 1
+ },
+ "logrank_2011_14_vs_2019_22": {
+  "chi2": 23.116577366127977,
+  "p": 1.5247049285106684e-06,
+  "observed_later": 49.0,
+  "expected_later": 70.42264771891152
+ },
+ "median_diff_days": 60,
+ "classification": "lengthened"
+}

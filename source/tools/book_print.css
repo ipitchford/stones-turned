@@ -1,0 +1,109 @@
+@font-face { font-family: "STSerif"; src: url(fonts/SourceSerif4-Regular.otf); }
+@font-face { font-family: "STSerif"; font-style: italic; src: url(fonts/SourceSerif4-It.otf); }
+@font-face { font-family: "STSerif"; font-weight: 600; src: url(fonts/SourceSerif4-Semibold.otf); }
+@font-face { font-family: "STSerif"; font-weight: 600; font-style: italic; src: url(fonts/SourceSerif4-SemiboldIt.otf); }
+@font-face { font-family: "STSerif"; font-weight: 700; src: url(fonts/SourceSerif4-Bold.otf); }
+@font-face { font-family: "STSans"; src: url(fonts/SourceSans3-Regular.otf); }
+@font-face { font-family: "STSans"; font-style: italic; src: url(fonts/SourceSans3-It.otf); }
+@font-face { font-family: "STSans"; font-weight: 600; src: url(fonts/SourceSans3-Semibold.otf); }
+@font-face { font-family: "STSans"; font-weight: 700; src: url(fonts/SourceSans3-Bold.otf); }
+
+:root { --ink: #282331; --aub: #382b42; --sage: #52684f; --muted: #645f69; --line: #ccc7cc; --tint: #eef0e8; }
+
+@page {
+  size: A4; margin: 24mm 24mm 26mm 24mm;
+  @bottom-center { content: counter(page); font: 9pt "STSans"; color: var(--muted); }
+  @top-center { content: string(chap); font: 8.5pt "STSans"; color: var(--muted); letter-spacing: 0.02em; }
+  @footnote { border-top: 0.4pt solid var(--line); padding-top: 2mm; margin-top: 4mm; }
+}
+@page :first { @bottom-center { content: none; } @top-center { content: none; } }
+@page front { @bottom-center { content: none; } @top-center { content: none; } }
+@page part { @bottom-center { content: none; } @top-center { content: none; } }
+@page chapter-start { @top-center { content: none; } }
+
+html { font: 10.4pt/1.47 "STSerif"; color: var(--ink); hyphens: auto; hyphenate-character: "-"; font-variant-numeric: oldstyle-nums proportional-nums; }  /* the plain hyphen, so that an address copied from the PDF works */
+body { margin: 0; }
+p { margin: 0 0 0.55em; text-align: justify; orphans: 2; widows: 2; }
+a { color: inherit; text-decoration: none; }
+em { font-style: italic; }
+strong { font-weight: 600; }
+
+/* cover and front matter */
+.cover { page: front; height: 247mm; display: flex; flex-direction: column; justify-content: center; page-break-after: always; border-left: 3mm solid var(--aub); padding-left: 12mm; }
+.press { font: 600 11pt "STSans"; letter-spacing: 0.14em; text-transform: uppercase; color: var(--sage); margin-bottom: 2mm; }
+.series { font: 11pt "STSans"; color: var(--sage); margin-bottom: 18mm; text-align: left; }
+.book-title { font: 700 44pt/1.05 "STSerif"; color: var(--aub); margin: 0 0 8mm; string-set: none; }
+.book-sub { font: 15pt/1.35 "STSerif"; color: var(--ink); text-align: left; max-width: 135mm; margin-bottom: 30mm; }
+.book-date { font: 11pt "STSans"; color: var(--muted); }
+.colophon { page: front; page-break-after: always; padding-top: 150mm; font: 9pt/1.5 "STSans"; color: var(--muted); }
+.colophon p { text-align: left; }
+.toc { page: front; page-break-after: always; }
+.toc h2 { font: 600 20pt "STSans"; color: var(--aub); margin: 0 0 10mm; }
+.toc ol { list-style: none; padding: 0; margin: 0; }
+.toc li { font: 10.5pt/1.3 "STSerif"; margin: 0 0 2.6mm; }
+.toc li a::after { content: leader(dotted) target-counter(attr(href), page); color: var(--muted); }
+.toc li.toc-part { font: 600 9.5pt "STSans"; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sage); margin: 7mm 0 3mm; }
+
+/* parts and chapters */
+.part-title { page: part; page-break-before: always; page-break-after: always; height: 240mm; display: flex; flex-direction: column; justify-content: center; }
+.part-label { font: 600 13pt "STSans"; letter-spacing: 0.16em; text-transform: uppercase; color: var(--sage); text-align: left; margin: 0 0 4mm; }
+.part-sub { font: 600 28pt/1.15 "STSerif"; color: var(--aub); text-align: left; }
+section.level1 { page-break-before: always; counter-reset: footnote; }
+section.level1 > h1 { page: chapter-start; }
+h1 { font: 600 24pt/1.15 "STSerif"; color: var(--aub); margin: 14mm 0 9mm; string-set: chap content(); }
+h2 { font: 600 13pt/1.25 "STSans"; color: var(--aub); margin: 7mm 0 2.5mm; page-break-after: avoid; }
+h3 { font: 600 10.8pt/1.3 "STSans"; color: var(--sage); margin: 5mm 0 2mm; page-break-after: avoid; }
+h4 { font: 600 10pt "STSans"; margin: 4mm 0 1.5mm; page-break-after: avoid; }
+ul, ol { margin: 0 0 0.6em; padding-left: 5mm; }
+li { margin-bottom: 0.3em; text-align: justify; }
+li > p { margin: 0; }
+blockquote { margin: 1mm 0 0.9em; padding: 0 0 0 4mm; border-left: 0.6mm solid var(--sage); }
+
+/* recommendation blocks: an h3 'Recommendation ...' and the list that follows */
+h3[id^="recommendation"] { border-top: 0.6pt solid var(--sage); padding-top: 2.5mm; }
+h3[id^="recommendation"] + p + ul, h3[id^="recommendation"] + ul { background: var(--tint); padding: 3mm 4mm 2mm 8mm; }
+
+/* tables */
+table { width: 100%; table-layout: auto; border-collapse: collapse; font: 8pt/1.35 "STSans"; margin: 3mm 0 5mm; hyphens: auto; }
+th { font-weight: 600; text-align: left; color: var(--aub); border-bottom: 0.8pt solid var(--aub); padding: 1.5mm 1.8mm; vertical-align: bottom; }
+td { border-bottom: 0.3pt solid var(--line); padding: 1.4mm 1.8mm; vertical-align: top; text-align: left; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+
+/* footnotes */
+.fn { float: footnote; font: 7.3pt/1.32 "STSans"; color: var(--ink); text-align: left; hyphens: manual; }
+.fn::footnote-call { content: counter(footnote); font: 600 6.4pt "STSans"; vertical-align: 3.2pt; line-height: 0; color: var(--sage); padding-left: 0.4pt; }
+.fn::footnote-marker { content: counter(footnote) "\2002"; font-weight: 600; color: var(--sage); }
+td .fn::footnote-call { vertical-align: 2.6pt; }
+
+/* sources */
+section#sources ul { list-style: none; padding: 0; }
+section#sources li { font: 8.6pt/1.4 "STSans"; text-align: left; padding-left: 5mm; text-indent: -5mm; margin-bottom: 1.6mm; overflow-wrap: anywhere; }
+section#sources > p { font-size: 9.5pt; }
+section#sources li a, .colophon a { color: var(--sage); hyphens: none; overflow-wrap: anywhere; }  /* an address must not gain a hyphen at a line end */
+/* index: two columns of small type; subheadings indented, run-over lines indented further */
+section#index { font: 8.4pt/1.33 "STSans"; hyphens: manual; font-variant-numeric: lining-nums proportional-nums; }
+section#index > p { font-size: 9.5pt; text-align: left; }
+.ix { columns: 2; column-gap: 9mm; column-fill: balance; }
+.ix ul { list-style: none; margin: 0; padding: 0; }
+.ix li { margin: 0 0 0.5mm; padding-left: 7mm; text-indent: -7mm; text-align: left; break-inside: avoid; }  /* a heading stays with its subheadings */
+.ix li li { margin: 0; padding-left: 7mm; }
+.ix ul ul { margin-left: -3.5mm; }
+.ix h2 { font-size: 11pt; margin: 3mm 0 1mm; }
+.ix > :first-child h2, .ix > h2:first-child { margin-top: 0; }
+code { font: 0.92em "STSans"; }
+/* first column of recommendation and status tables is a short number */
+td:first-child, th:first-child { white-space: nowrap; }
+/* three-column tables have sentences in the first column */
+td:first-child:nth-last-child(3), th:first-child:nth-last-child(3) { white-space: normal; width: 27%; }
+td:nth-child(2):nth-last-child(2), th:nth-child(2):nth-last-child(2) { width: 38%; }
+td:nth-child(5), td:nth-child(6) { white-space: nowrap; }
+td:nth-child(4):last-child { hyphens: manual; }
+th { hyphens: manual; }
+section#abbreviations > p { hyphens: manual; text-align: left; }
+
+/* figures: caption above, chart below, never split */
+.figure { page-break-inside: avoid; margin: 5mm 0 6mm; padding: 3mm 0 2mm; border-top: 0.6pt solid var(--aub); border-bottom: 0.3pt solid var(--line); }
+.figure p { text-align: left; hyphens: manual; margin: 0 0 2mm; font: 9pt/1.4 "STSans"; }
+.figure p:last-child { margin: 0; }
+.figure img { width: 100%; }

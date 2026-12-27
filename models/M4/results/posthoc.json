@@ -1,0 +1,246 @@
+{
+ "PH1_mid": {
+  "n": 294,
+  "share_slip_gt0": 0.5952380952380952,
+  "share_slip_ge1y": 0.4523809523809524,
+  "median_slip_years": 0.8090349075975359,
+  "median_slip_per_portfolio_year": 0.2761122518822724,
+  "median_slip_per_elapsed_year": 0.2698433635661718,
+  "infra_minus_other_median": 0.4161533196440794,
+  "infra_ci95": [
+   -0.4134154688569473,
+   1.7549623545516768
+  ],
+  "n_infra": 89,
+  "red_minus_other_median": 1.163586584531143,
+  "red_ci95": [
+   0.07939767282683086,
+   1.7412731006160165
+  ],
+  "n_red": 63,
+  "n_rest": 171
+ },
+ "PH1_high": {
+  "n": 295,
+  "share_slip_gt0": 0.6067796610169491,
+  "share_slip_ge1y": 0.4576271186440678,
+  "median_slip_years": 0.865160848733744,
+  "median_slip_per_portfolio_year": 0.2825462012320329,
+  "median_slip_per_elapsed_year": 0.27000842459983154,
+  "infra_minus_other_median": 0.4585900068446269,
+  "infra_ci95": [
+   -0.10951403148528405,
+   1.7522245037645447
+  ],
+  "n_infra": 89,
+  "red_minus_other_median": 1.106091718001369,
+  "red_ci95": [
+   0.07939767282683086,
+   1.7440109514031485
+  ],
+  "n_red": 63,
+  "n_rest": 171
+ },
+ "PH2": {
+  "median_S5_by_decision_period": {
+   "2012-2015": {
+    "n": 45,
+    "median": 90.0,
+    "p75": 92.0
+   },
+   "2016-2019": {
+    "n": 33,
+    "median": 91.0,
+    "p75": 92.0
+   },
+   "2020-2023": {
+    "n": 49,
+    "median": 92.0,
+    "p75": 242.0
+   },
+   "2024-2026": {
+    "n": 59,
+    "median": 92.0,
+    "p75": 205.5
+   }
+  },
+  "mean_change_excl_over_365": {
+   "change": 38.971729490022184,
+   "ci95": [
+    15.145232815964533,
+    64.21452328159646
+   ],
+   "n0": 44,
+   "n1": 41
+  },
+  "cases_over_365_days": [
+   {
+    "days": 1289,
+    "decision_year": 2023,
+    "ref": "TR010025",
+    "name": "A303 Stonehenge"
+   },
+   {
+    "days": 1043,
+    "decision_year": 2023,
+    "ref": "TR010022",
+    "name": "A38 Derby Junctions "
+   },
+   {
+    "days": 1035,
+    "decision_year": 2022,
+    "ref": "TR020002",
+    "name": "Manston Airport"
+   },
+   {
+    "days": 962,
+    "decision_year": 2024,
+    "ref": "TR010059",
+    "name": "A1 in Northumberland - Morpeth to Ellingham"
+   },
+   {
+    "days": 906,
+    "decision_year": 2015,
+    "ref": "EN030001",
+    "name": "Preesall Saltfield Underground Gas Storage"
+   },
+   {
+    "days": 885,
+    "decision_year": 2022,
+    "ref": "EN010079",
+    "name": "Norfolk Vanguard"
+   },
+   {
+    "days": 577,
+    "decision_year": 2022,
+    "ref": "TR010030",
+    "name": "M25 junction 10/A3 Wisley interchange improvement"
+   },
+   {
+    "days": 576,
+    "decision_year": 2025,
+    "ref": "EN010116",
+    "name": "North Lincolnshire Green Energy Park"
+   },
+   {
+    "days": 548,
+    "decision_year": 2020,
+    "ref": "EN010080",
+    "name": "Hornsea Project Three Offshore Wind Farm"
+   },
+   {
+    "days": 511,
+    "decision_year": 2017,
+    "ref": "EN070001",
+    "name": "Yorkshire and Humber CCS Cross Country Pipeline"
+   },
+   {
+    "days": 505,
+    "decision_year": 2021,
+    "ref": "TR010036",
+    "name": "A303 Sparkford to Ilchester Dualling"
+   },
+   {
+    "days": 483,
+    "decision_year": 2022,
+    "ref": "TR040011",
+    "name": "Portishead Branch Line - MetroWest Phase 1"
+   },
+   {
+    "days": 380,
+    "decision_year": 2024,
+    "ref": "EN010106",
+    "name": "Sunnica Energy Farm"
+   },
+   {
+    "days": 371,
+    "decision_year": 2024,
+    "ref": "EN010103",
+    "name": "The Net Zero Teesside Project"
+   },
+   {
+    "days": 370,
+    "decision_year": 2025,
+    "ref": "TR010032",
+    "name": "Lower Thames Crossing"
+   }
+  ],
+  "main_contributor_note": "A2 (pre-registered) S2 change is +48.7 days; with S5 > 365 excluded the S5 change is the figure above, so S2 is the larger"
+ },
+ "PH3": {
+  "2020": {
+   "n": 120,
+   "date": 115,
+   "range": 0,
+   "exempt": 3,
+   "blank": 0,
+   "other_text": 2,
+   "share_not_date": 0.04166666666666663
+  },
+  "2021": {
+   "n": 182,
+   "date": 176,
+   "range": 0,
+   "exempt": 4,
+   "blank": 0,
+   "other_text": 2,
+   "share_not_date": 0.03296703296703296
+  },
+  "2022": {
+   "n": 232,
+   "date": 215,
+   "range": 0,
+   "exempt": 13,
+   "blank": 0,
+   "other_text": 4,
+   "share_not_date": 0.07327586206896552
+  },
+  "2023": {
+   "n": 244,
+   "date": 214,
+   "range": 0,
+   "exempt": 25,
+   "blank": 0,
+   "other_text": 5,
+   "share_not_date": 0.12295081967213117
+  },
+  "2024": {
+   "n": 227,
+   "date": 199,
+   "range": 0,
+   "exempt": 23,
+   "blank": 0,
+   "other_text": 5,
+   "share_not_date": 0.12334801762114533
+  },
+  "2025": {
+   "n": 213,
+   "date": 155,
+   "range": 23,
+   "exempt": 0,
+   "blank": 0,
+   "other_text": 35,
+   "share_not_date": 0.2723004694835681
+  },
+  "2026": {
+   "n": 187,
+   "date": 138,
+   "range": 20,
+   "exempt": 23,
+   "blank": 2,
+   "other_text": 4,
+   "share_not_date": 0.2620320855614974
+  }
+ },
+ "PH4": {
+  "duplicate_ids_within_vintage": 1,
+  "duplicate_value_conflicts": [],
+  "ids_remapped_DH_to_DOH": 10,
+  "b1_with_crosswalk": {
+   "n": 250,
+   "share_slip_gt0": 0.44,
+   "share_slip_ge1y": 0.288,
+   "median_slip_years": 0.0
+  }
+ }
+}

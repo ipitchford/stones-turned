@@ -1,0 +1,32 @@
+name: verify
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Packages (the versions in requirements.txt)
+        run: |
+          python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Checksum of every file
+        run: |
+          sha256sum -c --strict --quiet SHA256SUMS
+      - name: The report against its record, and the analyses run again, in a clean copy
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/copy"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/copy"
+          cd "$RUNNER_TEMP/copy"
+          PYTHON=python ./verify.sh

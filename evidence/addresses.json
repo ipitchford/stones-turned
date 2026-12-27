@@ -1,0 +1,1296 @@
+{
+ "checked": "2026-12-27",
+ "sources": [
+  {
+   "id": "S0001",
+   "address": "https://assets.publishing.service.gov.uk/media/5a78f11940f0b62b22cbe045/12-1213-no-stone-unturned-in-pursuit-of-growth.pdf",
+   "http": 200,
+   "passages": 283,
+   "passages_found": 283,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0003",
+   "address": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/221902/PU1465_Govt_response_to_Heseltine_review.pdf",
+   "http": 200,
+   "passages": 239,
+   "passages_found": 239,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0004",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2016/03/Local-Enterprise-Partnerships.pdf",
+   "http": 200,
+   "passages": 20,
+   "passages_found": 20,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0005",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2017/07/Progress-in-setting-up-combined-authorities.pdf",
+   "http": 200,
+   "passages": 11,
+   "passages_found": 10,
+   "title_found": true,
+   "result": "page about the work, with the title"
+  },
+  {
+   "id": "S0006",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2019/05/Local-Enterprise-Partnerships-an-update-on-progress.pdf",
+   "http": 200,
+   "passages": 13,
+   "passages_found": 13,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0007",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2021/06/Supporting-local-economic-growth.pdf",
+   "http": 200,
+   "passages": 15,
+   "passages_found": 15,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0008",
+   "address": "https://webarchive.nationalarchives.gov.uk/ukgwa/20261112191958/https://assets.publishing.service.gov.uk/media/620b780be90e0710bdc09964/Levelling_Up_the_United_Kingdom__accessible_version_.pdf",
+   "http": 200,
+   "passages": 5,
+   "passages_found": 5,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0009",
+   "address": "https://assets.publishing.service.gov.uk/media/6581a20cfc07f300128d4492/Joint_letter_on_delivering_business_representation_and_local_economic_planning_functions.pdf",
+   "http": 200,
+   "passages": 7,
+   "passages_found": 7,
+   "title_found": false,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0010",
+   "address": "https://assets.publishing.service.gov.uk/media/67ade9866e6c8d18118acd58/English_Devolution_White_Paper_Web_Accessible.pdf",
+   "http": 200,
+   "passages": 23,
+   "passages_found": 23,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0011",
+   "address": "https://orca.cardiff.ac.uk/id/eprint/161102/",
+   "http": 403,
+   "result": "refuses automatic requests",
+   "doi": "10.1177/10780874231191702",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0014",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2020/07/Review-of-the-Town-Deals-selection-process.pdf",
+   "http": 200,
+   "passages": 12,
+   "passages_found": 12,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0015",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2023/11/levelling-up-funding-to-local-government.pdf",
+   "http": 200,
+   "passages": 17,
+   "passages_found": 17,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0016",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2026/06/devolution-in-england-funding-and-accountability.pdf",
+   "http": 200,
+   "passages": 23,
+   "passages_found": 23,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0017",
+   "address": "https://assets.publishing.service.gov.uk/media/5f7c5814e90e070dea12efa9/20191031_Towns_Fund_prospectus.pdf",
+   "http": 200,
+   "passages": 3,
+   "passages_found": 3,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0018",
+   "address": "https://assets.publishing.service.gov.uk/media/6442b5c78b86bb000cf1b713/Towns_Fund_Accounting_Officer_advice.pdf",
+   "http": 200,
+   "passages": 3,
+   "passages_found": 3,
+   "title_found": false,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0019",
+   "address": "https://assets.publishing.service.gov.uk/media/603f42f4e90e077dd9e3480d/Levelling_Up_prospectus.pdf",
+   "http": 200,
+   "passages": 7,
+   "passages_found": 7,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0020",
+   "address": "https://webarchive.nationalarchives.gov.uk/ukgwa/20261103002132/https://assets.publishing.service.gov.uk/media/60c1f2068fa8f57ce980b63f/technical-note-for-application-form.pdf",
+   "http": 200,
+   "passages": 1,
+   "passages_found": 1,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0022",
+   "address": "https://assets.publishing.service.gov.uk/media/6a58aab36d6d5c7e2845cabd/Towns_Fund_Main_Evaluation_Report.pdf",
+   "http": 200,
+   "passages": 20,
+   "passages_found": 20,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0023",
+   "address": "https://assets.publishing.service.gov.uk/media/688204293f7707762412058a/LUF_Process_Evaluation_Phase_1_Final_Report.pdf",
+   "http": 200,
+   "passages": 21,
+   "passages_found": 21,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0024",
+   "address": "https://assets.publishing.service.gov.uk/media/655d0945d03a8d001207fe19/Memorandum_of_Understanding_for_the_Single_Settlements_with_Greater_Manchester_and_West_Midlands_Combined_Authorities_FINAL.pdf",
+   "http": 200,
+   "passages": 12,
+   "passages_found": 12,
+   "title_found": false,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0025",
+   "address": "https://assets.publishing.service.gov.uk/media/6a8f2c3701bbff0bf8f97a77/UKSPF_intervention-level_evaluation_final_findings_report_support_for_local_businesses.pdf",
+   "http": 200,
+   "passages": 9,
+   "passages_found": 9,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0026",
+   "address": "https://publications.parliament.uk/pa/cm5902/cmselect/cmpubacc/612/report.html",
+   "http": 403,
+   "result": "refuses automatic requests"
+  },
+  {
+   "id": "S0027",
+   "address": "https://assets.publishing.service.gov.uk/media/5b55b8dd40f0b63388fbad5f/Strengthened_Local_Enterprise_Partnerships.pdf",
+   "http": 200,
+   "passages": 8,
+   "passages_found": 8,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0028",
+   "address": "https://assets.publishing.service.gov.uk/media/6881fa166a7ea0e1ce1d35c9/LGFGBF_Process_Evaluation_Final_Report.pdf",
+   "http": 200,
+   "passages": 18,
+   "passages_found": 18,
+   "title_found": false,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0029",
+   "address": "https://assets.publishing.service.gov.uk/media/6880f17d3f77077624120543/LGFGBF_Final_Feasibility_Report.pdf",
+   "http": 200,
+   "passages": 16,
+   "passages_found": 16,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0030",
+   "address": "https://doi.org/10.1177/00420980241270993",
+   "http": 403,
+   "result": "refuses automatic requests",
+   "doi": "10.1177/00420980241270993",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0031",
+   "address": "https://www.instituteforgovernment.org.uk/sites/default/files/2023-05/devolution-and-regional-growth-england.pdf",
+   "http": 200,
+   "passages": 18,
+   "passages_found": 18,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0033",
+   "address": "https://westofengland-ca.moderngov.co.uk/documents/s4819/Item%207.4%20-%20Final%20Evaluation%20-%20Main%20Report%2005-11-20.pdf",
+   "http": 200,
+   "passages": 19,
+   "passages_found": 19,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0034",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2021/12/Evaluating-government-spending.pdf",
+   "http": 200,
+   "passages": 27,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0035",
+   "address": "https://assets.publishing.service.gov.uk/media/604f5238d3bf7f1d142070b1/PfG_Final_print_Plan_for_Growth_Print.pdf",
+   "http": 200,
+   "passages": 11,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0036",
+   "address": "https://www.instituteforgovernment.org.uk/sites/default/files/publications/IfG_All_change_report_FINAL.pdf",
+   "http": 200,
+   "passages": 27,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0037",
+   "address": "https://www.instituteforgovernment.org.uk/sites/default/files/2026-01/how-the-centre-of-government-can-design-better-growth-policy.pdf",
+   "http": 200,
+   "passages": 27,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0038",
+   "address": "https://assets.publishing.service.gov.uk/media/6aeb270b88d44387aeae0693/industrial-strategy-advisory-council-annual-report-2026.pdf",
+   "http": 200,
+   "passages": 17,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0039",
+   "address": "https://assets.publishing.service.gov.uk/media/696794513eea543d3e7034dc/letter-from-chancellor-and-business-secretary-industrial-strategy-advisory-council-mandate.pdf",
+   "http": 200,
+   "passages": 9,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0040",
+   "address": "https://www.gov.uk/government/groups/industrial-strategy-council",
+   "http": 200,
+   "passages": 4,
+   "passages_found": 4,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0041",
+   "address": "https://www.gov.uk/government/organisations/industrial-strategy-advisory-council/about",
+   "http": 200,
+   "passages": 3,
+   "passages_found": 3,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0042",
+   "address": "https://www.gov.uk/government/news/industrial-strategy-launch-to-hardwire-stability-for-investors",
+   "http": 200,
+   "passages": 2,
+   "passages_found": 2,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0043",
+   "address": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/844506/business-productivity-review.pdf",
+   "http": 200,
+   "passages": 9,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0044",
+   "address": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1171157/evaluation-of-the-growth-hubs.pdf",
+   "http": 200,
+   "passages": 28,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0045",
+   "address": "https://assets.publishing.service.gov.uk/media/6a297517d95ffddb05d4ae28/help-to-grow-management-phase-1-final-evaluation-report-process-and-impact-evaluation.pdf",
+   "http": 200,
+   "passages": 21,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0046",
+   "address": "https://assets.publishing.service.gov.uk/media/695e3c022a4a53b73d51380f/our-plan-for-small-and-medium-sized-businesses.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0047",
+   "address": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on/backing-your-business-small-business-plan-one-year-on-web-version",
+   "http": 200,
+   "passages": 11,
+   "passages_found": 11,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0048",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2020/01/British-Business-Bank.pdf",
+   "http": 200,
+   "passages": 16,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0049",
+   "address": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/bulletins/managementpracticesintheuk/2016to2023/pdf",
+   "http": 200,
+   "passages": 17,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0050",
+   "address": "https://www.ons.gov.uk/economy/economicoutputandproductivity/productivitymeasures/articles/firmlevellabourproductivitymeasuresfromtheannualbusinesssurveygreatbritain/1998to2019/pdf",
+   "http": 200,
+   "passages": 15,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0051",
+   "address": "https://www.bankofengland.co.uk/-/media/boe/files/speech/2018/the-uks-productivity-problem-hub-no-spokes-speech-by-andy-haldane",
+   "http": 200,
+   "passages": 11,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0052",
+   "address": "https://www.centreforcities.org/wp-content/uploads/2018/05/2018-06-05-The-wrong-tail.pdf",
+   "http": 200,
+   "passages": 7,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0053",
+   "address": "https://www.gov.uk/government/publications/nationally-significant-infrastructure-projects-nsip-reforms-action-plan/nationally-significant-infrastructure-action-plan-for-reforms-to-the-planning-process",
+   "http": 200,
+   "passages": 19,
+   "passages_found": 19,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0054",
+   "address": "https://www.gov.uk/government/publications/independent-review-into-legal-challenges-against-nationally-significant-infrastructure-projects/independent-review-into-legal-challenges-against-nationally-significant-infrastructure-projects",
+   "http": 200,
+   "passages": 34,
+   "passages_found": 34,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0055",
+   "address": "https://www.gov.uk/government/publications/nista-major-projects-annual-report-2025-26/nista-major-projects-annual-report-2025-26",
+   "http": 200,
+   "passages": 12,
+   "passages_found": 12,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0056",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2026/06/high-speed-two-reset.pdf",
+   "http": 200,
+   "passages": 40,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0057",
+   "address": "https://assets.publishing.service.gov.uk/media/65646bd31fd90c0013ac3bd8/transmission-acceleration-action-plan.pdf",
+   "http": 200,
+   "passages": 15,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0058",
+   "address": "https://assets.publishing.service.gov.uk/media/677bc80399c93b7286a396d6/clean-power-2030-action-plan-main-report.pdf",
+   "http": 200,
+   "passages": 14,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0059",
+   "address": "https://assets.publishing.service.gov.uk/media/6a3923ed0bea238415c9a3a9/proposed-draft-revision-to-the-anps-to-be-known-as-the-henps.pdf",
+   "http": 200,
+   "passages": 26,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0060",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2022/07/Developing-workforce-skills-for-a-strong-economy.pdf",
+   "http": 200,
+   "passages": 27,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0061",
+   "address": "https://assets.publishing.service.gov.uk/media/68f5191c2f0fc56403a3d0a2/Post-16_Education_and_Skills_white_paper_Print_Version.pdf",
+   "http": 200,
+   "passages": 10,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0062",
+   "address": "https://ifs.org.uk/sites/default/files/2025-11/Funding%2C%20finance%20and%20reform%20an%20analysis%20of%20the%20Post16%20Education%20and%20Skills%20White%20Paper%20Report%20PDF.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read",
+   "doi": "10.1920/re.ifs.2025.0040",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0063",
+   "address": "https://www.london.gov.uk/media/355/download",
+   "http": 200,
+   "passages": 12,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0064",
+   "address": "https://www.london.gov.uk/media/110062/download",
+   "http": 200,
+   "passages": 22,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0065",
+   "address": "https://assets.publishing.service.gov.uk/media/6a47c33a045e1108aaa5eb48/Skills_England_annual_skills_report_2026.pdf",
+   "http": 200,
+   "passages": 22,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0066",
+   "address": "https://www.gov.uk/guidance/adult-education-budget-aeb-devolution",
+   "http": 200,
+   "passages": 3,
+   "passages_found": 3,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0067",
+   "address": "https://www.gov.uk/guidance/background-to-adult-education-budget-devolution",
+   "http": 200,
+   "passages": 10,
+   "passages_found": 10,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0068",
+   "address": "https://www.gov.uk/government/publications/adult-education-budget-devolution/adult-skills-fund-asf-devolution-2023-to-2024",
+   "http": 200,
+   "passages": 7,
+   "passages_found": 7,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0069",
+   "address": "https://www.legislation.gov.uk/ukpga/2025/34/section/13",
+   "http": 200,
+   "passages": 5,
+   "passages_found": 3,
+   "title_found": true,
+   "result": "page about the work, with the title"
+  },
+  {
+   "id": "S0070",
+   "address": "https://www.legislation.gov.uk/ukpga/2026/23/schedule/13",
+   "http": 200,
+   "passages": 8,
+   "passages_found": 4,
+   "title_found": true,
+   "result": "page about the work, with the title"
+  },
+  {
+   "id": "S0071",
+   "address": "https://www.instituteforgovernment.org.uk/sites/default/files/2024-05/funding-local-growth.pdf",
+   "http": 200,
+   "passages": 15,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0072",
+   "address": "https://ifs.org.uk/sites/default/files/2024-12/Reforming-local-government-funding-england.pdf",
+   "http": 200,
+   "passages": 13,
+   "result": "identical to the file read",
+   "doi": "10.1920/re.ifs.2024.0948",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0073",
+   "address": "https://ifs.org.uk/sites/default/files/2023-08/How-much-public-spending-does-each-area-receive-IFS-Report-R269-3.pdf",
+   "http": 200,
+   "passages": 3,
+   "result": "identical to the file read",
+   "doi": "10.1920/re.ifs.2023.0269",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0074",
+   "address": "https://economy2030.resolutionfoundation.org/wp-content/uploads/2022/09/Centralisation-nation.pdf",
+   "http": 200,
+   "passages": 2,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0075",
+   "address": "https://economy2030.resolutionfoundation.org/wp-content/uploads/2023/11/In-place-of-centralisation.pdf",
+   "http": 200,
+   "passages": 5,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0076",
+   "address": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/01/a-comprehensive-approach-to-understanding-urban-productivity-effects-of-local-governments_fe88e6b5/5ebd25d3-en.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read",
+   "doi": "10.1787/5ebd25d3-en",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0077",
+   "address": "https://www.resolutionfoundation.org/app/uploads/2026/12/Balancing-acts.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0078",
+   "address": "https://www.gov.uk/government/publications/mhclg-evaluation-strategy-2026/mhclg-evaluation-strategy-2026",
+   "http": 200,
+   "passages": 10,
+   "passages_found": 10,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0079",
+   "address": "https://researchonline.lse.ac.uk/id/eprint/30796/",
+   "http": 200,
+   "passages": 5,
+   "passages_found": 2,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.1093/jeg/lbq025",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0080",
+   "address": "https://cep.lse.ac.uk/pubs/download/dp1433.pdf",
+   "http": 200,
+   "passages": 12,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0081",
+   "address": "https://cep.lse.ac.uk/pubs/download/dp1042.pdf",
+   "http": 200,
+   "passages": 14,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0082",
+   "address": "https://whatworksgrowth.org/wp-content/uploads/16-06-15_Business_Advice_Updated-1.pdf",
+   "http": 200,
+   "passages": 19,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0083",
+   "address": "https://cep.lse.ac.uk/pubs/download/dp1977.pdf",
+   "http": 200,
+   "passages": 16,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0084",
+   "address": "https://assets.publishing.service.gov.uk/media/65cf7b2a0f4eb1001aa9819c/business-basics-programme-final-report.pdf",
+   "http": 200,
+   "passages": 17,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0085",
+   "address": "https://bethebusiness.com/files/evaluation-reports/be_the_business_digital_evaluation.pdf",
+   "http": 200,
+   "passages": 7,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0087",
+   "address": "https://assets.publishing.service.gov.uk/media/65a6a60864060200143cb791/help-to-grow-digital-final-report.pdf",
+   "http": 200,
+   "passages": 14,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0088",
+   "address": "https://www.startuploans.co.uk/sites/g/files/sovrnj156/files/2024-12/report-sul-evaluation-dec-2024.pdf",
+   "http": 200,
+   "passages": 31,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0089",
+   "address": "https://researchonline.lse.ac.uk/id/eprint/58017/",
+   "http": 200,
+   "passages": 8,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.1111/ecoj.12213",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0090",
+   "address": "https://housingevidence.ac.uk/wp-content/uploads/2024/05/20190820b-CaCHE-Housing-Supply-FINAL.pdf",
+   "http": 200,
+   "passages": 12,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0091",
+   "address": "https://www.centreforcities.org/wp-content/uploads/2023/02/The-housebuilding-crisis-February-2023.pdf",
+   "http": 200,
+   "passages": 7,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0092",
+   "address": "https://articles.obr.uk/the-supply-side-impact-of-planning-reforms-land-value-uplift-and-construction-sector-productivity/index.html",
+   "http": 200,
+   "passages": 9,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0093",
+   "address": "https://webarchive.nationalarchives.gov.uk/ukgwa/20250306180420mp_/https://nic.org.uk/app/uploads/NIC-Costs-Report-Final-Oct-2024.pdf",
+   "http": 200,
+   "passages": 11,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0094",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2024/02/delivering-value-from-government-investment.pdf",
+   "http": 200,
+   "passages": 3,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0095",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2026/09/Upgrading-the-electricity-transmission-network.pdf",
+   "http": 200,
+   "passages": 25,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0096",
+   "address": "https://cver.lse.ac.uk/textonly/cver/pubs/cverdp034.pdf",
+   "http": 200,
+   "passages": 11,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0097",
+   "address": "https://cver.lse.ac.uk/textonly/cver/pubs/cverdp015.pdf",
+   "http": 200,
+   "passages": 23,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0098",
+   "address": "https://assets.publishing.service.gov.uk/media/63e4f5c7e90e0762656be78c/Labour_market_value_of_higher_and_further_education_qualifications.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0099",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2019/03/The-apprenticeships-programme.pdf",
+   "http": 200,
+   "passages": 18,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0100",
+   "address": "https://cep.lse.ac.uk/pubs/download/dp0674.pdf",
+   "http": 200,
+   "passages": 9,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0101",
+   "address": "https://whatworksgrowth.org/wp-content/uploads/16-06-15_Employment_Training_Update-1.pdf",
+   "http": 200,
+   "passages": 15,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0102",
+   "address": "https://assets.publishing.service.gov.uk/media/6a1eef8d050971fbebf3bd92/Employer_Skills_Survey_2024_UK_report.pdf",
+   "http": 200,
+   "passages": 8,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0103",
+   "address": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/934270/Evaluation_report_-_R_D_RDEC.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0104",
+   "address": "https://assets.publishing.service.gov.uk/media/5fae77c18fa8f55debcc5fd4/HMRC_Research_Report_598_R-and-D_tax_relief_for_SMEs.pdf",
+   "http": 200,
+   "passages": 11,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0105",
+   "address": "https://researchonline.lse.ac.uk/id/eprint/66428/7/dp1413.pdf",
+   "http": 200,
+   "passages": 18,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0106",
+   "address": "https://www.nao.org.uk/wp-content/uploads/2024/01/Report-Tax-measures-to-encourage-economic-growth.pdf",
+   "http": 200,
+   "passages": 28,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0107",
+   "address": "https://www.ukri.org/wp-content/uploads/2026/07/IUK-140726-SmartGrantImpactEvaluationReport.pdf",
+   "http": 200,
+   "passages": 20,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0108",
+   "address": "https://whatworksgrowth.org/wp-content/uploads/15-10-20-Innovation-Grants-Loans-Subsidies-Report.pdf",
+   "http": 200,
+   "passages": 14,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0109",
+   "address": "https://webarchive.nationalarchives.gov.uk/ukgwa/20230220122147mp_/https://industrialstrategycouncil.org/sites/default/files/attachments/ISC%20Annual%20Report%202021.pdf",
+   "http": 200,
+   "passages": 8,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0110",
+   "address": "https://www.repository.cam.ac.uk/bitstreams/93080c72-3950-429c-b125-fbfc0554b630/download",
+   "http": 500,
+   "result": "failed",
+   "doi": "10.1080/21582041.2023.2197877",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0111",
+   "address": "https://assets.publishing.service.gov.uk/media/6807ab99148a9969d2394e6f/GMPP_Evaluation_Review.pdf",
+   "http": 200,
+   "passages": 17,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0112",
+   "address": "https://www.centreforcities.org/wp-content/uploads/2023/06/Pot-luck-June-2023.pdf",
+   "http": 200,
+   "passages": 3,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0113",
+   "address": "https://www.gov.uk/government/publications/local-government-finance-policy-statement-2027-to-2028/local-government-finance-policy-statement-2027-to-2028",
+   "http": 200,
+   "passages": 24,
+   "passages_found": 24,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0114",
+   "address": "https://www.gov.uk/government/publications/resources-for-promoting-apprenticeships-and-skills/growth-and-skills-levy-accessible-version-of-gsl-reforms-factsheet",
+   "http": 200,
+   "passages": 30,
+   "passages_found": 30,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0115",
+   "address": "https://www.gov.uk/guidance/research-and-development-rd-tax-relief-the-merged-scheme-and-enhanced-rd-intensive-support",
+   "http": 200,
+   "passages": 11,
+   "passages_found": 11,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0116",
+   "address": "https://assets.publishing.service.gov.uk/media/69f201f4b0c3a4023e5d6e1e/FINAL_2026-05_01_Progress_on_major_project_action_plan__1_.pdf",
+   "http": 200,
+   "passages": 8,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0117",
+   "address": "https://questions-statements.parliament.uk/written-statements/detail/2026-06-22/HCWS131",
+   "http": 403,
+   "result": "refuses automatic requests"
+  },
+  {
+   "id": "S0118",
+   "address": "https://assets.publishing.service.gov.uk/media/5bd6eb3940f0b6051e77b6a6/Letwin_review_web_version.pdf",
+   "http": 200,
+   "passages": 8,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0119",
+   "address": "https://assets.publishing.service.gov.uk/media/65d8baed6efa83001ddcc5cd/Housebuilding_market_study_final_report.pdf",
+   "http": 200,
+   "passages": 28,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0121",
+   "address": "https://www.gov.uk/government/news/skills-plans-to-train-local-people-for-local-jobs",
+   "http": 200,
+   "passages": 2,
+   "passages_found": 2,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0122",
+   "address": "https://www.gov.uk/government/news/machinery-of-government-changes-fact-sheet",
+   "http": 200,
+   "passages": 7,
+   "passages_found": 6,
+   "title_found": true,
+   "result": "page about the work, with the title"
+  },
+  {
+   "id": "S0123",
+   "address": "https://www.gov.uk/government/publications/adult-skills-fund-devolved-grant-determination-letters-2026/strategic-authorities-s31-adult-skills-fund-funding-for-2026-to-2027--2",
+   "http": 200,
+   "passages": 7,
+   "passages_found": 7,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0124",
+   "address": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-02/96113",
+   "http": 403,
+   "result": "refuses automatic requests"
+  },
+  {
+   "id": "S0125",
+   "address": "https://www.gov.uk/government/publications/spring-statement-2025-document/spring-statement-2025-html",
+   "http": 200,
+   "passages": 5,
+   "passages_found": 5,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0126",
+   "address": "https://www.gov.uk/government/publications/capital-allowances-permanent-full-expensing/capital-allowances-permanent-full-expensing-for-companies-investing-in-plant-and-machinery",
+   "http": 200,
+   "passages": 2,
+   "passages_found": 2,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0127",
+   "address": "https://researchonline.lse.ac.uk/id/eprint/102935/",
+   "http": 200,
+   "passages": 6,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.1016/j.regsciurbeco.2019.103500",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0128",
+   "address": "https://researchonline.lse.ac.uk/id/eprint/108233/",
+   "http": 200,
+   "passages": 5,
+   "passages_found": 1,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.1016/j.jue.2020.103315",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0129",
+   "address": "https://researchonline.lse.ac.uk/id/eprint/88837/",
+   "http": 200,
+   "passages": 5,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.1257/aer.20160034",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0130",
+   "address": "https://www.gov.uk/government/publications/apprenticeship-funding/apprenticeship-funding",
+   "http": 200,
+   "passages": 2,
+   "passages_found": 2,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0131",
+   "address": "https://www.gov.uk/government/consultations/proposed-reforms-to-the-national-planning-policy-framework-and-other-changes-to-the-planning-system/proposed-reforms-to-the-national-planning-policy-framework-and-other-changes-to-the-planning-system",
+   "http": 200,
+   "passages": 1,
+   "passages_found": 1,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0132",
+   "address": "https://documents.worldbank.org/curated/en/346001518549616744/pdf/WPS8339.pdf",
+   "http": 200,
+   "passages": 4,
+   "result": "identical to the file read",
+   "doi": "10.1596/1813-9450-8339",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0133",
+   "address": "https://www.gov.uk/government/publications/entrepreneurship-in-the-uk-start-scale-stay/entrepreneurship-in-the-uk-start-scale-stay-prospectus",
+   "http": 200,
+   "passages": 6,
+   "passages_found": 6,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0135",
+   "address": "https://assets.publishing.service.gov.uk/media/645e2770ad8a03001138b3b7/non-compete-clauses-impact-assessment-.pdf",
+   "http": 200,
+   "passages": 7,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0136",
+   "address": "https://sammygyoung.github.io/syoung_site/austriaNoncompetes.pdf",
+   "http": 200,
+   "passages": 3,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0137",
+   "address": "https://jhr.uwpress.org/content/early/2020/05/04/jhr.monopsony.1218-9931R1.full.pdf",
+   "http": 200,
+   "passages": 1,
+   "passages_found": 1,
+   "title_found": true,
+   "result": "changed, all passages found",
+   "doi": "10.3368/jhr.monopsony.1218-9931r1",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0138",
+   "address": "https://docs.iza.org/dp18820.pdf",
+   "http": 200,
+   "passages": 3,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0139",
+   "address": "https://assets.publishing.service.gov.uk/media/699dc845c497bac082bc75bb/cma_response_working_paper_options_for_reform_of_non-compete_clauses_in_employment_contracts.pdf",
+   "http": 200,
+   "passages": 3,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0140",
+   "address": "https://www.lem.sssup.it/WPLem/files/2020-18.pdf",
+   "http": 200,
+   "passages": 8,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0141",
+   "address": "https://www.gov.uk/guidance/national-planning-policy-framework-chapter-4-achieving-sustainable-development-s1-6",
+   "http": 200,
+   "passages": 2,
+   "passages_found": 2,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0142",
+   "address": "https://dera.ioe.ac.uk/id/eprint/6450/1/RR774.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0143",
+   "address": "https://doi.org/10.26300/7rxa-v748",
+   "http": 200,
+   "passages": 9,
+   "passages_found": 1,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.26300/7rxa-v748",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0144",
+   "address": "https://docs.iza.org/dp14145.pdf",
+   "http": 200,
+   "passages": 11,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0145",
+   "address": "https://dera.ioe.ac.uk/31265/1/Measuring_the_impact_of_community-based_English_language_provision.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0146",
+   "address": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/214546/rrep765.pdf",
+   "http": 200,
+   "passages": 24,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0147",
+   "address": "https://researchonline.lse.ac.uk/id/eprint/128343/",
+   "http": 200,
+   "passages": 9,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.1086/737235",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0148",
+   "address": "https://assets.publishing.service.gov.uk/media/6605c8cd91a320b20282b085/Annex_C_-_Impact_Assessment.pdf",
+   "http": 200,
+   "passages": 19,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0149",
+   "address": "https://assets.publishing.service.gov.uk/media/6b28f62b79d576f302ed29c8/Hope_for_Britain_-_accessible.pdf",
+   "http": 200,
+   "passages": 30,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0150",
+   "address": "https://shs.hal.science/halshs-02096347",
+   "http": 200,
+   "passages": 5,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title"
+  },
+  {
+   "id": "S0151",
+   "address": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/811750/English_for_speakers_of_other_languages.pdf",
+   "http": 200,
+   "passages": 6,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0152",
+   "address": "https://www.gov.uk/government/publications/get-britain-working-an-update-on-the-jobs-and-careers-service/get-britain-working-an-update-on-the-jobs-and-careers-service",
+   "http": 200,
+   "passages": 3,
+   "passages_found": 3,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0153",
+   "address": "https://documents.worldbank.org/curated/en/166671557929384690",
+   "http": 200,
+   "passages": 8,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.1596/1813-9450-8854",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0154",
+   "address": "https://researchonline.lse.ac.uk/id/eprint/81685/",
+   "http": 200,
+   "passages": 8,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title"
+  },
+  {
+   "id": "S0155",
+   "address": "https://ceepr.mit.edu/workingpaper/are-complementary-policies-substitutes-evidence-from-rd-subsidies-in-the-uk",
+   "http": 200,
+   "passages": 8,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title"
+  },
+  {
+   "id": "S0156",
+   "address": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/ybwh/lms",
+   "http": 200,
+   "passages": 2,
+   "passages_found": 1,
+   "title_found": false,
+   "result": "changed, some passages not found"
+  },
+  {
+   "id": "S0157",
+   "address": "https://www.gov.uk/government/publications/adult-skills-fund-funding-rules/adult-skills-fund-funding-and-performance-management-rules-2026-to-2027",
+   "http": 200,
+   "passages": 4,
+   "passages_found": 4,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0158",
+   "address": "https://assets.publishing.service.gov.uk/media/6ae20b85460c1346f7be784e/E03668986_HMT_Budget_2026_ELAY__2_.pdf",
+   "http": 200,
+   "passages": 18,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0159",
+   "address": "https://assets.publishing.service.gov.uk/media/6ae103627b7111c482d80a99/Fiscal_Devolution_Roadmap.pdf",
+   "http": 200,
+   "passages": 11,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0160",
+   "address": "https://www.gov.uk/government/publications/adult-skills-fund-funding-rates-and-formula/adult-skills-fund-funding-rates-and-formula-2026-to-2027",
+   "http": 200,
+   "passages": 5,
+   "passages_found": 5,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0161",
+   "address": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ybgb/qna",
+   "http": 200,
+   "passages": 6,
+   "passages_found": 0,
+   "title_found": true,
+   "result": "page about the work, with the title"
+  },
+  {
+   "id": "S0162",
+   "address": "https://www.gov.uk/government/consultations/provisional-local-government-finance-settlement-2027-to-2028-consultation/provisional-local-government-finance-settlement-2027-to-2028-consultation",
+   "http": 200,
+   "passages": 4,
+   "passages_found": 4,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0163",
+   "address": "https://www.gov.uk/government/calls-for-evidence/exchanging-central-government-grant-funding-for-retained-business-rates/call-for-evidence-on-exchanging-central-government-grant-funding-for-retained-business-rates",
+   "http": 200,
+   "passages": 2,
+   "passages_found": 2,
+   "title_found": true,
+   "result": "changed, all passages found"
+  },
+  {
+   "id": "S0164",
+   "address": "https://assets.publishing.service.gov.uk/media/6b23e274fb80a545f4291057/non-compete-clauses-and-the-use-of-wider-restrictive-practices.pdf",
+   "http": 200,
+   "passages": 2,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0165",
+   "address": "https://assets.publishing.service.gov.uk/media/6b1ffa456f54d533e8f0c914/restart-scheme-a-quantitative-assessment.pdf",
+   "http": 200,
+   "passages": 9,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0166",
+   "address": "https://assets.publishing.service.gov.uk/media/6ad61ba549ba86d6c953cc13/evaluation-of-roads-reform-wave-4-report.pdf",
+   "http": 200,
+   "passages": 9,
+   "result": "identical to the file read"
+  },
+  {
+   "id": "S0167",
+   "address": "https://doi.org/10.1177/00420980251408416",
+   "http": 403,
+   "result": "refuses automatic requests",
+   "doi": "10.1177/00420980251408416",
+   "doi_resolves": true
+  },
+  {
+   "id": "S0168",
+   "address": "https://doi.org/10.54097/nktnbs51",
+   "http": 200,
+   "passages": 4,
+   "passages_found": 2,
+   "title_found": true,
+   "result": "page about the work, with the title",
+   "doi": "10.54097/nktnbs51",
+   "doi_resolves": true
+  }
+ ]
+}

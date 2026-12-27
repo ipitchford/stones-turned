@@ -1,0 +1,77 @@
+{
+ "by_period": {
+  "to_2019": {
+   "n": 59,
+   "rise": 11.488946430811154
+  },
+  "later": {
+   "n": 90,
+   "rise": 16.84843349837204
+  },
+  "all": 13.785190409812342
+ },
+ "by_project": {
+  "projects": 57,
+  "rose_pct": 61.40350877192983,
+  "rose_over_tenth_pct": 42.10526315789473,
+  "median_rise": 2.490003635041793,
+  "delay_projects": 72,
+  "delay_mean": 1.8438563135346158,
+  "delay_median": 1.066392881587955
+ },
+ "delay": {
+  "mean": 1.5853149060371028,
+  "moves_over_ten_years": 4,
+  "mean_without_them": 1.4232333438356708
+ },
+ "columns": [
+  "v",
+  "t",
+  "name",
+  "k",
+  "id",
+  "dept",
+  "wlc",
+  "wlc_raw",
+  "basis",
+  "start",
+  "end",
+  "cat",
+  "ben",
+  "pid",
+  "cat1",
+  "grp",
+  "G",
+  "ey"
+ ],
+ "ended": [
+  [
+   "FLOOD AND COASTAL EROSION RISK MANAGEMENT",
+   "12042.59",
+   "4835.25",
+   "2026-03-31"
+  ],
+  [
+   "NATURE FOR CLIMATE FUND",
+   "30171.62",
+   "1272.06",
+   "2025-03-31"
+  ]
+ ],
+ "delay_cost": {
+  "pct": 3.3816425120772875,
+  "all": {
+   "n": 33,
+   "benefits_bn": 171.07811999999998,
+   "gross_bn": 5.785250434782596
+  },
+  "live": {
+   "n": 31,
+   "benefits_bn": 128.86391,
+   "gross_bn": 4.357716763285015,
+   "with_cost": 28,
+   "costs_bn": 144.91775000000004,
+   "costs_put_off_bn": 4.9006002415458845
+  }
+ }
+}

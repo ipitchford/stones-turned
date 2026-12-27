@@ -1,0 +1,754 @@
+{
+ "main": {
+  "years": [
+   2017,
+   2019
+  ],
+  "slope_peer_planned": {
+   "slope": 0.057102774603798735,
+   "cluster_se": 0.014638483974408423,
+   "wild_p_zero": 0.0078125,
+   "wild_ci": [
+    0.017102774603798804,
+    0.1231027746037989
+   ],
+   "clusters": 8
+  },
+  "peers": {
+   "FR": 45,
+   "DE": 53,
+   "IT": 25,
+   "ES": 25,
+   "NL": 15,
+   "BE": 7,
+   "AT": 6,
+   "CH": 5
+  },
+  "n_uk": 42,
+  "slope_peer": 0.057102774603798735,
+  "slope_uk": -0.04164564541867729,
+  "slope_by_country": {
+   "FR": 0.05962922118083937,
+   "DE": 0.07730946493477954,
+   "IT": 0.024590736829877783,
+   "ES": 0.006053151637218906,
+   "NL": 0.11898896455862673,
+   "BE": 0.1471893381461978,
+   "AT": 0.003112496800547643,
+   "CH": 0.6068912459464977
+  },
+  "anchor2_countries": [
+   "FR",
+   "DE",
+   "IT",
+   "ES",
+   "NL"
+  ],
+  "anchor2": {
+   "uk": 0.9496932742549842,
+   "peers": {
+    "FR": 1.0754943972545943,
+    "DE": 1.167080475230696,
+    "IT": 1.0446951051535098,
+    "ES": 1.064308605653396,
+    "NL": 1.1536978070688193
+   },
+   "peer_mean": 1.1010552780722032,
+   "shortfall": 0.15937988392721802
+  },
+  "anchor1": {
+   "shortfall": 0.1618178709267643,
+   "by_city": {
+    "West Midlands urban area": 0.188,
+    "Leeds": 0.182,
+    "Liverpool": 0.188,
+    "Manchester": 0.094,
+    "Sheffield": 0.311,
+    "Bristol": 0.068,
+    "Newcastle upon Tyne": 0.219,
+    "Nottingham": 0.148
+   },
+   "base_cities": [
+    "Aberdeen",
+    "Cambridge",
+    "Exeter",
+    "Lincoln",
+    "Portsmouth",
+    "Kingston upon Hull",
+    "Stoke-on-Trent",
+    "Guildford",
+    "Doncaster",
+    "Sunderland",
+    "Medway",
+    "Brighton and Hove",
+    "Plymouth",
+    "Swansea",
+    "Derby",
+    "Milton Keynes",
+    "Northampton",
+    "Colchester",
+    "Dundee City",
+    "Reading",
+    "Blackpool",
+    "Blackburn with Darwen",
+    "Middlesbrough",
+    "Oxford",
+    "Preston",
+    "Norwich",
+    "Cheshire West and Chester"
+   ]
+  },
+  "slope_peer_ci": [
+   0.018168008274000648,
+   0.09628203352138179
+  ],
+  "slope_uk_ci": [
+   -0.11607056989626931,
+   0.01852581139623855
+  ],
+  "slope_diff_ci": [
+   0.029700157874338762,
+   0.1836151145810577
+  ],
+  "anchor1_ci": [
+   0.061457155348270835,
+   0.29106928466654564
+  ],
+  "anchor2_ci": [
+   0.05982490826221163,
+   0.26126699553199223
+  ],
+  "slope_diff": 0.09874842002247602,
+  "eight_share_of_uk_fua_gdp": 0.25691484725855607,
+  "eight_prod": {
+   "West Midlands urban area": 94763,
+   "Leeds": 94330,
+   "Liverpool": 91034,
+   "Manchester": 103301,
+   "Sheffield": 81317,
+   "Bristol": 98502,
+   "Newcastle upon Tyne": 87345,
+   "Nottingham": 91468
+  },
+  "eight_gdp_usd_m": 661296.3333333333
+ },
+ "early": {
+  "years": [
+   2004,
+   2006
+  ],
+  "slope_peer_planned": {
+   "slope": 0.03499251689787017,
+   "cluster_se": 0.014370749089009484,
+   "wild_p_zero": 0.0625,
+   "wild_ci": [
+    -0.07100748310212981,
+    0.15499251689787039
+   ],
+   "clusters": 6
+  },
+  "peers": {
+   "FR": 44,
+   "IT": 23,
+   "ES": 23,
+   "NL": 16,
+   "BE": 5,
+   "AT": 5
+  },
+  "n_uk": 39,
+  "slope_peer": 0.03499251689787016,
+  "slope_uk": 0.00535067337692784,
+  "slope_by_country": {
+   "FR": 0.04651964339041493,
+   "IT": 0.008505581663230182,
+   "ES": 0.01923981738565197,
+   "NL": 0.1024265983341968,
+   "BE": 0.3359884896168042,
+   "AT": -0.07252293167306674
+  },
+  "anchor2_countries": [
+   "FR",
+   "IT",
+   "ES",
+   "NL"
+  ],
+  "anchor2": {
+   "uk": 0.9923275517365823,
+   "peers": {
+    "FR": 1.0522938774662527,
+    "IT": 1.056364212284838,
+    "ES": 1.068633045151272,
+    "NL": 1.1210679614221088
+   },
+   "peer_mean": 1.0745897740811179,
+   "shortfall": 0.08289825491651026
+  },
+  "anchor1": {
+   "shortfall": 0.06298684431633443,
+   "by_city": {
+    "West Midlands urban area": 0.092,
+    "Leeds": 0.075,
+    "Liverpool": 0.048,
+    "Manchester": 0.02,
+    "Sheffield": 0.127,
+    "Bristol": 0.012,
+    "Newcastle upon Tyne": 0.081,
+    "Nottingham": 0.093
+   },
+   "base_cities": [
+    "Aberdeen",
+    "Cambridge",
+    "Exeter",
+    "Lincoln",
+    "Portsmouth",
+    "Kingston upon Hull",
+    "Stoke-on-Trent",
+    "Doncaster",
+    "Sunderland",
+    "Medway",
+    "Brighton and Hove",
+    "Plymouth",
+    "Swansea",
+    "Derby",
+    "Northampton",
+    "Colchester",
+    "Dundee City",
+    "Reading",
+    "Blackpool",
+    "Blackburn with Darwen",
+    "Middlesbrough",
+    "Oxford",
+    "Norwich",
+    "Cheshire West and Chester"
+   ]
+  },
+  "slope_peer_ci": [
+   -0.011397496556203235,
+   0.0813125394503347
+  ],
+  "slope_uk_ci": [
+   -0.04769353607171821,
+   0.04661572643391367
+  ],
+  "slope_diff_ci": [
+   -0.029593963996916838,
+   0.10245542869773731
+  ],
+  "anchor1_ci": [
+   -0.027541664785226773,
+   0.17994177256864688
+  ],
+  "anchor2_ci": [
+   -0.000985968984218715,
+   0.16209733364174478
+  ],
+  "slope_diff": 0.02964184352094232,
+  "eight_share_of_uk_fua_gdp": 0.2717330686540645,
+  "eight_prod": {
+   "West Midlands urban area": 88318,
+   "Leeds": 89243,
+   "Liverpool": 89965,
+   "Manchester": 94888,
+   "Sheffield": 82801,
+   "Bristol": 91381,
+   "Newcastle upon Tyne": 86415,
+   "Nottingham": 84602
+  },
+  "eight_gdp_usd_m": 571547.6666666667
+ },
+ "late": {
+  "years": [
+   2019,
+   2021
+  ],
+  "slope_peer_planned": {
+   "slope": 0.05191797984835931,
+   "cluster_se": 0.014984020972831347,
+   "wild_p_zero": 0.015625,
+   "wild_ci": [
+    0.007917979848359374,
+    0.11591797984835947
+   ],
+   "clusters": 8
+  },
+  "peers": {
+   "FR": 45,
+   "DE": 53,
+   "IT": 24,
+   "ES": 25,
+   "NL": 15,
+   "BE": 7,
+   "AT": 6,
+   "CH": 5
+  },
+  "n_uk": 42,
+  "slope_peer": 0.05191797984835932,
+  "slope_uk": -0.047755308821837025,
+  "slope_by_country": {
+   "FR": 0.06335241751181908,
+   "DE": 0.07053065792753088,
+   "IT": 0.009088981100236801,
+   "ES": 0.005085625189987303,
+   "NL": 0.11204548287680899,
+   "BE": 0.1412891925860104,
+   "AT": -0.009274767555962241,
+   "CH": 0.591282602470802
+  },
+  "anchor2_countries": [
+   "FR",
+   "DE",
+   "IT",
+   "ES",
+   "NL"
+  ],
+  "anchor2": {
+   "uk": 0.9435754893697099,
+   "peers": {
+    "FR": 1.0865822326520274,
+    "DE": 1.1560072415964735,
+    "IT": 1.0293165174147039,
+    "ES": 1.0575188908905624,
+    "NL": 1.1472218318540355
+   },
+   "peer_mean": 1.0953293428815605,
+   "shortfall": 0.1608285242903238
+  },
+  "anchor1": {
+   "shortfall": 0.17165470682900796,
+   "by_city": {
+    "West Midlands urban area": 0.238,
+    "Leeds": 0.187,
+    "Liverpool": 0.189,
+    "Manchester": 0.074,
+    "Sheffield": 0.302,
+    "Bristol": 0.07,
+    "Newcastle upon Tyne": 0.252,
+    "Nottingham": 0.195
+   },
+   "base_cities": [
+    "Aberdeen",
+    "Cambridge",
+    "Exeter",
+    "Lincoln",
+    "Portsmouth",
+    "Stoke-on-Trent",
+    "Guildford",
+    "Doncaster",
+    "Sunderland",
+    "Medway",
+    "Brighton and Hove",
+    "Plymouth",
+    "Swansea",
+    "Derby",
+    "Milton Keynes",
+    "Northampton",
+    "Colchester",
+    "Dundee City",
+    "Reading",
+    "Blackpool",
+    "Blackburn with Darwen",
+    "Middlesbrough",
+    "Oxford",
+    "Preston",
+    "Norwich",
+    "Cheshire West and Chester"
+   ]
+  },
+  "slope_peer_ci": [
+   0.003490317130847305,
+   0.08976257946329598
+  ],
+  "slope_uk_ci": [
+   -0.13758874068394603,
+   0.014474090948528468
+  ],
+  "slope_diff_ci": [
+   0.025539487009346423,
+   0.19037089317698333
+  ],
+  "anchor1_ci": [
+   0.04911055047955137,
+   0.2880289483301853
+  ],
+  "anchor2_ci": [
+   0.06416561313827104,
+   0.2732890088364783
+  ],
+  "slope_diff": 0.09967328867019634,
+  "eight_share_of_uk_fua_gdp": 0.25955301160340793,
+  "eight_prod": {
+   "West Midlands urban area": 88771,
+   "Leeds": 91833,
+   "Liverpool": 89085,
+   "Manchester": 102791,
+   "Sheffield": 80318,
+   "Bristol": 96628,
+   "Newcastle upon Tyne": 83462,
+   "Nottingham": 86333
+  },
+  "eight_gdp_usd_m": 648229.6666666667
+ },
+ "with_largest": {
+  "years": [
+   2017,
+   2019
+  ],
+  "slope_peer_planned": {
+   "slope": 0.06502846746858784,
+   "cluster_se": 0.011240316951098535,
+   "wild_p_zero": 0.0078125,
+   "wild_ci": [
+    0.035028467468587926,
+    0.119028467468588
+   ],
+   "clusters": 8
+  },
+  "peers": {
+   "FR": 45,
+   "DE": 53,
+   "IT": 25,
+   "ES": 25,
+   "NL": 15,
+   "BE": 7,
+   "AT": 6,
+   "CH": 5
+  },
+  "n_uk": 43,
+  "slope_peer": 0.06502846746858784,
+  "slope_uk": 0.01593311051087173,
+  "slope_by_country": {
+   "FR": 0.0865527374349029,
+   "DE": 0.06028254446222608,
+   "IT": 0.04658392792433861,
+   "ES": 0.024598076977947525,
+   "NL": 0.12349284828006514,
+   "BE": 0.1487375947189827,
+   "AT": 0.02728342480829694,
+   "CH": 0.07032800218132881
+  },
+  "anchor2_countries": [
+   "FR",
+   "DE",
+   "IT",
+   "ES",
+   "NL"
+  ],
+  "anchor2": {
+   "uk": 0.9496932742549842,
+   "peers": {
+    "FR": 1.0754943972545943,
+    "DE": 1.167080475230696,
+    "IT": 1.0446951051535098,
+    "ES": 1.064308605653396,
+    "NL": 1.1536978070688193
+   },
+   "peer_mean": 1.1010552780722032,
+   "shortfall": 0.15937988392721802
+  },
+  "anchor1": {
+   "shortfall": 0.17763817034035884,
+   "by_city": {
+    "West Midlands urban area": 0.208,
+    "Leeds": 0.2,
+    "Liverpool": 0.201,
+    "Manchester": 0.113,
+    "Sheffield": 0.322,
+    "Bristol": 0.076,
+    "Newcastle upon Tyne": 0.23,
+    "Nottingham": 0.156
+   },
+   "base_cities": [
+    "Aberdeen",
+    "Cambridge",
+    "Exeter",
+    "Lincoln",
+    "Portsmouth",
+    "Kingston upon Hull",
+    "Stoke-on-Trent",
+    "Guildford",
+    "Doncaster",
+    "Sunderland",
+    "Medway",
+    "Brighton and Hove",
+    "Plymouth",
+    "Swansea",
+    "Derby",
+    "Milton Keynes",
+    "Northampton",
+    "Colchester",
+    "Dundee City",
+    "Reading",
+    "Blackpool",
+    "Blackburn with Darwen",
+    "Middlesbrough",
+    "Oxford",
+    "Preston",
+    "Norwich",
+    "Cheshire West and Chester"
+   ]
+  },
+  "slope_peer_ci": [
+   0.033113160856643065,
+   0.10075026492059681
+  ],
+  "slope_uk_ci": [
+   -0.09462434101628495,
+   0.08528765293279676
+  ],
+  "slope_diff_ci": [
+   -0.02290469275623499,
+   0.16563056621939704
+  ],
+  "anchor1_ci": [
+   0.06849422016270393,
+   0.2986225894358426
+  ],
+  "anchor2_ci": [
+   0.06096591312581156,
+   0.2617921583731679
+  ],
+  "slope_diff": 0.04909535695771611,
+  "eight_share_of_uk_fua_gdp": 0.25691484725855607,
+  "eight_prod": {
+   "West Midlands urban area": 94763,
+   "Leeds": 94330,
+   "Liverpool": 91034,
+   "Manchester": 103301,
+   "Sheffield": 81317,
+   "Bristol": 98502,
+   "Newcastle upon Tyne": 87345,
+   "Nottingham": 91468
+  },
+  "eight_gdp_usd_m": 661296.3333333333
+ },
+ "min_350k": {
+  "years": [
+   2017,
+   2019
+  ],
+  "slope_peer_planned": {
+   "slope": 0.051302019293604624,
+   "cluster_se": 0.009444773692809025,
+   "wild_p_zero": 0.015625,
+   "wild_ci": [
+    0.013302019293604694,
+    0.11330201929360478
+   ],
+   "clusters": 8
+  },
+  "peers": {
+   "FR": 32,
+   "DE": 42,
+   "IT": 17,
+   "ES": 19,
+   "NL": 11,
+   "BE": 5,
+   "AT": 5,
+   "CH": 5
+  },
+  "n_uk": 30,
+  "slope_peer": 0.051302019293604624,
+  "slope_uk": 0.005500335062601529,
+  "slope_by_country": {
+   "FR": 0.0661137092627947,
+   "DE": 0.053862932866763816,
+   "IT": 0.009256434777586682,
+   "ES": 0.03809168252618838,
+   "NL": 0.10298840017884732,
+   "BE": 0.34015342599464476,
+   "AT": -0.051437070834664894,
+   "CH": 0.6068912459464977
+  },
+  "anchor2_countries": [
+   "FR",
+   "DE",
+   "IT",
+   "ES"
+  ],
+  "anchor2": {
+   "uk": 0.9738890505356201,
+   "peers": {
+    "FR": 1.0693094526961204,
+    "DE": 1.1503453255115452,
+    "IT": 1.042828210487941,
+    "ES": 1.1004162031330424
+   },
+   "peer_mean": 1.0907247979571624,
+   "shortfall": 0.11996823186099581
+  },
+  "anchor1": {
+   "shortfall": 0.08564650473407001,
+   "by_city": {
+    "West Midlands urban area": 0.107,
+    "Leeds": 0.103,
+    "Liverpool": 0.112,
+    "Manchester": 0.02,
+    "Sheffield": 0.229,
+    "Bristol": 0.003,
+    "Newcastle upon Tyne": 0.143,
+    "Nottingham": 0.078
+   },
+   "base_cities": [
+    "Aberdeen",
+    "Cambridge",
+    "Exeter",
+    "Portsmouth",
+    "Kingston upon Hull",
+    "Stoke-on-Trent",
+    "Brighton and Hove",
+    "Plymouth",
+    "Swansea",
+    "Derby",
+    "Northampton",
+    "Middlesbrough",
+    "Oxford",
+    "Norwich",
+    "Cheshire West and Chester"
+   ]
+  },
+  "slope_peer_ci": [
+   0.013900440743350522,
+   0.0948848124587205
+  ],
+  "slope_uk_ci": [
+   -0.044371756708893165,
+   0.049481646585206304
+  ],
+  "slope_diff_ci": [
+   -0.017596521954098842,
+   0.11546701245361671
+  ],
+  "anchor1_ci": [
+   0.0043220441059452054,
+   0.18183540440766746
+  ],
+  "anchor2_ci": [
+   0.035574298674231654,
+   0.21697324327794126
+  ],
+  "slope_diff": 0.045801684231003094,
+  "eight_share_of_uk_fua_gdp": 0.25691484725855607,
+  "eight_prod": {
+   "West Midlands urban area": 94763,
+   "Leeds": 94330,
+   "Liverpool": 91034,
+   "Manchester": 103301,
+   "Sheffield": 81317,
+   "Bristol": 98502,
+   "Newcastle upon Tyne": 87345,
+   "Nottingham": 91468
+  },
+  "eight_gdp_usd_m": 661296.3333333333
+ },
+ "usa": {
+  "years": [
+   2017,
+   2019
+  ],
+  "slope_peer_planned": {
+   "slope": 0.09684203593883697,
+   "cluster_se": Infinity,
+   "wild_p_zero": 1.0,
+   "wild_ci": [
+    -0.023157964061163022,
+    0.2168420359388372
+   ],
+   "clusters": 1
+  },
+  "peers": {
+   "US": 162
+  },
+  "n_uk": 42,
+  "slope_peer": 0.09684203593883699,
+  "slope_uk": -0.04164564541867729,
+  "slope_by_country": {
+   "US": 0.09684203593883699
+  },
+  "anchor2_countries": [
+   "US"
+  ],
+  "anchor2": {
+   "uk": 0.9496932742549842,
+   "peers": {
+    "US": 1.1995534499775145
+   },
+   "peer_mean": 1.1995534499775145,
+   "shortfall": 0.2630956567724887
+  },
+  "anchor1": {
+   "shortfall": 0.2435240849645245,
+   "by_city": {
+    "West Midlands urban area": 0.291,
+    "Leeds": 0.276,
+    "Liverpool": 0.255,
+    "Manchester": 0.193,
+    "Sheffield": 0.371,
+    "Bristol": 0.108,
+    "Newcastle upon Tyne": 0.275,
+    "Nottingham": 0.189
+   },
+   "base_cities": [
+    "Aberdeen",
+    "Cambridge",
+    "Exeter",
+    "Lincoln",
+    "Portsmouth",
+    "Kingston upon Hull",
+    "Stoke-on-Trent",
+    "Guildford",
+    "Doncaster",
+    "Sunderland",
+    "Medway",
+    "Brighton and Hove",
+    "Plymouth",
+    "Swansea",
+    "Derby",
+    "Milton Keynes",
+    "Northampton",
+    "Colchester",
+    "Dundee City",
+    "Reading",
+    "Blackpool",
+    "Blackburn with Darwen",
+    "Middlesbrough",
+    "Oxford",
+    "Preston",
+    "Norwich",
+    "Cheshire West and Chester"
+   ]
+  },
+  "slope_peer_ci": [
+   0.06732076028712292,
+   0.12487202213185498
+  ],
+  "slope_uk_ci": [
+   -0.12111400228986646,
+   0.018044654356127333
+  ],
+  "slope_diff_ci": [
+   0.0694552849605094,
+   0.21992655182675547
+  ],
+  "anchor1_ci": [
+   0.15050252165525785,
+   0.36675251677721316
+  ],
+  "anchor2_ci": [
+   0.10433092042457003,
+   0.5105608358443934
+  ],
+  "slope_diff": 0.13848768135751427,
+  "eight_share_of_uk_fua_gdp": 0.25691484725855607,
+  "eight_prod": {
+   "West Midlands urban area": 94763,
+   "Leeds": 94330,
+   "Liverpool": 91034,
+   "Manchester": 103301,
+   "Sheffield": 81317,
+   "Bristol": 98502,
+   "Newcastle upon Tyne": 87345,
+   "Nottingham": 91468
+  },
+  "eight_gdp_usd_m": 661296.3333333333
+ }
+}

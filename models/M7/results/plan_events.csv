@@ -1,0 +1,467 @@
+code,name,row,adopted,fy,review
+E07000223,Adur,Adur District Council,2017-12-14,2017,False
+E07000026,Allerdale,Allerdale District Council,2014-07-16,2014,False
+E07000032,Amber Valley,Amber Valley Borough Council,2026-03-02,2025,False
+E07000224,Arun,Arun District Council,2018-07-18,2018,False
+E07000105,Ashford,Ashford District Council,2008-07-10,2008,False
+E07000105,Ashford,Ashford District Council,2019-02-21,2018,True
+E07000004,Aylesbury Vale,Aylesbury Vale District Council,2021-09-15,2021,False
+E07000200,Babergh,Babergh District Council,2014-02-25,2013,False
+E09000002,Barking and Dagenham,"Barking & Dagenham, London Borough of",2010-07-21,2010,False
+E09000003,Barnet,"Barnet, London Borough of",2012-09-11,2012,False
+E09000003,Barnet,"Barnet, London Borough of",2025-03-04,2024,True
+E08000038,Barnsley,Barnsley Metropolitan Borough Council,2011-09-08,2011,False
+E08000038,Barnsley,Barnsley Metropolitan Borough Council,2019-01-03,2018,True
+E07000027,Barrow-in-Furness,Barrow-in-Furness Borough Council,2019-06-04,2019,False
+E07000084,Basingstoke and Deane,Basingstoke and Deane Borough Council,2016-05-26,2016,False
+E07000171,Bassetlaw,Bassetlaw District Council,2011-12-22,2011,False
+E07000171,Bassetlaw,Bassetlaw District Council,2024-05-29,2024,False
+E06000022,Bath and North East Somerset,Bath & North East Somerset Council,2014-07-10,2014,False
+E06000022,Bath and North East Somerset,Bath & North East Somerset Council,2023-01-19,2022,True
+E06000055,Bedford,Bedford Borough Council,2008-04-16,2008,False
+E06000055,Bedford,Bedford Borough Council,2020-01-15,2019,True
+E09000004,Bexley,"Bexley, London Borough of",2012-02-22,2011,False
+E09000004,Bexley,"Bexley, London Borough of",2023-04-26,2023,True
+E08000025,Birmingham,Birmingham City Council,2017-01-10,2016,False
+E07000129,Blaby,Blaby District Council,2013-02-21,2012,False
+E06000008,Blackburn with Darwen,Blackburn with Darwen Borough Council,2011-01-27,2010,False
+E06000008,Blackburn with Darwen,Blackburn with Darwen Borough Council,2024-01-25,2023,True
+E06000009,Blackpool,Blackpool Council,2016-01-20,2015,False
+E07000033,Bolsover,Bolsover District Council,2020-03-04,2019,False
+E08000001,Bolton,Bolton Metropolitan Borough Council,2011-03-02,2010,False
+E07000136,Boston,Boston Borough Council (South East Lincs Local Plan),2019-03-08,2018,False
+E07000140,South Holland,Boston Borough Council (South East Lincs Local Plan),2019-03-08,2018,False
+E06000028,Bournemouth,Bournemouth Borough Council,2012-10-30,2012,False
+E06000036,Bracknell Forest,Bracknell Forest Borough Council,2008-02-07,2007,False
+E06000036,Bracknell Forest,Bracknell Forest Borough Council,2024-03-19,2023,True
+E08000032,Bradford,Bradford District Council,2017-07-18,2017,False
+E07000067,Braintree,Braintree (Joint North Essex (Colchester & Tendring) Local Plan part 1),2021-02-22,2020,True
+E07000067,Braintree,Braintree District Council,2011-09-19,2011,False
+E07000143,Breckland,Breckland District Council,2009-12-17,2009,False
+E07000143,Breckland,Breckland District Council,2019-11-28,2019,True
+E09000005,Brent,"Brent, London Borough of",2010-07-12,2010,False
+E07000068,Brentwood,Brentwood Borough Council,2022-03-23,2021,False
+E06000043,Brighton and Hove,Brighton & Hove Council,2016-03-24,2015,False
+E06000023,"Bristol, City of",Bristol City Council,2011-06-21,2011,False
+E07000144,Broadland,Broadland District Council,2011-03-22,2010,False
+E07000144,Broadland,Broadland District Council (Revision),2014-01-10,2013,True
+E07000144,Broadland,"Broadland, Norwich, South Norfolk (Greater Norwich Local Plan)",2024-03-28,2023,False
+E07000148,Norwich,"Broadland, Norwich, South Norfolk (Greater Norwich Local Plan)",2024-03-28,2023,False
+E07000149,South Norfolk,"Broadland, Norwich, South Norfolk (Greater Norwich Local Plan)",2024-03-28,2023,False
+E09000006,Bromley,"Bromley, London Borough of",2019-01-16,2018,False
+E07000234,Bromsgrove,Bromsgrove District Council,2017-01-25,2016,False
+E07000095,Broxbourne,Broxbourne Borough Council,2020-06-23,2020,False
+E07000172,Broxtowe,Broxtowe Borough Council,2014-09-17,2014,False
+E07000117,Burnley,Burnley Borough Council,2018-07-31,2018,False
+E08000033,Calderdale,Calderdale Metropolitan Borough Council,2023-03-22,2022,False
+E07000008,Cambridge,Cambridge City Council,2018-10-18,2018,False
+E09000007,Camden,"Camden, London Borough of",2010-11-08,2010,False
+E09000007,Camden,"Camden, London Borough of - Local Plan",2017-07-03,2017,True
+E07000192,Cannock Chase,Cannock Chase District Council,2026-03-23,2025,False
+E07000192,Cannock Chase,Cannock Chase District Council,2014-06-11,2014,False
+E07000106,Canterbury,Canterbury City Council,2017-07-13,2017,False
+E07000028,Carlisle,Carlisle City Council,2016-11-08,2016,False
+E06000056,Central Bedfordshire,Central Bedfordshire Council,2009-11-19,2009,False
+E06000056,Central Bedfordshire,Central Bedfordshire Council,2021-07-22,2021,True
+E07000130,Charnwood,Charnwood Borough Council,2015-11-09,2015,False
+E07000130,Charnwood,Charnwood Borough Council,2026-01-19,2025,True
+E07000070,Chelmsford,Chelmsford Borough Council,2008-02-20,2007,False
+E07000070,Chelmsford,Chelmsford Borough Council,2020-05-27,2020,True
+E07000070,Chelmsford,Chelmsford Borough Council (Review),2013-12-04,2013,True
+E07000078,Cheltenham,Cheltenham Borough Council,2017-12-11,2017,False
+E07000177,Cherwell,Cherwell District Council,2015-07-20,2015,False
+E07000177,Cherwell,Cherwell District Council Local Plan part 1 Review,2020-09-07,2020,True
+E06000049,Cheshire East,Cheshire East Council,2017-07-27,2017,False
+E06000050,Cheshire West and Chester,Cheshire West and Chester Council,2015-01-29,2014,False
+E07000034,Chesterfield,Chesterfield Borough Council,2013-07-24,2013,False
+E07000034,Chesterfield,Chesterfield Borough Council,2020-07-15,2020,True
+E07000225,Chichester,Chichester District Council,2015-07-14,2015,False
+E07000225,Chichester,Chichester District Council,2025-08-19,2025,True
+E07000005,Chiltern,Chiltern District Council,2011-11-15,2011,False
+E07000118,Chorley,Chorley Council,2012-07-17,2012,False
+E07000048,Christchurch,Christchurch Borough Council,2014-04-01,2014,False
+E09000001,City of London,City of London,2011-09-08,2011,False
+E09000001,City of London,City of London Review,2015-01-15,2014,True
+E07000071,Colchester,Colchester BC (Joint North Essex (Braintree & Tendring) Local Plan part 1),2021-02-01,2020,True
+E07000071,Colchester,Colchester Borough Council,2008-12-11,2008,False
+E07000071,Colchester,Colchester Borough Council (Review),2014-07-16,2014,True
+E07000029,Copeland,Copeland District Council,2013-12-05,2013,False
+E07000029,Copeland,Copeland District Council Local Plan 2021-2038,2024-11-05,2024,True
+E07000150,Corby,Corby Borough Council,2008-06-12,2008,False
+E07000150,Corby,Corby Borough Council - First review,2016-07-14,2016,True
+E06000052,Cornwall,Cornwall Council,2016-11-22,2016,False
+E07000079,Cotswold,Cotswold District Council,2018-08-03,2018,False
+E08000026,Coventry,Coventry City Council,2017-12-06,2017,False
+E07000163,Craven,Craven District Council,2019-11-12,2019,False
+E07000226,Crawley,Crawley Borough Council,2007-11-28,2007,False
+E07000226,Crawley,Crawley Borough Council - CS Review/Local Plan,2015-12-16,2015,True
+E07000226,Crawley,Crawley Borough Council - Local Plan Review,2024-10-16,2024,True
+E09000008,Croydon,"Croydon, London Borough of",2013-04-22,2013,False
+E09000008,Croydon,"Croydon, London Borough of - Strategic Policies Partial Review",2018-02-27,2017,True
+E07000096,Dacorum,Dacorum Borough Council,2013-09-25,2013,False
+E06000005,Darlington,Darlington Borough Council,2011-05-06,2011,False
+E06000005,Darlington,Darlington Borough Council,2022-02-17,2021,True
+E07000107,Dartford,Dartford Borough Council,2011-09-26,2011,False
+E07000107,Dartford,Dartford Borough Council,2024-04-22,2024,True
+E07000151,Daventry,Daventry Dictrict Council,2014-12-15,2014,False
+E06000015,Derby,Derby City Council,2017-01-25,2016,False
+E07000035,Derbyshire Dales,Derbyshire Dales District Council,2017-12-07,2017,False
+E08000017,Doncaster,Doncaster Metropolitan Borough Council,2012-05-18,2012,False
+E08000017,Doncaster,Doncaster Metropolitan Borough Council,2021-09-23,2021,True
+E07000108,Dover,Dover District Council,2010-02-24,2009,False
+E07000108,Dover,Dover District Council,2024-10-16,2024,True
+E08000027,Dudley,Dudley Council,2011-02-03,2010,False
+E06000047,County Durham,Durham Council,2020-10-21,2020,False
+E09000009,Ealing,"Ealing, London Borough of",2012-04-03,2012,False
+E07000009,East Cambridgeshire,East Cambridgeshire District Council,2009-10-20,2009,False
+E07000009,East Cambridgeshire,East Cambridgeshire District Council,2023-10-19,2023,False
+E07000009,East Cambridgeshire,East Cambridgeshire District Council (Revision),2015-04-21,2015,True
+E07000040,East Devon,East Devon District Council,2016-01-28,2015,False
+E07000049,East Dorset,East Dorset District Council,2014-04-28,2014,False
+E07000085,East Hampshire,East Hampshire District Council,2014-05-08,2014,False
+E07000242,East Hertfordshire,East Hertfordshire District Council,2018-10-23,2018,False
+E07000137,East Lindsey,East Lindsey District Council,2018-07-18,2018,False
+E07000152,East Northamptonshire,East Northamptonshire Council,2008-06-12,2008,False
+E07000152,East Northamptonshire,East Northamptonshire Council - First review,2016-07-14,2016,True
+E06000011,East Riding of Yorkshire,East Riding of Yorkshire Council,2016-04-06,2016,False
+E06000011,East Riding of Yorkshire,East Riding of Yorkshire Council,2025-04-02,2025,True
+E07000193,East Staffordshire,East Staffordshire Borough Council,2015-10-15,2015,False
+E07000061,Eastbourne,Eastbourne Borough Council,2013-02-20,2012,False
+E07000086,Eastleigh,Eastleigh Borough Council,2022-04-25,2022,False
+E07000030,Eden,Eden District Council,2010-03-31,2009,False
+E07000030,Eden,Eden District Council - Local Plan 2014-2032,2018-10-11,2018,True
+E07000207,Elmbridge,Elmbridge Borough Council,2011-07-20,2011,False
+E09000010,Enfield,"Enfield, London Borough of",2010-11-10,2010,False
+E07000072,Epping Forest,Epping Forest District Council,2023-03-06,2022,False
+E07000208,Epsom and Ewell,Epsom and Ewell Borough Council,2007-07-24,2007,False
+E07000036,Erewash,Erewash Borough Council,2014-03-06,2013,False
+E07000041,Exeter,Exeter City Council,2012-02-21,2011,False
+E07000087,Fareham,Fareham Borough Council,2011-08-04,2011,False
+E07000087,Fareham,Fareham Borough Council,2023-04-05,2023,True
+E07000010,Fenland,Fenland District Council,2014-05-08,2014,False
+E07000112,Folkestone and Hythe,Folkestone & Hythe District Council,2013-09-18,2013,False
+E07000201,Forest Heath,Forest Heath District Council,2010-05-12,2010,False
+E07000201,Forest Heath,Forest Heath District Council - Core Strategy Single Issue Review,2019-09-19,2019,True
+E07000080,Forest of Dean,Forest of Dean District Council,2012-02-23,2011,False
+E07000119,Fylde,Fylde Borough Council,2018-10-22,2018,False
+E08000037,Gateshead,Gateshead Metropolitan Borough Council,2015-03-26,2014,False
+E07000173,Gedling,Gedling Borough Council,2014-09-17,2014,False
+E07000081,Gloucester,Gloucester City Council,2017-11-23,2017,False
+E07000088,Gosport,Gosport Borough Council,2015-10-01,2015,False
+E07000109,Gravesham,Gravesham Borough Council,2014-09-30,2014,False
+E07000145,Great Yarmouth,Great Yarmouth Borough Council,2015-12-21,2015,False
+E08000001,Bolton,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E08000002,Bury,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E08000003,Manchester,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E08000004,Oldham,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E08000005,Rochdale,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E08000006,Salford,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E08000008,Tameside,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E08000009,Trafford,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E08000010,Wigan,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan",2024-03-21,2023,False
+E09000011,Greenwich,"Greenwich, Royal Borough of",2014-07-30,2014,False
+E07000209,Guildford,Guildford Borough Council,2019-04-25,2019,False
+E09000012,Hackney,"Hackney , London Borough of",2010-11-24,2010,False
+E09000012,Hackney,"Hackney , London Borough of - Local Plan 2033",2020-07-22,2020,True
+E06000006,Halton,Halton Borough Council,2013-04-17,2013,False
+E06000006,Halton,Halton Borough Council - Delivery & Allocations Local Plan,2022-03-02,2021,True
+E07000164,Hambleton,Hambleton District Council,2007-04-03,2007,False
+E07000164,Hambleton,Hambleton District Council,2022-02-22,2021,False
+E09000013,Hammersmith and Fulham,"Hammersmith & Fulham, London Borough of",2011-10-19,2011,False
+E09000013,Hammersmith and Fulham,"Hammersmith & Fulham, London Borough of",2018-02-28,2017,True
+E07000131,Harborough,Harborough District Council,2011-11-14,2011,False
+E07000131,Harborough,Harborough District Council,2019-04-30,2019,True
+E09000014,Haringey,"Haringey, London Borough of",2013-03-18,2012,False
+E09000014,Haringey,"Haringey, London Borough of, Alterations to Strategic Policies",2017-07-24,2017,True
+E07000073,Harlow,Harlow District Council,2020-12-10,2020,False
+E07000165,Harrogate,Harrogate Borough Council,2009-02-11,2008,False
+E07000165,Harrogate,Harrogate Borough Council,2020-03-04,2019,True
+E09000015,Harrow,"Harrow, London Borough of",2026-03-24,2025,True
+E09000015,Harrow,"Harrow, London Borough of",2012-02-16,2011,False
+E07000089,Hart,Hart District Council,2020-04-30,2020,False
+E06000001,Hartlepool,Hartlepool Borough Council,2018-05-22,2018,False
+E07000062,Hastings,Hastings Borough Council,2014-02-19,2013,False
+E07000090,Havant,Havant Borough Council,2011-03-01,2010,False
+E09000016,Havering,"Havering, London Borough of",2008-07-23,2008,False
+E09000016,Havering,"Havering, London Borough of",2021-11-17,2021,True
+E06000019,"Herefordshire, County of",Herefordshire District Council,2015-10-16,2015,False
+E07000098,Hertsmere,Hertsmere Borough Council,2013-01-16,2012,False
+E07000037,High Peak,High Peak Borough Council,2016-04-14,2016,False
+E09000017,Hillingdon,"Hillingdon, London Borough of",2012-11-08,2012,False
+E07000132,Hinckley and Bosworth,Hinckley and Bosworth Borough Council,2009-12-15,2009,False
+E07000227,Horsham,Horsham District Council,2007-02-02,2006,False
+E07000227,Horsham,Horsham District Council - Development Framework,2015-11-27,2015,True
+E09000018,Hounslow,"Hounslow, London Borough of",2015-09-15,2015,False
+E07000011,Huntingdonshire,Huntingdonshire District Council,2009-09-23,2009,False
+E07000011,Huntingdonshire,Huntingdonshire District Council,2019-05-15,2019,True
+E07000120,Hyndburn,Hyndburn Borough Council,2012-01-19,2011,False
+E07000202,Ipswich,Ipswich Borough Council,2011-12-14,2011,False
+E07000202,Ipswich,Ipswich Borough Council - Core Strategy & Policies,2017-02-22,2016,True
+E07000202,Ipswich,Ipswich Borough Council - Local Plan Review,2022-03-23,2021,True
+E06000046,Isle of Wight,Isle of Wight Council,2012-03-21,2011,False
+E06000053,Isles of Scilly,Isles of Scilly Council,2021-03-25,2020,False
+E09000019,Islington,"Islington, London Borough of",2011-02-17,2010,False
+E09000020,Kensington and Chelsea,"Kensington & Chelsea, Royal Borough of",2010-12-08,2010,False
+E09000020,Kensington and Chelsea,"Kensington & Chelsea, Royal Borough of",2024-07-24,2024,True
+E07000153,Kettering,Kettering Borough Council,2008-06-12,2008,False
+E07000153,Kettering,Kettering Borough Council - First review,2016-07-14,2016,True
+E07000146,King’s Lynn and West Norfolk,Kings Lynn & West Norfolk Borough Council,2011-07-28,2011,False
+E07000146,King’s Lynn and West Norfolk,Kings Lynn & West Norfolk Borough Council,2025-03-27,2024,True
+E06000010,"Kingston upon Hull, City of",Kingston upon Hull City Council,2017-11-23,2017,False
+E09000021,Kingston upon Thames,"Kingston Upon Thames, London Borough of",2012-04-17,2012,False
+E08000034,Kirklees,Kirklees Metropolitan Borough Council,2019-02-27,2018,False
+E08000011,Knowsley,Knowsley Metropolitan Borough Council,2016-01-06,2015,False
+E09000022,Lambeth,"Lambeth, London Borough of",2011-01-19,2010,False
+E09000022,Lambeth,"Lambeth, London Borough of - Local Plan Review",2021-09-22,2021,True
+E09000022,Lambeth,"Lambeth, London Borough of, Local Plan 2015",2015-09-23,2015,True
+E07000121,Lancaster,Lancaster City Council,2008-07-23,2008,False
+E07000121,Lancaster,Lancaster City Council - Strategic Policies & Land Allocation,2020-07-30,2020,True
+E08000035,Leeds,Leeds City Council,2014-11-12,2014,False
+E08000035,Leeds,Leeds City Council Selective Review,2019-09-11,2019,True
+E06000016,Leicester,Leicester City Council,2010-11-25,2010,False
+E06000016,Leicester,Leicester City Council - Fast Track Single Policy Review,2014-06-19,2014,True
+E07000063,Lewes,Lewes District Council,2016-05-11,2016,False
+E09000023,Lewisham,"Lewisham, London Borough of",2011-06-29,2011,False
+E09000023,Lewisham,"Lewisham, London Borough of",2025-07-16,2025,False
+E07000194,Lichfield,Lichfield District Council,2015-02-17,2014,False
+E07000138,Lincoln,Lincoln City Council,2017-04-24,2017,False
+E08000012,Liverpool,Liverpool City Council,2022-01-26,2021,False
+E06000032,Luton,Luton Borough Council,2017-11-07,2017,False
+E07000110,Maidstone,Maidstone Borough Council,2017-10-25,2017,False
+E07000110,Maidstone,Maidstone Borough Council,2024-03-20,2023,True
+E07000074,Maldon,Maldon District Council,2017-07-21,2017,False
+E07000235,Malvern Hills,Malvern Hills District Council,2016-02-25,2015,False
+E08000003,Manchester,Manchester City Council,2012-07-11,2012,False
+E07000174,Mansfield,Mansfield District Council,2020-09-08,2020,False
+E07000133,Melton,Melton Borough Council,2018-10-10,2018,False
+E07000187,Mendip,Mendip District Council,2014-12-15,2014,False
+E09000024,Merton,"Merton, London Borough of",2011-07-13,2011,False
+E09000024,Merton,"Merton, London Borough of",2024-11-20,2024,True
+E07000042,Mid Devon,Mid Devon District Council,2007-07-11,2007,False
+E07000042,Mid Devon,Mid Devon District Council (review),2020-07-29,2020,True
+E07000203,Mid Suffolk,Mid Suffolk District Council,2008-09-04,2008,False
+E07000203,Mid Suffolk,Mid Suffolk District Council Focussed Review,2012-12-20,2012,True
+E07000228,Mid Sussex,Mid Sussex District Council,2018-03-28,2017,False
+E06000002,Middlesbrough,Middlesbrough Borough Council,2008-02-20,2007,False
+E06000002,Middlesbrough,Middlesbrough Borough Council - Housing Local Plan,2014-11-26,2014,True
+E06000042,Milton Keynes,Milton Keynes Council,2013-07-10,2013,False
+E06000042,Milton Keynes,Milton Keynes Council (Plan:MK),2019-03-20,2018,False
+E07000210,Mole Valley,Mole Valley District Council,2009-10-01,2009,False
+E07000210,Mole Valley,Mole Valley District Council,2024-10-15,2024,True
+E07000091,New Forest,New Forest District Council,2009-10-26,2009,False
+E07000091,New Forest,New Forest District Council,2020-07-06,2020,True
+E07000175,Newark and Sherwood,Newark and Sherwood District Council,2011-03-29,2010,False
+E07000175,Newark and Sherwood,Newark and Sherwood District Council Core Strategy Review,2019-03-07,2018,True
+E07000195,Newcastle-under-Lyme,Newcastle under Lyme Borough Council,2009-10-01,2009,False
+E08000021,Newcastle upon Tyne,Newcastle Upon Tyne City Council,2015-03-26,2014,False
+E09000025,Newham,"Newham, London Borough of",2012-01-26,2011,False
+E09000025,Newham,"Newham, London Borough of (Local Plan Review)",2018-12-10,2018,True
+E07000043,North Devon,North Devon District Council,2018-10-29,2018,False
+E07000050,North Dorset,North Dorset District Council,2016-01-15,2015,False
+E07000038,North East Derbyshire,North East Derbyshire District Council,2021-11-29,2021,False
+E06000012,North East Lincolnshire,North East Lincolnshire Borough Council,2018-03-22,2017,False
+E07000099,North Hertfordshire,North Hertfordshire District Council,2022-11-08,2022,False
+E07000139,North Kesteven,North Kesteven District Council,2017-04-24,2017,False
+E07000139,North Kesteven,"North Kesteven District Council, Lincoln, West Lindsey - Central Lincs",2023-04-13,2023,False
+E07000138,Lincoln,"North Kesteven District Council, Lincoln, West Lindsey - Central Lincs",2023-04-13,2023,False
+E07000142,West Lindsey,"North Kesteven District Council, Lincoln, West Lindsey - Central Lincs",2023-04-13,2023,False
+E06000013,North Lincolnshire,North Lincolnshire Council,2011-06-28,2011,False
+E07000147,North Norfolk,North Norfolk District Council,2008-09-24,2008,False
+E07000147,North Norfolk,North Norfolk District Council,2025-12-17,2025,True
+E06000024,North Somerset,North Somerset Council,2012-04-10,2012,False
+E06000024,North Somerset,North Somerset Council - Consequential changes,2017-01-10,2016,True
+E06000024,North Somerset,North Somerset Council - Core Strategy re-opened,2015-09-18,2015,True
+E08000022,North Tyneside,North Tyneside Metropolitan Borough Council,2017-07-20,2017,False
+E07000218,North Warwickshire,North Warwickshire Borough Council,2014-10-09,2014,False
+E07000218,North Warwickshire,North Warwickshire Borough Council,2021-09-29,2021,True
+E07000134,North West Leicestershire,North West Leicestershire District Council,2017-11-21,2017,False
+E07000134,North West Leicestershire,North West Leicestershire District Council - Local Plan - Review of Policy S1,2021-03-16,2020,False
+E07000154,Northampton,Northampton Borough Council,2014-12-15,2014,False
+E06000057,Northumberland,Northumberland Council,2022-03-31,2021,False
+E07000148,Norwich,Norwich City Council,2011-03-22,2010,False
+E07000148,Norwich,Norwich City Council (Revision),2014-01-10,2013,True
+E06000018,Nottingham,Nottingham City Council,2014-09-17,2014,False
+E07000219,Nuneaton and Bedworth,Nuneaton and Bedworth Borough Council,2019-06-11,2019,False
+E07000219,Nuneaton and Bedworth,Nuneaton and Bedworth Borough Council,2025-12-10,2025,True
+E07000135,Oadby and Wigston,Oadby and Wigston Borough Council,2010-09-28,2010,False
+E07000135,Oadby and Wigston,Oadby and Wigston Borough Council (New Local Plan),2019-04-16,2019,True
+E08000004,Oldham,Oldham Metropolitan Borough Council,2011-11-09,2011,False
+E07000178,Oxford,Oxford City Council,2011-03-14,2010,False
+E07000178,Oxford,Oxford City Council (2016-36 review),2020-06-08,2020,True
+E07000122,Pendle,Pendle Borough Council,2025-12-18,2025,False
+E07000122,Pendle,Pendle Borough Council,2015-12-17,2015,False
+E06000031,Peterborough,Peterborough City Council,2011-02-23,2010,False
+E06000031,Peterborough,Peterborough City Council,2019-07-24,2019,True
+E06000026,Plymouth,Plymouth City Council,2007-04-23,2007,False
+E06000026,Plymouth,"Plymouth City Council, Plymouth & South West Devon Plan",2019-03-26,2018,True
+E06000029,Poole,"Poole, Borough of",2009-02-19,2008,False
+E06000029,Poole,"Poole, Borough of",2018-11-13,2018,True
+E06000044,Portsmouth,Portsmouth City Council,2012-01-24,2011,False
+E07000123,Preston,Preston Borough Council,2012-07-02,2012,False
+E07000051,Purbeck,Purbeck District Council,2012-11-13,2012,False
+E07000051,Purbeck,Purbeck District Council,2024-07-18,2024,True
+E06000038,Reading,Reading Borough Council,2008-01-31,2007,False
+E06000038,Reading,Reading Borough Council,2019-11-04,2019,True
+E09000026,Redbridge,"Redbridge, London Borough of",2008-03-13,2007,False
+E09000026,Redbridge,"Redbridge, London Borough of (Local Plan 2015-2030)",2018-03-15,2017,True
+E06000003,Redcar and Cleveland,Redcar & Cleveland Borough Council,2007-07-19,2007,False
+E06000003,Redcar and Cleveland,Redcar & Cleveland Borough Council,2018-05-24,2018,True
+E07000236,Redditch,Redditch Borough Council,2017-01-30,2016,False
+E07000211,Reigate and Banstead,Reigate & Banstead District Council,2014-07-03,2014,False
+E07000124,Ribble Valley,Ribble Valley Borough Council,2014-12-16,2014,False
+E09000027,Richmond upon Thames,"Richmond Upon Thames, London Borough of",2009-04-21,2009,False
+E09000027,Richmond upon Thames,"Richmond Upon Thames, London Borough of",2018-07-03,2018,True
+E09000027,Richmond upon Thames,"Richmond Upon Thames, London Borough of",2025-10-07,2025,True
+E07000166,Richmondshire,Richmondshire District Council,2014-12-09,2014,False
+E08000005,Rochdale,Rochdale Metropolitan Borough Council,2016-10-19,2016,False
+E07000075,Rochford,Rochford District Council,2011-12-13,2011,False
+E07000125,Rossendale,Rossendale Borough Council,2011-11-08,2011,False
+E07000125,Rossendale,Rossendale Borough Council,2021-12-15,2021,True
+E07000064,Rother,Rother District Council,2014-09-29,2014,False
+E08000018,Rotherham,Rotherham Metropolitan Borough Council,2014-09-10,2014,False
+E07000220,Rugby,Rugby Borough Council,2011-06-21,2011,False
+E07000220,Rugby,Rugby Borough Council,2019-06-04,2019,True
+E07000212,Runnymede,Runnymede Borough Council,2020-07-16,2020,False
+E07000176,Rushcliffe,Rushcliffe Borough Council,2014-12-22,2014,False
+E07000092,Rushmoor,Rushmoor Borough Council,2011-10-06,2011,False
+E07000092,Rushmoor,Rushmoor Borough Council,2019-02-21,2018,True
+E06000017,Rutland,Rutland Council,2011-07-11,2011,False
+E07000167,Ryedale,Ryedale District Council,2013-09-05,2013,False
+E08000028,Sandwell,Sandwell Metropolitan Borough Council,2011-02-03,2010,False
+E07000168,Scarborough,Scarborough Borough Council,2017-07-03,2017,False
+E07000188,Sedgemoor,Sedgemoor District Council,2011-10-12,2011,False
+E07000188,Sedgemoor,Sedgemoor District Council - Local Plan,2019-02-20,2018,True
+E08000014,Sefton,Sefton Metropolitan Borough Council,2017-04-20,2017,False
+E07000169,Selby,Selby District Council,2013-10-22,2013,False
+E07000111,Sevenoaks,Sevenoaks District Council,2011-02-22,2010,False
+E08000039,Sheffield,Sheffield City Council,2009-03-04,2008,False
+E06000051,Shropshire,Shropshire Council,2011-02-24,2010,False
+E06000039,Slough,Slough Borough Council,2008-12-16,2008,False
+E08000029,Solihull,Solihull Metropolitan Borough Council,2013-12-03,2013,False
+E07000006,South Bucks,South Buckinghamshire District Council,2011-02-22,2010,False
+E07000012,South Cambridgeshire,South Cambridgeshire District Council,2007-01-25,2006,False
+E07000012,South Cambridgeshire,South Cambridgeshire District Council - Local Plan,2018-09-27,2018,True
+E07000039,South Derbyshire,South Derbyshire District Council,2016-06-13,2016,False
+E06000025,South Gloucestershire,South Gloucestershire Council,2013-12-11,2013,False
+E07000044,South Hams,South Hams District Council,2006-12-21,2006,False
+E07000044,South Hams,"South Hams District Council, Plymouth & SW Devon Plan",2019-03-21,2018,True
+E07000136,Boston,South Holland District Council (South East Lincs Local Plan),2019-03-08,2018,False
+E07000140,South Holland,South Holland District Council (South East Lincs Local Plan),2019-03-08,2018,False
+E07000141,South Kesteven,South Kesteven District Council,2010-07-05,2010,False
+E07000141,South Kesteven,South Kesteven District Council,2020-01-30,2019,True
+E07000031,South Lakeland,South Lakeland District Council,2010-10-20,2010,False
+E07000149,South Norfolk,South Norfolk Council,2011-03-22,2010,False
+E07000149,South Norfolk,South Norfolk Council (Revision),2014-01-10,2013,True
+E07000155,South Northamptonshire,South Northamptonshire Council,2014-12-15,2014,False
+E07000179,South Oxfordshire,South Oxfordshire District Council,2012-12-13,2012,False
+E07000179,South Oxfordshire,South Oxfordshire District Council,2020-12-10,2020,True
+E07000126,South Ribble,South Ribble Borough Council,2012-07-18,2012,False
+E07000189,South Somerset,South Somerset District Council,2015-03-05,2014,False
+E07000196,South Staffordshire,South Staffordshire District Council,2012-12-11,2012,False
+E08000023,South Tyneside,South Tyneside Metropolitan Borough Council,2007-06-28,2007,False
+E07000235,Malvern Hills,South Worcestershire,2026-03-26,2025,False
+E07000237,Worcester,South Worcestershire,2026-03-26,2025,False
+E07000238,Wychavon,South Worcestershire,2026-03-26,2025,False
+E06000045,Southampton,Southampton City Council,2010-01-20,2009,False
+E06000045,Southampton,Southampton City Council (Partial review),2015-03-18,2014,True
+E06000033,Southend-on-Sea,Southend-on-Sea Borough Council,2007-12-13,2007,False
+E09000028,Southwark,"Southwark, London Borough of",2011-04-06,2011,False
+E07000213,Spelthorne,Spelthorne Borough Council,2009-02-26,2008,False
+E07000213,Spelthorne,Spelthorne Borough Council,2026-03-17,2025,True
+E07000204,St Edmundsbury,St Edmundsbury Borough Council,2010-12-14,2010,False
+E08000013,St. Helens,St Helens Metropolitan Borough Council,2012-10-31,2012,False
+E08000013,St. Helens,St Helens Metropolitan Borough Council,2022-07-12,2022,True
+E07000197,Stafford,Stafford Borough Council,2014-06-19,2014,False
+E07000198,Staffordshire Moorlands,Staffordshire Moorlands District Council,2014-03-26,2013,False
+E07000198,Staffordshire Moorlands,Staffordshire Moorlands District Council,2020-09-09,2020,True
+E07000243,Stevenage,Stevenage Borough Council,2019-05-22,2019,False
+E08000007,Stockport,Stockport Metropolitan Borough Council,2011-03-17,2010,False
+E06000004,Stockton-on-Tees,Stockton-on-Tees Borough Council,2010-03-24,2009,False
+E06000004,Stockton-on-Tees,Stockton-on-Tees Borough Council,2019-01-30,2018,True
+E06000021,Stoke-on-Trent,Stoke on Trent City Council,2009-10-01,2009,False
+E07000221,Stratford-on-Avon,Stratford on Avon District Council,2016-07-11,2016,False
+E07000082,Stroud,Stroud District Council,2015-11-19,2015,False
+E07000205,Suffolk Coastal,Suffolk Coastal District Council,2013-07-05,2013,False
+E07000205,Suffolk Coastal,Suffolk Coastal District Council,2020-09-23,2020,True
+E08000024,Sunderland,Sunderland City Council,2020-01-30,2019,False
+E07000214,Surrey Heath,Surrey Heath Borough Council,2012-02-01,2011,False
+E09000029,Sutton,"Sutton, London Borough of",2009-12-08,2009,False
+E09000029,Sutton,"Sutton, London Borough of",2018-02-26,2017,True
+E07000113,Swale,Swale Borough Council,2017-07-26,2017,False
+E06000030,Swindon,Swindon Borough Council,2015-03-26,2014,False
+E07000199,Tamworth,Tamworth Borough Council,2016-02-23,2015,False
+E07000215,Tandridge,Tandridge District Council,2008-10-15,2008,False
+E07000190,Taunton Deane,Taunton Deane Borough Council,2012-09-11,2012,False
+E07000045,Teignbridge,Teignbridge District Council,2014-05-06,2014,False
+E06000020,Telford and Wrekin,Telford and Wrekin Council,2007-12-01,2007,False
+E06000020,Telford and Wrekin,Telford and Wrekin Council,2018-01-11,2017,True
+E07000076,Tendring,Tendring District Council (Joint North Essex (Braintree & Colchester) Local Plan part 1),2021-01-26,2020,False
+E07000093,Test Valley,Test Valley Borough Council,2016-01-27,2015,False
+E07000083,Tewkesbury,Tewkesbury Borough Council,2017-12-11,2017,False
+E07000114,Thanet,Thanet District Council,2020-07-09,2020,False
+E07000102,Three Rivers,Three Rivers District Council,2011-10-17,2011,False
+E06000034,Thurrock,Thurrock Council,2011-12-21,2011,False
+E06000034,Thurrock,Thurrock Council (Review),2015-01-28,2014,True
+E07000115,Tonbridge and Malling,Tonbridge and Malling Borough Council,2007-09-25,2007,False
+E06000027,Torbay,Torbay Council,2015-12-10,2015,False
+E07000046,Torridge,Torridge District Council,2018-10-29,2018,False
+E09000030,Tower Hamlets,"Tower Hamlets, London Borough of",2010-09-15,2010,False
+E09000030,Tower Hamlets,"Tower Hamlets, London Borough of - Local Plan",2020-01-15,2019,True
+E08000009,Trafford,Trafford Metropolitan Borough Council,2012-01-25,2011,False
+E07000116,Tunbridge Wells,Tunbridge Wells Borough Council,2010-06-17,2010,False
+E07000116,Tunbridge Wells,Tunbridge Wells Borough Council,2025-12-10,2025,True
+E07000077,Uttlesford,Uttlesford District Council,2026-03-25,2025,False
+E07000180,Vale of White Horse,Vale of White Horse District Council,2016-12-14,2016,False
+E08000036,Wakefield,Wakefield Council,2009-04-15,2009,False
+E08000036,Wakefield,Wakefield Council,2024-01-24,2023,True
+E08000030,Walsall,Walsall Metropolitan Borough Council,2011-02-03,2010,False
+E09000031,Waltham Forest,"Waltham Forest, London Borough of",2012-03-01,2011,False
+E09000031,Waltham Forest,"Waltham Forest, London Borough of",2024-02-29,2023,True
+E09000032,Wandsworth,"Wandsworth, London Borough of",2010-10-20,2010,False
+E09000032,Wandsworth,"Wandsworth, London Borough of - Core Strategy",2016-03-09,2015,False
+E09000032,Wandsworth,"Wandsworth, London Borough of - Local Plan Review",2023-07-19,2023,True
+E06000007,Warrington,Warrington Borough Council,2014-07-21,2014,False
+E06000007,Warrington,"Warrington Borough Council, Local Plan 2017-2037",2023-12-04,2023,True
+E07000222,Warwick,Warwick District Council,2017-09-21,2017,False
+E07000103,Watford,Watford Borough Council,2013-01-30,2012,False
+E07000103,Watford,Watford Borough Council,2022-10-17,2022,True
+E07000206,Waveney,Waveney District Council,2009-01-29,2008,False
+E07000206,Waveney,Waveney District Council,2019-03-20,2018,True
+E07000216,Waverley,Waverley Borough Council,2018-02-20,2017,False
+E07000065,Wealden,Wealden District Council,2012-11-28,2012,False
+E07000156,Wellingborough,Wellingborough Borough Council,2008-06-12,2008,False
+E07000156,Wellingborough,Wellingborough Borough Council - first review,2016-07-14,2016,True
+E07000241,Welwyn Hatfield,Welwyn Hatfield District Council,2023-10-12,2023,False
+E06000037,West Berkshire,West Berkshire District Council,2012-07-16,2012,False
+E06000037,West Berkshire,West Berkshire District Council,2025-06-10,2025,True
+E07000047,West Devon,West Devon Borough Council,2011-04-19,2011,False
+E07000047,West Devon,"West Devon Borough Council, Plymouth & SW Devon Plan",2019-03-26,2018,True
+E07000052,West Dorset,West Dorset District Council,2015-10-22,2015,False
+E07000127,West Lancashire,West Lancashire District Council,2013-10-16,2013,False
+E07000142,West Lindsey,West Lindsey District Council,2017-04-24,2017,False
+E07000181,West Oxfordshire,West Oxfordshire District Council,2018-09-27,2018,False
+E07000191,West Somerset,West Somerset District Council,2016-11-23,2016,False
+E09000033,Westminster,"Westminster, City of",2011-01-26,2010,False
+E09000033,Westminster,"Westminster, City of (City Plan 2019-2040)",2021-04-21,2021,True
+E09000033,Westminster,"Westminster, City of (City Plan Partial Review)",2026-01-21,2025,True
+E09000033,Westminster,"Westminster, City of (NPPF Revision)",2013-11-13,2013,True
+E07000053,Weymouth and Portland,Weymouth and Portland Borough Council,2015-10-15,2015,False
+E08000010,Wigan,Wigan Metropolitan Borough Council,2013-09-11,2013,False
+E06000054,Wiltshire,Wiltshire Council,2015-01-20,2014,False
+E07000094,Winchester,Winchester City Council,2026-03-24,2025,False
+E07000094,Winchester,Winchester City Council (inc South Downs NPA),2013-03-20,2012,False
+E06000040,Windsor and Maidenhead,"Windsor & Maidenhead, Royal Borough of",2022-02-08,2021,False
+E08000015,Wirral,Wirral Local Plan 2021-2037,2025-03-31,2024,False
+E07000217,Woking,Woking Borough Council,2012-10-25,2012,False
+E06000041,Wokingham,Wokingham District Council,2010-01-29,2009,False
+E08000031,Wolverhampton,Wolverhampton City Council,2011-02-03,2010,False
+E07000237,Worcester,Worcester City Council,2016-02-25,2015,False
+E07000229,Worthing,Worthing Borough Council,2011-04-12,2011,False
+E07000229,Worthing,Worthing Borough Council,2023-03-28,2022,True
+E07000238,Wychavon,Wychavon District Council,2016-02-25,2015,False
+E07000007,Wycombe,Wycombe District Council,2008-07-07,2008,False
+E07000007,Wycombe,Wycombe District Council,2019-08-19,2019,True
+E07000128,Wyre,Wyre Borough Council,2019-02-28,2018,False
+E07000128,Wyre,Wyre Borough Council,2023-01-26,2022,True
+E07000239,Wyre Forest,Wyre Forest District Council,2010-12-09,2010,False
+E06000014,York,York City Council,2025-02-27,2024,False

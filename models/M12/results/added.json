@@ -1,0 +1,128 @@
+{
+ "all k=3": {
+  "weighted": 12.695275927884332,
+  "without_hs2": 11.74150182247109,
+  "without_hs2_ci": [
+   5.839042713417518,
+   18.241060158061448
+  ],
+  "without_5_largest": 10.178895373565933,
+  "hs2_pairs": 4,
+  "largest": [
+   "High Speed Rail Programme (HS2)",
+   "Dreadnought",
+   "Sellafield Model Change (SMC)",
+   "Complex Weapons",
+   "Future Farming and Countryside Programme"
+  ],
+  "with_dropped_changes_median_pct": 5.926239647186882,
+  "n_dropped": 12
+ },
+ "infrastructure k=3": {
+  "weighted": 13.785190409812342,
+  "without_hs2": 11.66802434837253,
+  "without_hs2_ci": [
+   2.3439933669699755,
+   20.60196431589219
+  ],
+  "without_5_largest": 14.25709834162463,
+  "hs2_pairs": 4,
+  "largest": [
+   "High Speed Rail Programme (HS2)",
+   "Geological Disposal Facility Programme (GDF)",
+   "Smart Metering Implementation Programme",
+   "Periodic Review 2013 (HLOS)",
+   "Crossrail Programme"
+  ],
+  "with_dropped_changes_median_pct": 1.1027434104357026,
+  "n_dropped": 2
+ },
+ "delay": {
+  "infra_projects_2026": 66,
+  "with_benefits": 35,
+  "benefits_bn": 293.68697000000003,
+  "loss_one_year_pct": 3.3816425120772875,
+  "loss_bn": 9.93144342995167,
+  "top": [
+   [
+    "NEW HOSPITAL PROGRAMME",
+    59407.0,
+    47523.91
+   ],
+   [
+    "Smart Metering Implementation Programme",
+    34130.34,
+    20176.55
+   ],
+   [
+    "NATURE FOR CLIMATE FUND",
+    30171.62,
+    1272.06
+   ],
+   [
+    "Drive 35",
+    20338.15,
+    1841.78
+   ],
+   [
+    "Affordable Homes Programme (AHP)",
+    16559.67,
+    12230.5
+   ],
+   [
+    "AUTOMOTIVE TRANSFORMATION FUND (ATF)",
+    12558.16,
+    702.72
+   ]
+  ]
+ },
+ "delay_checked": {
+  "projects": 33,
+  "benefits_bn": 171.07811999999998,
+  "loss_bn": 5.785250434782596,
+  "left_out_bn": 93.53734
+ },
+ "real": {
+  "prices_pct": 8.061512575581808,
+  "weighted": 5.380315140664083,
+  "weighted_ci": [
+   -4.118435835623953,
+   12.59961247033272
+  ],
+  "median": -5.850596771463589
+ },
+ "slip": {
+  "n": 193,
+  "mean": 1.5853149060371028,
+  "mean_ci": [
+   1.035325376476922,
+   2.1046783025325118
+  ],
+  "median": 0.12867898699520808,
+  "median_ci": [
+   0.0,
+   0.8526351813826147
+  ],
+  "later_pct": 52.84974093264248,
+  "unmoved_pct": 43.523316062176164
+ },
+ "with_dropped": {
+  "weighted": 19.20994081613836,
+  "names": [
+   [
+    "Emergency Services Mobile Communications Programme (ESMCP)",
+    "2013",
+    "2016",
+    "16.75",
+    "4861.7"
+   ],
+   [
+    "High Speed Rail Programme",
+    "2012",
+    "2015",
+    "1117.9",
+    "42559.51"
+   ]
+  ]
+ }
+}

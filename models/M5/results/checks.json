@@ -1,0 +1,60 @@
+{
+ "lad_sum_vs_national_201617": {
+  "lad_sum": 1080500.0,
+  "national": 1080390.0,
+  "ratio": 1.0001018150852932
+ },
+ "lad_sum_vs_national_201718": {
+  "lad_sum": 1131910.0,
+  "national": 1131710.0,
+  "ratio": 1.000176723718974
+ },
+ "lad_sum_vs_national_201819": {
+  "lad_sum": 1083830.0,
+  "national": 1083720.0,
+  "ratio": 1.000101502233049
+ },
+ "lad_sum_vs_national_201920": {
+  "lad_sum": 875220.0,
+  "national": 875050.0,
+  "ratio": 1.0001942746128794
+ },
+ "lad_sum_vs_national_202021": {
+  "lad_sum": 869740.0,
+  "national": 869560.0,
+  "ratio": 1.0002070012420075
+ },
+ "lad_sum_vs_national_202122": {
+  "lad_sum": 878680.0,
+  "national": 878520.0,
+  "ratio": 1.0001821244820834
+ },
+ "lad_year_rows": 1907,
+ "mapped_share": 0.9968536969061353,
+ "unmapped": [
+  "z"
+ ],
+ "no_population": [
+  "z:201617",
+  "z:201718",
+  "z:201819",
+  "z:201920",
+  "z:202021",
+  "z:202122"
+ ],
+ "dropped_areas_D1": [
+  "E06000053"
+ ],
+ "areas_treated": [
+  "Cambridgeshire and Peterborough",
+  "Greater London",
+  "Greater Manchester",
+  "Liverpool City Region",
+  "Tees Valley",
+  "West Midlands",
+  "West of England"
+ ],
+ "n_comparison": 71,
+ "incomplete_areas": [],
+ "pass": true
+}

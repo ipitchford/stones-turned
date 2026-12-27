@@ -1,0 +1,74 @@
+{
+ "title": "Stones Turned: England's growth policy since No Stone Unturned, and a strategy that can be tested",
+ "upload_type": "publication",
+ "publication_type": "report",
+ "description": "<p><strong>Policy report. Written with artificial intelligence; not reviewed by an outside expert.</strong></p><p><strong>Subject.</strong> In 2012 the Prime Minister asked Michael Heseltine, a former minister, how the UK might create wealth more effectively. His report, No Stone Unturned in Pursuit of Growth, made 89 recommendations. This report looks at what became of them and at which policies for growth have since been shown to work, and says what the government, mayors and councils should do in the decisions due in 2027 and 2028. Each of its 35 recommendations has two dated tests: one of whether it was carried out and one of whether it worked.</p><p><strong>Findings.</strong> Most of the main proposals of 2012 were carried out only in part, and there is no consistent evidence that any of them made the economy grow faster. Three policies passed every test set for them, and none is large: a bonus for long-term unemployed people who stay in work, grants for research in any field, and more English classes. Two decisions already taken, more public investment and the changes to the planning rules, might add about £11 billion and £9 billion a year by the middle of the 2030s. The two recommendations that could be valued in the same way might add £1.7 billion, in a range from a loss of £1.1 billion to a gain of £4.6 billion. Whether mayors raise growth is not known, and what the £12 billion Local Growth Fund did for growth probably never will be.</p><p><strong>Method.</strong> The report cites 160 works, 145 of them read in full, and contains eleven analyses of its own, made with public figures.</p><p><strong>How far to trust it.</strong> Written with artificial intelligence. No outside expert has reviewed it. Each of its 780 statements was compared with the passages it rests on by two AI models made by different companies, working separately. That shows that the statements say what their sources say, and not that the sources are right or the judgements sound. None of the analyses is a randomised trial, and none can prove what a policy did.</p><p><strong>Contents.</strong> The package holds the report (PDF, e-book and text), the full tests, a record of every statement with what it rests on, the programs, data, plans, reviews and results of the analyses, and scripts that check the report and run the analyses again.</p><p><strong>Author and licence.</strong> Author: Anonymous. Everything made for the package, programs included, is under CC0 1.0. The official data, quotations and fonts keep their own terms, listed in the package.</p>",
+ "creators": [
+  {
+   "name": "Anonymous"
+  }
+ ],
+ "access_right": "open",
+ "license": "cc-zero",
+ "version": "0.1.0-candidate",
+ "publication_date": "2026-12-27",
+ "language": "eng",
+ "keywords": [
+  "economic growth",
+  "England",
+  "industrial strategy",
+  "devolution",
+  "local growth funding",
+  "policy evaluation",
+  "productivity",
+  "Heseltine review",
+  "planning reform",
+  "adult skills",
+  "infrastructure",
+  "evidence-based policy"
+ ],
+ "notes": "Published by Evidence Press as part of its Policy Identification Observatory. Everything made for the package is under CC0-1.0. The official data (Open Government Licence v3.0; OECD terms and conditions), quotations and fonts (SIL Open Font License 1.1) keep their own terms. Not peer reviewed.",
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/ipitchford/stones-turned/tree/v0.1.0-candidate",
+   "relation": "isSupplementTo",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://evidencepress.org/releases/stones-turned/",
+   "relation": "isDocumentedBy",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.5281/zenodo.21758648",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "https://assets.publishing.service.gov.uk/media/5a78f11940f0b62b22cbe045/12-1213-no-stone-unturned-in-pursuit-of-growth.pdf",
+   "relation": "references",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1177/10780874231191702",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1177/00420980241270993",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1177/00420980251408416",
+   "relation": "references",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.54097/nktnbs51",
+   "relation": "references",
+   "scheme": "doi"
+  }
+ ],
+ "doi": "10.5281/zenodo.25679974"
+}

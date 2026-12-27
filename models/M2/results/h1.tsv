@@ -1,0 +1,16 @@
+Y1 any award | round 1	+0.1849 [+0.1355, +0.2343] positive
+Y1 any award | round 2	+0.1510 [+0.0931, +0.2090] positive
+Y1 any award | round pooled	+0.1700 [+0.1386, +0.2014] positive
+Y1 any award | round pooled + round FE (sensitivity)	+0.1684 [+0.1370, +0.1998] positive
+Y2 £ per head | round 1	+150.2272 [-107.1530, +407.6073] CI includes 0
+Y2 £ per head | round 2	+26.6698 [+18.7040, +34.6357] positive
+Y2 £ per head | round pooled	+89.4563 [-40.3169, +219.2295] CI includes 0
+Y2 £ per head | round pooled + round FE (sensitivity)	+89.9357 [-41.1215, +220.9929] CI includes 0
+Y1p (place-specific) | round 1	+0.1739 [+0.1267, +0.2211] positive
+Y1p (place-specific) | round 2	+0.2337 [+0.1876, +0.2799] positive
+Y1p (place-specific) | round pooled	+0.2035 [+0.1763, +0.2307] positive
+Y1p (place-specific) | round pooled + round FE (sensitivity)	+0.2031 [+0.1759, +0.2303] positive
+Y2p £ per head (place-specific) | round 1	+149.8482 [-107.5462, +407.2426] CI includes 0
+Y2p £ per head (place-specific) | round 2	+32.4204 [+23.5335, +41.3073] positive
+Y2p £ per head (place-specific) | round pooled	+92.0721 [-37.6857, +221.8298] CI includes 0
+Y2p £ per head (place-specific) | round pooled + round FE (sensitivity)	+92.5477 [-38.4935, +223.5890] CI includes 0

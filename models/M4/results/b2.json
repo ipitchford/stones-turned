@@ -1,0 +1,75 @@
+{
+ "n_rated": 213,
+ "excluded_first_dca": [
+  [
+   "(blank)",
+   17
+  ],
+  [
+   "NA",
+   14
+  ],
+  [
+   "Exempt under Section 24 of Freedom of Information Act 2000 (National Security)",
+   1
+  ],
+  [
+   "Legal sensitivity around this programme along with the impacts of COVID-19 re-prioritisation prevented the IPA from providing a complete and independent assessment.",
+   1
+  ],
+  [
+   "Exempt under Section 24 of the Freedom of Information Act 2000 (National security)",
+   1
+  ],
+  [
+   "Early planning GMPP project (The project has not yet passed SOC, or its programme equivalent)",
+   1
+  ]
+ ],
+ "dca_values": [
+  [
+   "Amber",
+   124
+  ],
+  [
+   "Amber/Green",
+   26
+  ],
+  [
+   "Amber/red",
+   26
+  ],
+  [
+   "Amber/Red",
+   17
+  ],
+  [
+   "Red",
+   16
+  ],
+  [
+   "Green",
+   4
+  ]
+ ],
+ "red_or_amber_red": {
+  "n": 59,
+  "share_slip_gt0": 0.559322033898305,
+  "share_slip_ge1y": 0.3898305084745763,
+  "median_slip_years": 0.4928131416837782,
+  "median_slip_per_portfolio_year": 0.16427104722792607
+ },
+ "others": {
+  "n": 154,
+  "share_slip_gt0": 0.42207792207792205,
+  "share_slip_ge1y": 0.2727272727272727,
+  "median_slip_years": 0.0,
+  "median_slip_per_portfolio_year": 0.0
+ },
+ "diff_median_red_minus_other": 0.4928131416837782,
+ "diff_ci95": [
+  0.0,
+  1.2484599589322383
+ ],
+ "classification": "not predictive"
+}

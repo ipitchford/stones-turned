@@ -1,0 +1,27 @@
+{
+ "business": {
+  "n_decisions": 0,
+  "median_S5": null,
+  "median_T": null
+ },
+ "energy": {
+  "n_decisions": 90,
+  "median_S5": 92.0,
+  "median_T": 528.5
+ },
+ "transport": {
+  "n_decisions": 49,
+  "median_S5": 92.0,
+  "median_T": 538.0
+ },
+ "waste": {
+  "n_decisions": 1,
+  "median_S5": 82.0,
+  "median_T": 502.0
+ },
+ "water": {
+  "n_decisions": 1,
+  "median_S5": 270.0,
+  "median_T": 711.0
+ }
+}

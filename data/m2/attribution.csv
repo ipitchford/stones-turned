@@ -1,0 +1,157 @@
+round,applicant,bid,value,kind,primary,place_specific
+1,Arun,Alexandra Theatre & Littlehampton seafront and riverside (Transformation),19424597.0,single,E07000224,E07000224
+1,Ashford,Ashford International Studios,14773745.0,single,E07000105,E07000105
+1,Barrow-in-Furness,Barrow-in-Furness Town Centre,15992485.0,single,E07000027,E07000027
+1,Birmingham,Dudley Road (A457 Dudley Road Improvement Scheme),19941000.0,single,E08000025,E08000025
+1,Birmingham,Wheels Site Remediation,17145000.0,single,E08000025,E08000025
+1,Birmingham,Moseley Road Baths,15539000.0,single,E08000025,E08000025
+1,Bolton,Bolton College of Medical Science (Development),20000000.0,single,E08000001,E08000001
+1,Bradford,Squire Lane Wellbeing and Enterprise Centre,20000000.0,single,E08000032,E08000032
+1,Brent,Carlton and Granville Centres,7750000.0,single,E09000005,E09000005
+1,Brighton and Hove,Kingsway to the Sea,9500000.0,single,E06000043,E06000043
+1,Bromsgrove,Bromsgrove (Town Centre Regeneration),14500000.0,single,E07000234,E07000234
+1,Burnley,Burnley Campus Expansion; Turf Public Realm Transformation; Railway Station Accessibility Improvements (package),19900000.0,single,E07000117,E07000117
+1,Bury,Radcliffe (Civic and Enterprise Hub Development),20000000.0,single,E08000002,E08000002
+1,Bury,BuryMarket FlexiHall,20000000.0,single,E08000002,E08000002
+1,Calderdale,Halifax Swimming Pool,12228568.0,single,E08000033,E08000033
+1,Cannock Chase,Cannock Town Centre Regeneration,20000000.0,single,E07000192,E07000192
+1,Central Bedfordshire,Clophill (Transport Infrastructure Improvement Project),6757975.0,single,E06000056,E06000056
+1,Central Bedfordshire,Houghton Regis (Community Wellbeing Hub),19941935.0,single,E06000056,E06000056
+1,Chesterfield,Connecting Chesterfield,19982028.0,single,E07000034,E07000034
+1,County Durham,Bishop Auckland (Transport Infrastructure Improvement Project),20000000.0,single,E06000047,E06000047
+1,Derbyshire,South Derby Growth Zone & Infinity Garden Village,49597972.0,county,E07000032;E07000033;E07000034;E07000035;E07000036;E07000037;E07000038;E07000039,E07000039;E06000015
+1,Doncaster,Doncaster Town Centre,18610000.0,single,E08000017,E08000017
+1,Ealing,Northolt (Multi-Modal) Travel Scheme,7231500.0,single,E09000009,E09000009
+1,East Sussex,"Exceat Bridge, Seaford",7957517.0,county,E07000061;E07000062;E07000063;E07000064;E07000065,E07000063;E07000065
+1,Eastbourne,Eastbourne Borough Council (Eastbourne Town Centre Regeneration),19847287.0,single,E07000061,E07000061
+1,Forest of Dean,Levelling up the Future of the Forest (of Dean),20000000.0,single,E07000080,E07000080
+1,Gloucester,Gloucester City Centre,20000000.0,single,E07000081,E07000081
+1,Gloucestershire,Transport Project (Gloucester Docks Sustainable Travel Improvements),12822000.0,county,E07000078;E07000079;E07000080;E07000081;E07000082;E07000083,E07000081
+1,Hinckley and Bosworth,Twycross Zoo (National Science and Conservation Centre),19900000.0,single,E07000132,E07000132
+1,Isle of Wight,East Cowes Marine Hub,5841254.0,single,E06000046,E06000046
+1,Isles of Scilly,Scilly Sea Links,48443497.0,single,E06000053,E06000053
+1,"Kingston upon Hull, City of",MatrixAlbionCitycentre,19500000.0,single,E06000010,E06000010
+1,Leeds,Connecting West Leeds,20000000.0,single,E08000035,E08000035
+1,Leicester,"Pilot House, Leicester (Heritage Buildings Refurbishment)",8567318.0,single,E06000016,E06000016
+1,Leicester,Pioneer Park Workspace; Ian Marlow Centre Redevelopment; Abbey Court Redevelopment,19433000.0,single,E06000016,E06000016
+1,Leicester,Leicester Station Gateway,17643661.0,single,E06000016,E06000016
+1,Lewes,Lewes District Council (Seafo)od and Aquaculture Industries Improvement Project),12686307.0,single,E07000063,E07000063
+1,Lincolnshire,A16 Corridor Improvements,19558800.0,county,E07000136;E07000137;E07000138;E07000139;E07000140;E07000141;E07000142,E07000136;E07000137;E07000138;E07000139;E07000140;E07000141;E07000142
+1,Liverpool,Liverpool City Council Docks Cultural Regeneration,20000000.0,single,E08000012,E08000012
+1,Liverpool City Region,Levelling Up for Recovery (Transport Infrastructure Improvements),37520000.0,combined_authority,E06000006;E08000011;E08000012;E08000013;E08000014;E08000015,E06000006;E08000011;E08000012;E08000013;E08000014;E08000015
+1,Luton,The Stage (Transforming Luton Town Centre),20000000.0,single,E06000032,E06000032
+1,Manchester,The Culture in the City project,19823516.0,single,E08000003,E08000003
+1,Medway,Chatham Package (Town Regeneration),14400000.0,single,E06000035,E06000035
+1,Newark and Sherwood,Southern Link Road,20000000.0,single,E07000175,E07000175
+1,Newcastle upon Tyne,NCC west Denton Community Site (Sport and Well-being Hub),19800000.0,single,E08000021,E08000021
+1,Newcastle upon Tyne,Grainger Market and Old Eldon Square and Blacket Street (Regeneration),20000000.0,single,E08000021,E08000021
+1,Newham,Connecting to Opportunity,19818092.0,single,E09000025,E09000025
+1,Newham,Newham 15 Minute Neighbourhoods,19959000.0,single,E09000025,E09000025
+1,Nottingham,Transport (Renewing Nottingham Local Streets Programme),18000000.0,single,E06000018,E06000018
+1,Nuneaton and Bedworth,Bedworth (Physical Activity Environment),14950000.0,single,E07000219,E07000219
+1,Pendle,Colne Town Centre (Investment),6531565.0,single,E07000122,E07000122
+1,Peterborough,Living Lab,20000000.0,single,E06000031,E06000031
+1,Plymouth,WTTG (Woolwell to George Transport Scheme),19923910.0,single,E06000026,E06000026
+1,Portsmouth,Transforming the visitor economy,20000000.0,single,E06000044,E06000044
+1,Rotherham,Rotherham - Leisure Economy,19990000.0,single,E08000018,E08000018
+1,Rotherham,Rotherham Town Centre,19549059.0,single,E08000018,E08000018
+1,Salford,Salford Rise (Innovation Zone),13170933.0,single,E08000006,E08000006
+1,Sheffield,Gateway to Sheffield,20000000.0,single,E08000019,E08000019
+1,Sheffield,Attercliffe Regeneration,17041850.0,single,E08000019,E08000019
+1,Somerset,Bridgwater Northern Corridor (Transport Infrastructure Improvement),10058181.0,county,E07000187;E07000188;E07000189;E07000246,E07000188
+1,Southend-on-Sea,Infrastructure Upgrades to Coastal Attractions,19900000.0,single,E06000033,E06000033
+1,Stockton-on-Tees,Stockton South (Town Centre Regeneration),20000000.0,single,E06000004,E06000004
+1,Stoke-on-Trent,"The Goods Yard, Station Masterplan",16000000.0,single,E06000021,E06000021
+1,Stoke-on-Trent,The Town Centres Heritage,20000000.0,single,E06000021,E06000021
+1,Stoke-on-Trent,City Centre Regeneration Area,20000000.0,single,E06000021,E06000021
+1,Sunderland,Sunderland's Housing Eco-system,20000000.0,single,E08000024,E08000024
+1,Tameside,Ashton (Town Centre Regeneration),19870000.0,single,E08000008,E08000008
+1,Thanet,Margate Digital,6306078.0,single,E07000114,E07000114
+1,Thanet,Ramsgate Future,19840000.0,single,E07000114,E07000114
+1,Tower Hamlets,Whitechapel Road (Improvement Programme),9337562.0,single,E09000030,E09000030
+1,Wakefield,Connect Wakefield and Tileyard North Phase 2,20000000.0,single,E08000036,E08000036
+1,Wandsworth,Nine Elms (Music Education Centre),800000.0,single,E09000032,E09000032
+1,West Lindsey,Thriving Gainsborough,10274858.0,single,E07000142,E07000142
+1,Wirral,Woodside (Woodside WaterFront Visitor and Gyratory Reconfiguration),19648873.0,single,E08000015,E08000015
+1,Wolverhampton,Wolverhampton City Learning Quarter,20000000.0,single,E08000031,E08000031
+1,Wyre Forest,"Kidderminster Town Hall, Piano Building and Towpath (Regeneration)",17900000.0,single,E07000239,E07000239
+2,Allerdale Borough Council,Workington Gateway,9586777.0,single,E07000026,E07000026
+2,Ashfield District Council,Science Discovery Centre and Planetarium,3100000.0,single,E07000170,E07000170
+2,Barnsley Metropolitan Borough Council,Barnsley Futures (Barnsley Central),10243422.0,single,E08000016,E08000016
+2,Bassetlaw District Council,Levelling Up Worksop Town Centre,17968564.95,single,E07000171,E07000171
+2,BCP Council,BCP Coastal Communities Infrastructure,19993864.0,single,E06000058,E06000058
+2,Blackburn with Darwen Borough Council,Blackburn Growth Axis Transport Package (Southeast),20000000.0,single,E06000008,E06000008
+2,Blackpool Borough Council,Multiversity,40000000.0,single,E06000009,E06000009
+2,Borough of Broxbourne Council,Waltham Cross Renaissance,14316988.0,single,E07000095,E07000095
+2,Borough of Telford and Wrekin,Broadening Aspirations through Education and Culture,20000000.0,single,E06000020,E06000020
+2,Boston Borough Council,The Rosegarth Square Masterplan,14846596.0,single,E07000136,E07000136
+2,Bristol City Council,Transforming Filwood Broadway,14536470.0,single,E06000023,E06000023
+2,Broxtowe Borough Council,Kimberley Means Business,16539214.0,single,E07000172,E07000172
+2,Cambridgeshire and Peterborough Combined Authority*,Peterborough Station Enhancements and Connectivity,47850000.0,combined_authority,E06000031;E07000008;E07000009;E07000010;E07000011;E07000012,E06000031
+2,Canterbury City Council,Connected Canterbury: Unlocking the Tales of England,19905911.0,single,E07000106,E07000106
+2,Cheshire West and Chester Council,Transforming Ellesmere Port Town Centre,13378478.0,single,E06000050,E06000050
+2,City of Lincoln Council,Lincoln Western Growth Corridor (WGC) - Eastern Transport Access Scheme,20000000.0,single,E07000138,E07000138
+2,Colchester Borough Council,Co-Creation: A Contemporary Colchester City Centre,19663063.0,single,E07000071,E07000071
+2,Copeland Borough Council,Industrial Solutions Hub (iSH) Enterprise Campus,20000000.0,single,E07000029,E07000029
+2,Cornwall Council*,Mid Cornwall Metro,49995000.0,single,E06000052,E06000052
+2,Cumbria County Council,Energy Coast Resilient Routes,17826697.0,county,E07000026;E07000027;E07000028;E07000029;E07000030;E07000031,E07000026;E07000029
+2,Derby City Council,Assemble (Learning Theatre),20000000.0,single,E06000015,E06000015
+2,Derbyshire Dales District Council,Ashbourne Reborn,13373509.0,single,E07000035,E07000035
+2,Devon County Council,Destination Exmouth,15765899.0,county,E07000040;E07000041;E07000042;E07000043;E07000044;E07000045;E07000046;E07000047,E07000040
+2,Dorset Council,Weymouth Waterside Regeneration,19468083.0,single,E06000059,E06000059
+2,Dover District Council,Dover Beacon,18121647.0,single,E07000108,E07000108
+2,East Lindsey District Council,Lincolnshire Wolds Culture and Heritage Programme,8091774.0,single,E07000137,E07000137
+2,Great Yarmouth Borough Council,Great Yarmouth Riverside Gateway,20000000.0,single,E07000145,E07000145
+2,Greater London Authority*,Transforming Colindale and Leyton for all,43166006.0,GLA,E09000002;E09000003;E09000004;E09000005;E09000006;E09000007;E09000001;E09000008;E09000009;E09000010;E09000011;E09000012;E09000013;E09000014;E09000015;E09000016;E09000017;E09000018;E09000019;E09000020;E09000021;E09000022;E09000023;E09000024;E09000025;E09000026;E09000027;E09000028;E09000029;E09000030;E09000031;E09000032;E09000033,E09000003;E09000031
+2,Harlow District Council,The Harlow Arts and Cultural Quarter,19999265.0,single,E07000073,E07000073
+2,Hartlepool Borough Council,Catalysing Hartlepool's Screen Industries Production Village,16453891.0,single,E06000001,E06000001
+2,Herefordshire Council,Hereford City Transport Package,19990449.0,single,E06000019,E06000019
+2,Hyndburn Borough Council,The Accrington Acre: Our Heritage-Led Town Centre,20000000.0,single,E07000120,E07000120
+2,Kent County Council*,Dover Access Improvements,45000000.0,county,E07000105;E07000106;E07000107;E07000108;E07000109;E07000110;E07000111;E07000112;E07000113;E07000114;E07000115;E07000116,E07000108
+2,Kirklees Council,Batley Town Centre,12003148.0,single,E08000034,E08000034
+2,Knowsley Metropolitan Borough Council,Halewood Leisure and Connectivity Improvements,15356140.0,single,E08000011,E08000011
+2,Lancashire County Council*,"Levelling Up East Lancashire: Creating opportunities through greener, safer and healthier travel",49602741.0,county,E07000117;E07000118;E07000119;E07000120;E07000121;E07000122;E07000123;E07000124;E07000125;E07000126;E07000127;E07000128,E07000117;E07000120;E07000122;E07000125
+2,Lancaster City Council*,Eden Project North,50000000.0,single,E07000121,E07000121
+2,London Borough of Barking and Dagenham,'Up the Heathway' - Dagenham Heathway LUF Application,10883067.5,single,E09000002,E09000002
+2,London Borough of Camden,"A Healthy & Connected Neighbourhood: improving the physical and community infrastructure across Gospel Oak, Haverstock, and Kentish Town South",7744517.0,single,E09000007,E09000007
+2,London Borough of Hackney,Releasing the potential of Hackney Central,19045400.0,single,E09000012,E09000012
+2,London Borough of Haringey,Selby Centre Urban Village - Phase 1,20000000.0,single,E09000014,E09000014
+2,London Borough of Lewisham,Lewisham 2025: Unlocking the economic and civic potential of our town centre,19061696.0,single,E09000023,E09000023
+2,London Borough of Sutton,Belmont Rail Frequency Improvement,14121979.0,single,E09000029,E09000029
+2,London Borough of Waltham Forest,Walthamstow Culture for All,17244008.0,single,E09000031,E09000031
+2,Malvern Hills District Council,Malvern Theatres,19941040.0,single,E07000235,E07000235
+2,Mansfield District Council,Mansfield Connect,20000000.0,single,E07000174,E07000174
+2,Norfolk County Council*,King's Lynn Sustainable Transport and Regeneration Scheme (King's Lynn STARS project),24115860.0,county,E07000143;E07000144;E07000145;E07000146;E07000147;E07000148;E07000149,E07000146
+2,North East Combined Authority,Transport Decarbonisation in the North East,19597261.0,combined_authority,E06000047;E08000037;E08000023;E08000024,E06000047;E08000037;E08000023;E08000024
+2,North East Lincolnshire Council,Cleethorpes Masterplan,18412039.0,single,E06000012,E06000012
+2,North Lincolnshire Borough Council,Barton Principal Town Regeneration Project,19703042.0,single,E06000013,E06000013
+2,North Somerset Council,"""If not now, when""? - a Levelling Up bid for the future of Weston-super-Mare, North Somerset",19979570.0,single,E06000024,E06000024
+2,Northumberland County Council,Northumberland Sustainable Transport Access to Jobs,14712547.0,single,E06000057,E06000057
+2,Oldham Metropolitan Borough Council,Green Technology and Innovation Network,20000000.0,single,E08000004,E08000004
+2,Preston City Council,Active Preston: Transforming Our Community Infrastructure,20000000.0,single,E07000123,E07000123
+2,Reading Borough Council,Culture and Community at Minster Quarter,19164000.0,single,E06000038,E06000038
+2,Redcar and Cleveland Borough Council,Connecting People and Place,19999859.0,single,E06000003,E06000003
+2,Richmondshire District Council,Catterick Garrison Town Centre Regeneration project,19008679.0,single,E07000166,E07000166
+2,Rother District Council,"Bexhill; Culture, Community and Skills",19192000.0,single,E07000064,E07000064
+2,Rushmoor Borough Council,Farnborough Leisure and Cultural Hub,20000000.0,single,E07000092,E07000092
+2,Rutland County Council,Rural Innovation in Place - Levelling Up Proposition for Rutland and Melton,22950690.0,single,E06000017,E06000017
+2,Sandwell Metropolitan Borough Council,Haden Hill Leisure Centre,20000000.0,single,E08000028,E08000028
+2,Sedgemoor District Council,Somerset Training Academy for Health & Social Care,19715940.0,single,E07000188,E07000188
+2,Shropshire Council,Smithfield Riverside Redevelopment Programme and Transforming Movement and Public Spaces in Shrewsbury,18701269.0,single,E06000051,E06000051
+2,Slough Borough Council,Destination Farnham Road,9292149.0,single,E06000039,E06000039
+2,South Holland District Council,The South Holland Health and Wellbeing Hub,20000000.0,single,E07000140,E07000140
+2,Southampton City Council,Southampton City of Opportunity - Inclusive Access to Sport,20000000.0,single,E06000045,E06000045
+2,St Helens Borough Council,"Earlestown: Regeneration through Culture, Community and Heritage",20000000.0,single,E08000013,E08000013
+2,Staffordshire County Council,Investing in Mid-Staffordshire's Major Road Network,19836184.0,county,E07000192;E07000193;E07000194;E07000195;E07000196;E07000197;E07000198;E07000199,E07000193;E07000192;E07000197
+2,Staffordshire Moorlands District Council,Regeneration of Leek Town Centre,17110892.0,single,E07000198,E07000198
+2,Swale Borough Council,Sheerness Revival,20000000.0,single,E07000113,E07000113
+2,Tees Valley Combined Authority,Tees Valley: Connecting our most deprived communities to opportunity through active travel,17784924.0,combined_authority,E06000005;E06000001;E06000002;E06000003;E06000004,E06000005;E06000001;E06000002;E06000003;E06000004
+2,Tendring District Council,Clacton Civic Quarter,19958224.0,single,E07000076,E07000076
+2,The Borough Council of Gateshead,"Transforming the visitor economy; Gateshead Quays and The Sage, an Arena Conference and Exhibition Centre",20000000.0,single,E08000037,E08000037
+2,The District Council of Folkestone and Hythe,Folkestone - A Brighter Future,19791819.0,single,E07000112,E07000112
+2,Torridge District Council,Appledore Clean Maritime Innovation Centre,15587980.0,single,E07000046,E07000046
+2,Trafford Borough Council,The Redevelopment of Partington Sports Village,18276313.0,single,E08000009,E08000009
+2,Walsall Metropolitan Borough Council,Willenhall Garden City,20000000.0,single,E08000030,E08000030
+2,West Devon Borough Council,West Devon Transport Hub,13455000.0,single,E07000047,E07000047
+2,West Yorkshire Combined Authority*,West Yorkshire Levelling Up - Bus Enhancement Package,41248832.0,combined_authority,E08000032;E08000033;E08000034;E08000035;E08000036,E08000032;E08000033;E08000034;E08000035;E08000036
+2,Wigan Council,Haigh Hall,20000000.0,single,E08000010,E08000010

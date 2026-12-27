@@ -1,0 +1,762 @@
+# Entries for the index. The format is described at the top of tools/book_index.py. Order here does not matter.
+A428 road = 11:legal challenge that turned out
+accountability
+  - for the electricity grid = 11:No one person is accountable ; S:No one person does ; R11.5
+  - of Local Enterprise Partnerships = 3:Each had a local or combined authority ; 3:But the department still did not
+  - of mayors and strategic authorities = 2:Before the devolution of money ; 3:The arrangements for holding
+additionality -> deadweight (paying for what would have happened anyway)
+adult education and skills
+  - Adult Skills Fund, local control of = 7:The adult education budget, now called .. By 2026 over two-thirds ; 7:Strategic authorities with a
+  - effect of local control = 7:For this report, the seven areas .. The test is a weak one ; C:This compares the seven areas ; P:No clear difference in the rate ; 7:Local control has not ; R8.4
+  - Heseltine’s proposals = 1:The budget for vocational training ; 7:Heseltine wanted the budget for vocational ; A:That the budget for vocational training
+  - legal duty to provide = 7:Since April 2026 strategic authorities
+  - London’s scheme = 7:The London scheme has .. In a survey almost half (46%)
+  - numbers taking part = 7:Across England, 3.2 million adults ; 7:The number of adults
+  - records of who learns and who pays = R8.4 ; 7:And because the figures
+  - results of courses = 12:A review of the evidence on further ; R12.5 ; 7:In a survey almost
+  - spending = 7:Spending did not fall in
+  >> apprenticeships; English classes for adults; further education; training by employers; training for people out of work
+advice for firms -> business support
+aerospace industry = 4:aimed at sectors such as aerospace ; 4:Support for the aerospace and car
+Airports Commission = 6:It asked an Airports Commission ; 6:The Airports Commission reported in ; A:60 | That the government
+airport capacity in the South East
+  - Heathrow, third runway at = 6:The Airports Commission reported in .. The aim is a decision ; P:A policy for a third runway ; 6:Ministers now want a
+  - Heseltine’s proposal and the reply = 1:On infrastructure, Heseltine asked ; 1:It rejected five recommendations ; 6:One was airport capacity .. The government accepted the points ; A:That the government clarify urgently
+Alonso and Andrews (study of City Deals) = 3:Alonso and Andrews looked at .. The areas in the first wave
+apprenticeships
+  - earnings after = 12:A study published by the Centre for Vocational .. Qualifications are graded by level ; 12:A review of the
+  - finishing = 12:At least one-third of those ; 12:The Education and Skills Funding Agency, which was then ; R12.2
+  - Heseltine’s proposal = 1:The budget for vocational training ; 7:Heseltine wanted the budget for vocational ; A:That the budget for vocational training
+  - kept by central government = 7:Apprenticeships stayed with central ; S:Most of the budget for adult skills is now
+  - payments to employers = S:How to pay employers for young ; 12:In December 2026 the Prime Minister ; R12.1
+  - rules since August 2026 = 12:The government is changing the rules
+  - short courses (apprenticeship units) = 7:What it introduced, from April ; 12:There are also new ; R12.3
+  - value for money = 12:There were doubts about what ; R12.1
+  - women’s earnings after = 12:Women gained less
+Apprenticeship Levy = 7:Large employers pay an ; 12:Since April 2017 employers with .. There were doubts about what
+artificial intelligence, use of in this report = S:The report was written with artificial ; S:Every sentence that states a ; B:The report was researched, written .. They show that a sentence says ; C:An AI agent that had not seen .. Each analysis was also
+asylum, people who have applied for = 8:letting people who have applied
+Austria: non-compete clauses = S:When Austria made them ; 10:Austria made them unenforceable ; R10.5
+Banner, Lord = 6:Lord Banner KC, a barrister .. He recommended fewer chances
+Bath Western Riverside = 3:The panel did find that the money
+Be the Business Digital = 10:A separate programme, Be the
+bidding for funds
+  - cost of = S:Bids have been put at £20,000 ; 2:The department’s own analysis found ; 8:One estimate of the average cost of a bid ; 9:Estimates of what a bid costs ; 9:Preparing the bids to those rounds ; 2:The rules also changed ; 2:The NAO, which had
+  - reduction of, and exceptions to it = 2:Places should not have to keep ; 9:In its plans for council funding ; R9.1 ; 2:In the third round ; 2:A formula now decides
+  - Heseltine’s case for = 2:Local areas would compete for it ; A:That local partnerships bid
+  - National Audit Office on = 2:The NAO did not object ; 2:The NAO, which had
+  - unequal results of = 9:There is also a question of fairness .. Preparing the bids to those rounds ; fig:luf ; S:**How to share out money
+  - whether it picks better projects = 9:It is not known whether competition
+  >> formulas for sharing out money; Levelling Up Fund; Towns Fund; grants for research
+Bloom, Nicholas = 10:Nicholas Bloom and two .. The help was expensive
+bonus for staying in work
+  - case against = S:The trial is old ; 12:It did not work for everybody .. Some of the jobs may have been won at the expense ; 8:The bonus for staying ; 8:It is graded moderate
+  - cost = S:What the trial offered, which ; S:As a guide, offering what ; 8:As a guide, the help given ; 12:The scheme cost about ; 8:The three policies to carry out now are left
+  - grade given to the evidence = 8:The bonus for staying in work might .. It is graded moderate because ; 8:12.6 | Pay long-term unemployed ; R12.6
+  - recommendation = S:The Department for Work and Pensions ; R12.6
+  - results of the trial = S:In a large British trial ; 12:Between 2003 and 2005 .. It worked for this group ; R12.6
+bootcamps = 7:Three funds, for adult skills
+Bristol = 9:Manchester and Bristol then have ; fig:cities
+British Business Bank = 5:It launched the British Business Bank .. Relative to the size of ; A:That government ensure the availability ; 5:The government agreed about ; R10.4
+  >> Start Up Loans
+British Patient Capital = 5:In 2018 the Bank set up British
+Budget of October 2026
+  - business rates = 9:In the Budget of October 2026
+  - cuts to investment = 11:In October 2026 the Budget cut
+  - non-compete clauses = 10:In the Budget of October 2026
+Build Back Better = 4:The industrial strategies of 2011 ; 4:Build Back Better followed ; 4:In 2021 Build Back Better announced
+builders
+  - land held by = 11:The CMA saw no evidence
+  - pace of building = 11:Homes can be slow to appear
+  - payments for infrastructure = 11:Agreements on what developers pay ; 11:Councils get very limited .. Parliament passed a law for ; R11.2 ; S:Planning authorities that are ready ; 11:It also blamed a
+business advice -> business support
+Business Basics Programme = 10:One of the later Business Basics ; 10:The Business Basics Programme allotted .. The final report wanted
+business department -> Department for Business, Innovation, Science and Trade
+Business Growth Service = 5:The plan launched a Business Growth
+Business Link = 5:They took the place of Business Link ; 10:It also looked at Business Link
+Business Productivity Review (2019) = 5:The government took up the argument
+business rates
+  - growth in, kept by mayors = 9:From April 2027 mayoral authorities ; R9.3
+  - plan for councils and mayors to keep all = S:Whether councils and mayors should ; 9:Before the end of the decade it .. The grants to be given up ; R9.2
+  - share for mayors = 3:Under the Fiscal Devolution Roadmap ; 9:From 2027–28 mayors will receive ; 9:From April 2027 mayoral authorities ; R14.4
+  - zones that keep growth for 25 years = 9:The government is supporting nine
+business support
+  - how a scheme can look better than it is = 10:The UK’s Growth Vouchers Programme was run .. The voucher trial raised one ; 5:Leaders who drop out may ; 10:SQW also found that ; R10.1
+  - Heseltine’s proposals = 1:Chambers of commerce, with a bigger ; 5:Chambers of commerce, perhaps with a stronger ; A:That government and the private sector collaborate ; A:69 | That LEPs and
+  - plan to evaluate before funding = R10.1
+  - studies of advice = 10:The What Works Centre for Local .. It also looked at Business Link ; 5:The evaluators compared firms ; 10:The result was modest.
+  - technology, subsidies for = 10:Help to Grow: Digital was .. The evidence indicates that some ; R10.3
+  - what trials can detect = 10:A trial shows whether help .. Take a grant of £315,000 ; 10:Scale UK Connect, a
+  >> Business Basics Programme; finance for small firms; Growth Hubs; Growth Vouchers Programme; management; Start Up Loans
+Cabinet Office
+  - recommendations for = WHO:Cabinet Office
+Cable, Vince = 4:Vince Cable, Business Secretary ; 4:The IfG thought that the lack
+Cameron, David = S:In 2012 the Prime Minister, David ; 1:In March 2012 the Prime
+car industry = 4:Support for the aerospace and car
+careers advice = A:That the existing budget lines
+Centre for Cities
+  - cost of bids = 9:Centre for Cities put it
+  - devolution and growth = 9:Centre for Cities and the Resolution
+  - fragmented grants = 1:In 2023 the think tank Centre
+  - housing = 11:Centre for Cities puts the shortage ; 11:Centre for Cities thinks that this
+  - weak firms = 5:Centre for Cities disagreed
+Centre for Vocational Education Research = 12:A study published by the Centre for Vocational .. Qualifications are graded by level ; 12:The levy may not have been
+chambers of commerce = 1:Chambers of commerce, with a bigger ; 1:considering a law to give chambers of commerce ; 5:Chambers of commerce, perhaps with a stronger .. The government agreed about management ; A:Stated that the chambers of commerce ; A:That local authorities publish the list ; A:That government and the private sector collaborate ; A:69 | That LEPs and
+Cheadle = 2:Cheadle, the lowest-scoring
+China: help for managers = 10:In China 2,800 managers
+cities outside London
+  - building homes in = 11:On this estimate building in the big
+  - City Deals and = 9:So the big cities matter ; 3:The clearest gains were ; 3:On the central estimates
+  - how far they fall short = S:More still could be gained ; 8:If England’s eight largest cities ; 9:In much of western Europe .. So the big cities matter ; fig:cities ; C:This uses figures from the OECD
+City Deals = 3:Most of the English evidence .. If there were gains, both ; 9:One study of the City Deals
+civil service
+  - Heseltine’s proposals = A:That, at the earliest opportunity .. That ministers and permanent secretaries ; A:That the Cabinet Office work with .. That Civil Service Learning be recreated
+Clark, Greg = 4:When Theresa May became ; 4:The IfG thought that the lack
+closing reports on strategies, funds and bodies = R14.4
+Colombia: help for managers = 10:Cheaper help was tried in
+combined authorities -> strategic authorities
+Committee of Public Accounts -> Public Accounts Committee
+Community Infrastructure Levy = 11:They can choose to charge a ; R11.2
+comparison groups
+  - need for = 4:Of 34 evaluations it assessed ; 8:The plan for evaluating devolution should ; 9:By then there may be nowhere ; 3:Every LEP had received ; R9.4 ; 12:There was little evidence
+  - weakness of comparing users with non-users = 10:The UK’s Growth Vouchers Programme was run .. One of the later Business Basics ; 5:The evaluators compared firms ; 10:SQW also found that
+  >> randomised trials
+Competition and Markets Authority (CMA)
+  - housebuilding = 11:The Competition and Markets Authority .. If it is very uncertain whether ; 11:The CMA came to a similar ; 11:The CMA saw no evidence ; R11.1
+  - non-compete clauses = 10:The Competition and Markets Authority (CMA) favours ; R10.5
+  - charges on developers = 11:If a charge is clear ; R11.2 ; 11:It also blamed a
+competitive funding -> bidding for funds
+costs of the recommendations = S:New money is needed for five ; 8:The total is not known .. As a guide to the cost of evaluation
+council housing = 11:In December the government promised more ; 11:The same estimates would be useful
+councils
+  - capacity to plan and bid = 2:Councils often have few schemes ; 2:Councils lacked the staff and ; 9:Part I found the same problem ; R9.5 ; 2:If a council wanted
+  - duty to consider economic development = 1:Local authorities would have a new ; A:A new overarching legal duty
+  - elections to = A:That local authority council members
+  - funding and need = 9:Councils have less to spend .. The settlement for 2026–27 ; R9.2 ; S:Whether councils and mayors should
+  - grants, number of = 9:In 2022/23 alone there were ; 14:A third of the 366 grants
+  - single (unitary) councils = 1:England had 353 principal ; 1:All areas of England outside London with ; 1:moving areas outside London with two tiers ; 3:Heseltine also wanted every area ; A:That all two-tier English
+  >> bidding for funds; devolution
+Coyle, Diane = 14:Two researchers, Diane Coyle
+deadweight (paying for what would have happened anyway)
+  - apprenticeships = 12:There were risks, it said, that ; 12:Counting how many apprentices start ; R12.1 ; S:**How to pay employers for
+  - British Business Bank = 5:How much of this would have
+  - software vouchers = 10:The evidence indicates that some ; R10.3
+  - Start Up Loans = 10:Some of them would have found
+  - training by employers = S:Pay employers across the country ; 12:The evaluators estimated that 85 ; R12.4
+Dearden, Lorraine = 12:Lorraine Dearden and two
+Dechezleprêtre, Antoine = 13:Antoine Dechezleprêtre and .. The effect was much larger ; 13:Dechezleprêtre’s team had found the opposite
+Defra -> Department for Environment, Food and Rural Affairs (Defra)
+Denmark: language classes for refugees = S:Refugees in Denmark who were ; 12:Refugees accepted by Denmark ; 12:In Denmark the benefits were
+Department for Business, Innovation, Science and Trade
+  - changes to = 4:When Theresa May became ; 4:Trade had been part of the ; 8:The Department for Business and Trade was
+  - recommendations for = WHO:[Bb]usiness department
+Department for Education (DfE)
+  - recommendations for = WHO:DfE
+Department for Energy Security and Net Zero (DESNZ)
+  - recommendations for = WHO:DESNZ
+Department for Environment, Food and Rural Affairs (Defra)
+  - cost of creating = 4:the Department for Environment, Food
+  - recommendations for = WHO:Defra
+Department for Transport = 11:An evaluation made for the Department ; 2:The commitments from 2025–26 to ; 2:The Department for Transport, for
+Department for Work and Pensions (DWP)
+  - adult skills, responsibility for = 7:Within central government, responsibility
+  - cost of creating = 4:the Department for Work and Pensions
+  - recommendations for = WHO:DWP
+departments, reorganisation of = 2:The department responsible for local ; 4:Reorganising is expensive too .. By 2026 the IfG saw ; 8:Government departments were reorganised
+deprived areas
+  - adult learners in = 7:In the most disadvantaged fifth
+  - council funding in = 9:In 2022–23 councils in the most ; R9.2
+  - earlier programmes for = 9:Three earlier programmes have been .. A mayor with a growth fund ; S:**What to do with new
+  - new fund for = S:What to do with new money ; 9:The government has also promised new ; R9.1 ; R9.4
+  >> Levelling Up Fund; Pride in Place
+DESNZ -> Department for Energy Security and Net Zero (DESNZ)
+detectable effects
+  - for grants and vouchers = 10:A trial shows whether help .. Take a grant of £315,000 ; C:It also works out
+  - for the Local Growth Fund = 3:Better records would not have ; C:The first part compares growth
+  - for whole areas = 10:Whole areas are harder still .. The government is now running ; fig:tests ; C:The second works out how often ; R8.1 ; R9.4
+  - to be stated in advance = R10.1 ; R14.2 ; R9.4 ; 8:Where firms, people or ; 10:Scale UK Connect, a
+developers -> builders
+development consent orders -> infrastructure projects, approval of
+development corporations = 1:a new development corporation involving ; A:That the government set up a new Development
+devolution
+  - aims and coverage = S:Mayors are being given powers ; 3:The white paper of 2024 also .. By June 2026 there were ; 9:The government wants devolution deals ; 2:In 2022 the Levelling Up ; 9:The government now says
+  - growth and, evidence on = 2:The white paper also claimed ; 3:The claim in the 2024 white ; 9:*Hope for Britain*, the government’s ten .. Neither the study of 21 ; 3:Evidence that investing and ; 3:Most of the English ; 3:Raja and Larsson looked
+  - Heseltine’s case for = 1:He thought the same was .. His remedy was to pool ; 1:Local government spent around ; 1:He welcomed what the
+  - Institute for Government’s advice on = 3:The Institute for Government (IfG)
+  - testing the effect of = S:How to find out what each new ; 9:In 2025 it commissioned a study ; R9.4 ; R8.1 ; 3:Some devolution deals came ; 8:The plan for evaluating
+  >> City Deals; Integrated Settlements; mayors; strategic authorities; tax, sharing of with mayors; adult education and skills
+Devon & Torbay = 3:Devon & Torbay had
+DfE -> Department for Education (DfE)
+displacement (gains made at others’ expense)
+  - between places = S:Another may simply have moved ; 2:The evaluators thought that these were ; 9:The Local Enterprise Growth ; 9:When taxes are devolved there is a further risk ; 10:Jobs that had only moved ; 9:Three earlier programmes have been ; R9.4
+  - between workers or firms = 10:The voucher trial raised one ; 12:Some of the jobs may have been won at the expense
+drawing lots -> lottery, choosing by
+DWP -> Department for Work and Pensions (DWP)
+Eastern Green Links = 11:The Eastern Green Links
+economic growth
+  - barriers to, reported by businesses = 4:Businesses told the Advisory Council
+  - meaning of = 1:Growth here means
+  - what might add most to = S:The biggest gains that this ; 8:Decisions already taken are worth .. If England’s eight largest cities ; fig:gains
+  >> productivity
+electricity grid
+  - rewards and penalties for network companies = 11:No one person is accountable ; R11.5
+  - cost of delay = 8:The electricity grid is left out ; 11:According to one estimate, delays ; 11:When the lines cannot carry
+  - household bills = 11:Households pay for the grid
+  - late projects = S:In March 2026, 50 of the 56 ; 11:Upgrades have been slow to ; R11.5
+  - person in charge of = 11:No one person is accountable ; R11.5 ; S:Name one person, and tie
+  - queue to connect = 6:There was also a long queue
+  - time taken to build lines = 6:In 2022, when new lines and equipment
+Employment Retention and Advancement -> bonus for staying in work
+energy policy = 1:He also wanted a definitive ; 6:The other was energy, where ; 6:Heseltine had asked for a policy ; A:That the government set out a definitive
+  >> electricity grid; environmental standards for energy projects
+English classes for adults
+  - cost = S:In the example that the national rules ; 12:The national rules for adult courses set
+  - demand for places = S:In England 66% of the providers ; 12:When 162 providers in England were
+  - Danish classes for refugees, compared with = 12:Refugees accepted by Denmark
+  - trial in England = 12:The government has tested community
+  - French classes for immigrants, compared with = 12:A study in France is less
+  - Massachusetts = S:In Massachusetts people who got ; 12:In Framingham, Massachusetts ; 12:The researchers took the
+  - recommendation = R12.7 ; S:Mayors who control a budget ; S:**First step.** In England
+English Devolution White Paper (2024) = 2:The English Devolution White Paper of .. The white paper also claimed ; 3:Heseltine also wanted every area .. The white paper of 2024 also ; 3:The claim in the 2024 white
+enhanced R&D intensive support (ERIS) = 13:A separate scheme, enhanced ; R13.1 ; R13.4
+environmental standards for energy projects = 11:Five offshore wind farms were ; R11.4
+error and fraud in claims for research tax relief = 13:After HMRC began to check ; R13.2
+European Union
+  - funds from = 3:But differences in how much ; A:That the government streamline its management
+  - British influence on = A:That the government continue to promote .. That government departments develop greater
+evaluation
+  - of five-year budgets for roads = 11:An evaluation made for the Department .. The evaluators did not set out to
+  - cost of = 4:Only four had a ready estimate ; 8:As a guide to the cost of evaluation
+  - legal timetable for, in tax = R14.3 ; 14:No law says when
+  - of major projects = 4:In 2019 the Prime Minister’s ; 14:In April 2025 the Evaluation .. Treasury guidance now says ; R14.2 ; S:A review published in ; 11:The government does not
+  - of policies in general = 4:Three reviews, in 2013 .. In 2021 the NAO found that
+  - of tax reliefs = S:The government often cannot show that it planned ; 14:When the NAO looked at .. The NAO judged that some evaluations had ; R14.3 ; 8:As a guide to
+  - when to test a scheme first, and when to start it = S:Hold back a promising scheme ; 10:Is it worth waiting for .. A rule that every scheme ; fig:check ; C:The third part works out what ; R10.1 ; 8:The three policies to carry out now should
+  >> comparison groups; detectable effects; randomised trials
+Evaluation Task Force = 4:and created an Evaluation Task ; 14:In April 2025 the Evaluation .. Treasury guidance now says
+  - recommendations for = WHO:Evaluation Task Force
+evidence for the recommendations, grades of = S:Each of the 35 recommendations ; 8:For most of the recommendations the .. No recommendation is graded strong ; B:The recommendations are the
+finance for small firms = 5:On finance, Heseltine wanted .. Relative to the size of ; A:That government ensure the availability ; 5:And the government would ; 10:Since 2012 the government’s
+  >> British Business Bank; Start Up Loans
+fire safety -> second staircases in blocks of flats
+firms
+  - best and typical = 5:The Office for National Statistics .. Factors such as size, age ; P:One of Heseltine’s arguments was ; 5:In the firms that ; 5:Over 1997 to 2019,
+  - Heseltine on the average firm = 1:He was critical of business ; 5:The UK’s performance is judged
+  - smallest = 5:It did find that the smallest
+  - weakest (the ‘long tail’) = 5:The case for the long .. Centre for Cities disagreed ; 5:For this report, the same .. Haldane may still be right ; C:This uses official figures for output per job ; 5:It is less clear ; P:But on the one
+  >> business support; management
+Fiscal Devolution Roadmap -> tax, sharing of with mayors
+foreign takeovers = 1:greater government interest in ; A:That the government take a greater
+formulas for sharing out money = 2:A formula now decides the share ; 9:Competition also spread the money ; R9.1 ; C:This compares the awards made ; S:**How to share out money ; 9:The settlement for 2026–27,
+France: language classes for immigrants = S:In France people who were assigned ; 12:A study in France is less ; R12.7
+further education = 7:The government has an index ; 7:Further education is not yet ; 12:A review of the evidence on further ; A:That all FE learning providers ; R12.5
+  >> adult education and skills
+Future High Streets Fund = 2:A companion scheme, the Future .. Within those limits, footfall
+Getting Building Fund = 3:In April 2023 the department commissioned ; 3:What exists is an
+Good Growth Funds = 9:The ten-year plan says that it ; R9.1
+Government Major Projects Portfolio -> major projects of government
+grants for research
+  - European scheme (SME Instrument) = S:A study of a similar ; 13:A European scheme called the
+  - lottery for borderline cases = R13.3 ; S:**First step.** By December
+  - recommendation to reopen = S:By December 2025 the grants ; R13.3 ; 13:The clearest step to
+  - Smart Grants = S:The firms that won them, most .. Smart Grants came to £531 ; 8:Smart Grants promised £531 ; 13:In the UK there were .. The return to date, estimated ; R13.3
+  - Smart Grants, successors to = 13:Smart Grants had been paused
+  - studies of = 13:!The What Works Centre for Local ; S:**What they did.** Smart ; 13:The evidence suggests that ; R13.3
+  - tax relief and, together = S:Cut tax relief for small ; 13:Grants and tax relief also .. Few studies have compared grants ; R13.4
+  - United States Air Force = S:When the US Air Force ; 13:There is also some evidence
+grants to councils -> councils
+Great British Grid = 11:It also says that Ofgem will
+Greater London Authority -> London
+Greater Manchester = 2:Greater Manchester and the West .. !The first two settlements began ; 3:Greater Manchester set up the
+  >> Manchester
+Growth Catalyst = 13:Smart Grants had been paused
+Growth Deals -> Local Growth Fund
+Growth Hubs = 5:Growth Hubs are local services .. The use of such support has fallen ; 10:Some of the good results ; P:Firms that used a Growth Hub ; 5:The other is the
+Growth Vouchers Programme = 10:The UK’s Growth Vouchers Programme was run .. The voucher trial raised one ; 10:For the Growth Vouchers it
+Haldane, Andrew = 5:The case for the long ; 5:Haldane may still be right
+Hawaii: non-compete clauses = S:In Hawaii newly hired technology ; 10:Hawaii banned them for technology ; R10.5
+Heathrow Airport -> airport capacity in the South East
+Help to Grow: Digital = 10:Help to Grow: Digital was .. The evidence indicates that some ; R10.3
+Help to Grow: Management = 5:Help to Grow: Management, announced .. The government’s 2026 update on ; R10.2 ; 5:One is Help to
+Heseltine, Michael
+  - proposals for skills = 7:Heseltine wanted the budget for vocational
+  - proposals for local growth funding = 2:Apart from the grant that
+  - proposals for local leadership = 3:Local Enterprise Partnerships (LEPs) did
+  - proposals for infrastructure and planning = 6:Heseltine proposed that the Planning Inspectorate
+  - proposals for firms = 5:The UK’s performance is judged
+  - proposals for central government = 4:Heseltine proposed that the government should
+  - proposals in outline = 1:Four changes were at the .. He expected readers to say
+  - career = 1:Michael Heseltine had left a
+  - what he thought was wrong = 1:He thought the same was ; 1:Local government spent around .. He was critical of business
+  >> *No Stone Unturned* (Heseltine’s report, 2012)
+higher education = A:That Industry Councils work with .. That Higher Education courses should
+Hilber, Christian = 11:The economists Christian Hilber and ; 11:Councils get very limited
+HM Revenue and Customs (HMRC)
+  - evaluation of tax reliefs by = 8:HM Revenue and Customs (HMRC), the ; 14:When the NAO looked at .. The NAO judged that some evaluations had ; R14.3 ; S:A review published in
+  - recommendations for = WHO:HMRC
+  - research tax relief, control of = 13:HMRC expected the small firms .. After HMRC began to check ; R13.2
+HM Treasury
+  - approval of projects = R14.2
+  - recommendations for = WHO:Treasury
+HMRC -> HM Revenue and Customs (HMRC)
+homes
+  - planning and prices = 11:One study suggests that planning .. The two estimates, 35% and
+  - speed of building = 11:Homes can be slow to appear
+  - where building adds most to output = 8:Where homes are built makes ; 11:Does it matter where homes .. So the choice between these two ; fig:homes ; R11.6 ; C:This spreads 1.5 million homes ; C:A few of the
+  - why more are not built = 11:Three things are said to hold .. If it is very uncertain whether ; 11:The CMA saw no evidence
+  >> council housing; planning permission; second staircases in blocks of flats
+*Hope for Britain* (ten-year plan, 2026) = 4:In December 2026 the government
+  - apprenticeships = 12:In December 2026 the Prime
+  - devolution = 9:*Hope for Britain*, the government’s ten ; 9:The government’s ten-year plan, published
+  - local funding = 9:The ten-year plan says that it
+  - planning and land = 6:In December 2026 the government ; 11:In December the government’s ten-year plan ; 11:Its ten-year plan promises to
+  - research = 13:The government’s ten-year plan of December
+  - big cities = 9:The government’s plan makes a similar
+housing -> homes
+housing need formula = 11:If they went where output per ; 11:So the choice between these two ; R11.6 ; 8:Building them where output per ; C:The plan had set
+HS2 = S:In 2020 the first phase of ; 6:The high-speed railway from London was .. HS2 is now treated as ; R11.3 ; C:Without HS2 the rise
+immigration = 8:Some policies that affect growth ; A:That the Home Office undertake .. That government accelerate the pace
+income tax, share of for mayors = S:A share of income tax ; 3:Under the Fiscal Devolution Roadmap ; 9:A share of income tax is ; R9.3 ; 3:It also suggested a pilot
+India: help for textile firms = 10:One experiment was in India .. The help was expensive
+industrial strategies
+  - bodies that monitor = 4:The Industrial Strategy Council was set up in 2018 .. Those two ministers also set ; R14.1 ; 4:The body set up
+  - how often replaced = S:The national strategy for growth ; 4:Heseltine wanted one long-term strategy ; 4:In 2017 the Institute for .. The IfG thought that the lack
+  - Modern Industrial Strategy (2025) = 4:It was marked as withdrawn ; 4:The first annual report appeared ; 4:Reporting on the Modern
+  - National Growth Strategy proposed = 4:Heseltine proposed that the government should ; A:That the government produce an overarching
+  - strategy of 2017 = 4:When Theresa May became ; 14:The Industrial Strategy Council was set .. The government abolished the
+  >> sectors of the economy
+Industrial Strategy Advisory Council = 4:Its successor, the Industrial ; 4:The present Industrial Strategy .. In 2026 a new Prime ; 4:Reporting on the Modern
+Industrial Strategy Council = S:By 2021 the body that monitored ; 4:The Industrial Strategy Council was set up in 2018 ; 14:The Industrial Strategy Council was set .. The government abolished the ; R14.4
+infrastructure
+  - budgets for = S:How to budget for infrastructure ; 11:One cause is that the money .. It is changing again ; R11.3 ; 8:More than three quarters ; C:For steady budgets and
+  - cost overruns = 11:The National Infrastructure Commission found .. So the published cost of the typical ; fig:overruns ; C:This compares the cost and end ; 6:The main reasons for
+  - pension funds and = 1:He also wanted a definitive ; A:That the government initiate discussions
+  >> electricity grid; HS2; major projects of government
+infrastructure projects, approval of
+  - deadlines, records of = R8.2 ; 6:How many of these
+  - legal challenges to = 6:Legal challenges have become more .. He recommended fewer chances ; 6:The Court of Appeal ruled ; 11:A legal challenge that turned ; 11:A new law would
+  - staff and = 6:The courts are only one
+  - time taken = S:From the first plans to the end ; 6:Infrastructure projects of national importance, such as .. The typical decision has hardly slowed ; C:This times applications for ; 6:A government plan of ; P:**Big infrastructure decisions** | Partly ; R8.2
+Innovate UK = 13:In the UK there were
+  - recommendations for = WHO:Innovate UK
+Institute for Fiscal Studies (IFS)
+  - Apprenticeship Levy = 7:The Institute for Fiscal Studies
+  - bidding = 9:It is not known whether competition
+  - council funding = 9:The government stopped making full
+  - devolution = 9:The Institute for Fiscal Studies ; 9:The IFS points out that there
+Institute for Government (IfG)
+  - centre of government = 4:In a report of 2026 the .. Part of the answer, for
+  - changing strategies = 4:In 2017 the Institute for .. The IfG thought that the lack
+  - devolution = 3:The Institute for Government (IfG) ; 9:The Institute for Government (IfG), which ; 9:Many studies find that
+  - levelling up funds = 9:Estimates of what a bid costs .. There is also a question
+Integrated Settlements = 2:The English Devolution White Paper of ; 2:Greater Manchester and the West .. There were still problems ; R8.1
+  - seven authorities with = 2:In 2026–27 seven of the 18 ; 8:Seven authorities have an
+interest rates and house prices = 11:Ian Mulheirn, writing for
+Javid, Sajid = 4:Sajid Javid, who took over
+jobs moved from next door -> displacement (gains made at others’ expense)
+judicial review -> infrastructure projects, approval of
+land
+  - gain in value from planning permission = 11:Land becomes much more valuable ; 11:Its ten-year plan promises to ; R11.2
+  - held by builders = 11:The CMA saw no evidence
+  - public, surplus = A:That the Government Property Unit
+language classes -> English classes for adults
+Leeds = fig:cities ; 9:The eight are Birmingham
+legal challenges -> infrastructure projects, approval of
+LEPs -> Local Enterprise Partnerships (LEPs)
+Letwin, Oliver = 11:Oliver Letwin’s review of
+levelling up funds, spending of = 9:By December 2023 only just ; 2:By 31 March 2023
+  >> Levelling Up Fund; Towns Fund; UK Shared Prosperity Fund
+Levelling Up Fund
+  - amount and purpose of = 2:The Levelling Up Fund, announced
+  - bids and awards = 2:The first two rounds drew .. Measured by value, 59% of ; 2:In the third round the department
+  - compared with formulas and with chance = 9:Competition also spread the money ; C:This compares the awards made
+  - councils that got nothing = 9:But among those councils the amounts ; fig:luf ; C:Councils that did not
+  - late projects = 2:Many of the projects ran late
+  - need, use of an index of = 2:Places still had to bid ; 9:By the government’s own index
+  - impact evaluation put off = 2:In 2023 the department had not yet commissioned
+  - rules changed during = 2:The timetables of the different
+Levelling Up White Paper (2022) = 2:Its own Levelling Up White ; 2:In 2022 the Levelling Up
+Liverpool = 1:The other was the 18 months ; fig:cities ; 9:The eight are Birmingham
+Local Development Orders = A:That the government consider the effectiveness
+Local Enterprise Growth Initiative = 9:The Local Enterprise Growth
+Local Enterprise Partnerships (LEPs)
+  - boundaries and boards = 3:The government agreed to both .. The government had not told ; 3:A government review in 2018 ; A:That the government invite LEPs .. That, in light of the new
+  - end of funding for = 2:LEPs would lose the government’s support ; 3:In 2023 the government decided
+  - Heseltine’s plans for = 1:The money would go to Local ; 3:Local Enterprise Partnerships (LEPs) did ; A:That all LEPs, taking full .. That the government allocate LEPs ; A:7 | That, in light
+  - negotiation of money = 2:The government’s response in 2013 kept the single fund ; 3:The competition for money was ; A:4 | That all LEPs,
+  - staffing and openness = 3:Most of them thought that they were short .. Openness improved
+local government -> councils
+Local Growth Fund
+  - amount and shape of = 1:in 2013 it confirmed a ; 2:The government’s response in 2013 .. That was much less than Heseltine had ; 2:Part of the money was already .. Nor was it clear how
+  - growth in areas that got more = 3:Better records would not have ; fig:lgf ; C:The first part compares growth
+  - Levelling Up Fund compared with = 9:The earlier Local Growth Fund
+  - results never measured = S:What the £12 billion Local ; 2:By 2019 the department had .. The department had not evaluated ; 3:What the £12 billion Local .. What exists is an evaluation ; P:In 2019 the department in charge ; R8.1
+Local Industrial Strategies = 3:LEPs would be given a single
+local plans for building
+  - effect of adopting = 8:It supposes that a guarantee ; 11:What does adopting a plan .. A plan that binds the ; fig:refusals ; C:This follows 322 planning ; S:**How far planning rules should ; R11.1 ; C:Without London, or when
+  - guaranteed permission under = S:Guarantee permission for building that follows ; R11.1
+  - out of date = 11:And fewer than 40% of
+  - present policy on = 11:National policy published in August ; R11.1
+Local Skills Improvement Plans = 7:In July 2026, 39
+London
+  - adult skills scheme = 7:The London scheme has .. In a survey almost half (46%)
+  - development corporation proposed = A:That the government set up a new Development ; 1:They were: moving areas
+  - homes in = 11:The first pattern would put
+  - productivity in = 9:The eight cities are far ; 9:The kinds of industry
+  - refusals of large schemes in = 11:But much of that is London ; C:The second review found that
+lone parents = 12:Two groups of lone parents ; R12.6
+‘long tail’ -> firms
+lottery, choosing by
+  - apprenticeship payments = R12.1 ; S:**How to pay employers for
+  - bonus for staying in work = R12.6 ; S:**First step.** The Department ; 12:A draw decided who
+  - English classes = 12:In Framingham, Massachusetts ; R12.7 ; 12:The government has tested community ; S:**What they did.** In ; S:Mayors who control a
+  - grants for research = R13.3 ; S:**First step.** By December
+  - places to get a fund for deprived areas = R9.4 ; S:**What to do with new ; R9.1
+  - reasons for = S:In all three a draw ; R9.4 ; R13.3
+  - help for managers = R10.2
+Low Pay Commission = 4:Some growth policies have lasted
+major projects of government
+  - cost and dates = 11:The government’s own yearly lists .. So the published cost of the typical ; fig:overruns ; C:This compares the cost and end ; 6:The government keeps a
+  - evaluation of = 4:In 2019 the Prime Minister’s ; 14:In April 2025 the Evaluation .. Treasury guidance now says ; R14.2 ; 11:The government does not routinely ; S:A review published in
+  - late finishes = 6:An analysis for this report ; 8:In this report’s analysis 44.4 ; R8.3 ; C:It also follows the end dates ; 11:End dates moved back ; R11.3
+  - number and ratings of = 6:The government keeps a central list .. Most of these projects have
+  >> HS2; infrastructure
+management
+  - British firms compared = 5:He ranked British management ; 5:Around twice as many of ; 10:The United States came top
+  - help for managers abroad = 10:One experiment was in India .. So help that managers share ; R10.2
+  - ONS scores of = 5:Management in British firms seems .. Big firms score higher than
+  - productivity and = 10:The authors estimated that management ; 10:Cheaper help was tried
+  - longer help, trial of = R10.2
+  >> Help to Grow: Management
+Manchester = 9:The eight are Birmingham ; 9:Manchester and Bristol then have ; fig:cities
+  >> Greater Manchester
+manufacturing = 5:Manufacturing shrank from
+Massachusetts: English classes = S:In Massachusetts people who got ; 12:In Framingham, Massachusetts ; 12:The researchers took the classes in Massachusetts
+May, Theresa = 4:When Theresa May became
+mayors
+  - employment in areas with = 3:The result for employment was ; S:The share of people of working age ; 3:A third analysis, made ; P:**Local leadership** | Partly done.
+  - first elections = 3:From 2014 the government negotiated
+  - growth funds, lessons for = 9:A mayor with a growth fund
+  - productivity in areas with = S:Whether mayors raise growth is ; 3:The analysis made for this report covers .. That does not show that ; C:This compares 72 districts in ; 3:A third analysis, made ; P:**Local leadership** | Partly done.
+  - share of tax for = 3:They are also to be given ; 9:From April 2027 mayoral authorities .. Any such scheme has to ; R9.3
+  - what they can do without waiting = S:Mayors who control a budget .. A mayor who wants to
+  - Heseltine’s proposal = 1:groups of authorities that wanted ; A:Legislation to enable combined local
+  >> strategic authorities
+mentoring
+  - for borrowers = 10:The programme includes mentoring ; R10.4
+  - for managers = 5:The mentoring was used less
+MHCLG -> Ministry of Housing, Communities and Local Government (MHCLG)
+migration -> immigration
+Ministry of Housing, Communities and Local Government (MHCLG)
+  - evaluation of devolution = 2:MHCLG was working on an ; 9:MHCLG says that it struggled
+  - names and role of = 2:The department responsible for local ; 8:Strategy for local growth and
+  - recommendations for = WHO:MHCLG
+Muhtar, Adam = 14:Two researchers, Diane Coyle
+Mulheirn, Ian = 11:Ian Mulheirn, writing for .. Building more would still bring
+NAO -> National Audit Office (NAO)
+National Audit Office (NAO)
+  - apprenticeships = 12:The NAO found that some employers ; 12:The NAO asked in 2019 for
+  - British Business Bank = 5:The NAO found that, in a ; 5:In 2018 the Bank set up British
+  - evaluation in government = 4:The NAO looked at evaluation ; 4:When the NAO surveyed 16 ; 4:In 2021 the NAO found that
+  - HS2 = 6:The main reasons for the rise in cost ; 6:The NAO said that the latest
+  - Integrated Settlements = 2:The NAO, which had earlier .. Before the devolution of money
+  - Local Enterprise Partnerships = 3:In 2016 the NAO found that the ; 2:Nor was it clear ; 3:The NAO could not
+  - local growth funding = 2:In its reports from 2016 ; 2:Part of the money was already .. By 2019 the department had ; 2:In 2022 the NAO found that ; 3:In 2016 the NAO found that Growth
+  - industrial strategy, proposed checks on the monitor of = R14.1
+  - skills = 7:In 2022 the National Audit
+  - tax reliefs = 13:The NAO thought that the total ; 14:When the NAO looked at .. The NAO judged that some evaluations had ; R14.3
+  - major projects = 11:The government does not routinely
+  - combined authorities = 3:They differed from one another
+  - electricity grid = R11.5
+National Economic Council = 4:A National Economic Council was
+National Energy System Operator (NESO) = 11:In March 2026, 50 of the 56
+  - recommendations for = WHO:NESO
+National Growth Council = 1:a National Growth Council led ; 4:A National Growth Council, chaired .. The government accepted three of ; A:A new National Growth Council
+National Highways = 6:National Highways told him ; 11:National Highways had a budget for
+National Infrastructure and Service Transformation Authority (NISTA) = 6:They are overseen by a new ; 14:But in 2026 the Task Force
+  - recommendations for = WHO:NISTA
+National Infrastructure Commission = 11:The National Infrastructure Commission found ; 11:One cause is that the money
+NESO -> National Energy System Operator (NESO)
+Newcastle = 9:The eight are Birmingham ; fig:cities
+NISTA -> National Infrastructure and Service Transformation Authority (NISTA)
+*No Stone Unturned* (Heseltine’s report, 2012)
+  - all 89 recommendations = A:That central government identify the .. That an experienced implementation team
+  - government’s reply = 1:The government’s response, published in .. It rejected five recommendations
+  - main proposals = 1:Four changes were at the .. He expected readers to say
+  - origin of = S:In 2012 the Prime Minister, David ; 1:In March 2012 the Prime
+  - what became of the proposals = S:Most of the main proposals were .. The government often cannot show that it planned ; P:Partly done. There was a single .. No clear difference in the rate
+No.10 North = 4:In 2026 a new Prime Minister ; 8:Strategy for local growth and
+non-compete clauses
+  - law on = 10:In the Budget of October 2026 ; R10.5 ; S:What the law on non-compete
+  - studies of = 10:The effect of getting rid ; S:**What the law on non-compete ; R10.5
+  - workers covered by = 10:Some contracts forbid an employee
+non-executive directors in government = A:That the government establish a shadow ; A:That the role of Non-Executives ; A:That departmental Non-Executives be able ; A:That the Cabinet Office work with ; A:That every government department recruit
+Nottingham = 9:The eight are Birmingham ; fig:cities
+nuclear power = 11:The National Infrastructure Commission found
+OBR -> Office for Budget Responsibility (OBR)
+OECD studies of devolution = 9:Among the countries of the OECD .. The Institute for Fiscal Studies
+Office for Budget Responsibility (OBR)
+  - gains from planning permission = 11:Land becomes much more valuable
+  - planning reforms = 8:The planning reforms are also ; 11:In March 2025 the Office ; 11:The Office for Budget Responsibility has
+  - public investment = 8:The Office for Budget Responsibility said
+Office for Investment = 4:The Office for Investment was
+Office for National Statistics (ONS) = 5:The Office for National Statistics .. Factors such as size, age ; 5:The ONS scores private firms
+  - recommendations for = WHO:ONS
+Ofgem = 11:The companies that own the ; 11:It also says that Ofgem will
+  - recommendations for = WHO:Ofgem
+Ofsted = A:That the regional directors being
+  - recommendations for = WHO:Ofsted
+ONS -> Office for National Statistics (ONS)
+overnight stays, levy on = 3:The government does plan to
+Parliament
+  - oversight of devolved spending by = 3:The Committee found no clear
+  - power to approve projects = 6:In December 2026 the government ; 11:A new law would let Parliament
+  - recommendations for = WHO:Parliament ; R11.2
+patient capital -> finance for small firms
+pension age = 8:The searches turned up two
+planning authorities
+  - recommendations for = WHO:planning authorities
+  - staff and spending = 6:The share of planners who ; 11:It also blamed a lack
+Planning Inspectorate = 6:Heseltine proposed that the Planning Inspectorate ; 6:The share of planners who ; A:That the Planning Inspectorate be
+  - recommendations for = WHO:Planning Inspectorate
+planning permission
+  - delays and refusals = 11:Around 15% to 20% of .. Decisions had slowed ; 11:What does adopting a plan ; fig:refusals
+  - guaranteed, for building that follows the plan = S:Guarantee permission for building that follows ; 8:Guaranteed permission adds only ; R11.1 ; C:The value of guaranteed
+  - reforms since 2025 = 11:The government has begun to .. More changes have followed
+  - rules, a system based on = 11:Most other countries typically have ; 11:They do not go as far ; R11.1
+  - value of reforms already made = S:By the middle of the 2030s, measured ; 8:The planning reforms are also ; 11:In March 2025 the Office ; 11:The Office for Budget
+  >> homes; infrastructure projects, approval of; local plans for building
+plant and machinery, tax relief for = 8:The permanent tax relief for ; C:It also found that the tax relief
+Pless, Jacquelyn = 13:Grants and tax relief also
+prevention, spending on = 14:At the next Spending Review the
+Pride in Place = 10:The government is now running
+Prime Minister, economists working for = 4:Part of the answer, for
+Prime Minister’s Implementation Unit = 4:In 2019 the Prime Minister’s
+procurement by government = 1:Nor were some things that ; 8:Heseltine also wrote about regulation ; A:That every government department recruit .. That the government go further ; A:That, rather than setting up
+productivity
+  - meaning of = 1:Productivity is what is
+  - UK, growth of = 1:Productivity in the UK, which ; 5:Between 1998 and 2019 average
+  >> cities outside London; firms; management; mayors; training by employers
+Public Accounts Committee = 3:That may be hard to .. The arrangements for holding ; 3:The Committee of Public Accounts asked
+public investment = S:By the middle of the 2030s, measured ; 8:Decisions already taken are worth ; 8:This report does not recommend a ; 11:In October 2026 the Budget cut ; 11:One cause is that
+rail projects -> HS2
+Raja and Larsson (study of City Deals) = 3:Raja and Larsson looked at .. Raja and Larsson call the
+randomised trials
+  - Britain = 10:The UK’s Growth Vouchers Programme was run ; 10:The government has run more ; 12:Between 2003 and 2005 ; 12:The government has tested community
+  - China, Colombia and India = 10:One experiment was in India .. In China 2,800 managers
+  - how many firms or places are needed = 10:A trial shows whether help .. Whole areas are harder still ; fig:tests ; C:The second works out how often
+  - proposed in this report = R9.4 ; R10.2 ; R10.4 ; R12.1 ; R12.6 ; R12.7 ; R13.3 ; R13.4
+  >> lottery, choosing by
+recommendations of this report
+  - costs of = S:New money is needed for five ; 8:The total is not known .. As a guide to the cost of evaluation
+  - grades of evidence for = S:Each of the 35 recommendations ; 8:For most of the recommendations the .. No recommendation is graded strong ; B:The recommendations are the
+  - list of all 35 = 8:Pay long-term unemployed people a bonus for staying in full-time work, with an adviser .. Count adult learners by where they live and who pays | DfE
+  - order and dates of = 8:Much of this turns on .. Most of the outcome tests
+  - tests of = 8:There are two tests for .. The tests have limits
+  - value of = S:Only two of this report’s recommendations ; 8:Only two of the 35 could .. The three policies to carry out now are left ; fig:gains ; C:This puts a value on two
+records
+  - missing for the Local Growth Fund = 3:MHCLG did not hold the ; S:The records of the ; 3:But a lack of ; R8.1
+  - missing for the strategy of 2017 = 14:It could not find out the ; R14.4 ; S:By 2021 the body ; R14.1
+  - of infrastructure decisions and major projects = R8.2 ; R8.3 ; 6:How many of these ; 6:A count added after
+  - of spending by devolved areas = S:Every authority with a single ; R8.1
+refugees -> Denmark: language classes for refugees
+Regional Growth Fund = 2:He had chaired the committee
+Regional Selective Assistance = 9:Three earlier programmes have been ; 9:A mayor with a
+regulation = 1:Nor were some things that ; 8:Heseltine also wrote about regulation ; A:That the government survey the practices .. That all non-economic regulators publish ; A:That government departments develop greater ; A:87 | That government review
+research and development
+  - Heseltine’s proposals on science and innovation = A:That the government continue to commit .. That the British Standards Institution
+  >> grants for research; tax relief for research
+Resolution Foundation = 9:Centre for Cities and the Resolution ; 9:Any such scheme has to
+retention bonus -> bonus for staying in work
+ring-fenced grants = 1:As central government paid for ; 2:Apart from the grant that ; A:1 | That central government
+Scale UK Connect = 10:Scale UK Connect, a pilot
+schools = A:That the development of leadership ; A:That all failing schools be .. That local authorities publish the Destination
+seabirds and wind farms = 11:Five offshore wind farms were ; R11.4
+second staircases in blocks of flats = 11:New blocks of flats with storeys .. This report makes no recommendation
+sectors of the economy = 1:a clear policy for each ; 4:The first two had not always ; 13:So the scheme that was open ; A:That government departments offer all .. That government departments and industry ; 13:Smart Grants had been
+secondments to and from government = A:That barriers to secondments between ; A:89 | That an experienced
+Sheffield = 9:The eight are Birmingham ; fig:cities
+Single Regeneration Budget = 9:!The Single Regeneration Budget ; 9:They brought more jobs
+skills -> adult education and skills
+Skills England = 7:Skills England, the government’s ; 7:Demand for skills is expected
+  - recommendations for = WHO:Skills England
+skills shortages = 7:Surveys suggest that the number
+small and medium-sized firms (SMEs) -> business support; finance for small firms; firms; grants for research; tax relief for research
+Smart Grants -> grants for research
+SME Instrument -> grants for research
+Social Mobility Commission = 12:A review of the evidence on further
+Special Development Orders = 6:He also wanted the government to ; A:That the government consider using Special
+Spending Review of 2027
+  - decisions due at = S:How to share out money .. How to budget for infrastructure ; 8:Much of this turns on
+  - recommendations for = R9.1 ; R9.2 ; R9.3 ; R11.3 ; R9.4
+  - to settle money and taxes for mayors = 9:Important details are to be ; 9:How that will work from 2029 ; 9:Each will start with an amount ; 9:The size of the share, the floor
+staff for local growth, money for = S:The government has already set aside £150 ; 9:Part I found the same problem ; R9.5
+Start Up Loans = 5:It also plans at least 85,000 ; 10:Since 2012 the government’s Start Up Loans .. The loans have disproportionately ; R10.4
+Steer Economic Development = 3:In April 2023 the department commissioned .. The study concluded that there
+Stewart Review = 6:One of the four, the Stewart
+strategic authorities
+  - capacity, money for = 9:The £150 million is for 2027 .. What follows will be fixed ; R9.5
+  - adult skills, duty on = 7:Since April 2026 strategic authorities
+  - origins of = 3:Greater Manchester set up the .. They differed from one another
+  - powers and types of = 3:The white paper of 2024 also .. By June 2026 there were
+  - recommendations for = WHO:strategic authorities
+  - staff of = 3:The Committee thought it highly uncertain .. It quoted figures published by ; 9:Part I found the same problem ; R9.5 ; 3:Capacity matters, it said,
+  >> devolution; Integrated Settlements; mayors
+supply chains = A:That, as part of their growth
+tax, sharing of with mayors
+  - how the reward would work = 9:From April 2027 mayoral authorities .. Any such scheme has to
+  - need for clear rules = S:How much of any growth ; R9.3
+  - plans for = 3:They are also to be given
+  >> business rates; income tax, share of for mayors
+tax relief for research
+  - advance notice of claims for = S:What to put in place of ; 13:From April 2027 firms will ; R13.2
+  - cost of = 13:HMRC expected the small firms .. After HMRC began to check ; R13.2 ; S:**What to put in place ; 13:Tax relief for small
+  - effect on spending = 13:Good evidence comes from a .. For the separate scheme for
+  - grants and, together = S:Cut tax relief for small ; 13:Grants and tax relief also .. Few studies have compared grants ; R13.4
+  - present schemes = 13:The two old schemes have ; R13.1
+tax reliefs
+  - evaluation of = S:The government often cannot show that it planned ; 8:HM Revenue and Customs (HMRC), the ; 14:When the NAO looked at .. The NAO judged that some evaluations had ; R14.3
+  >> plant and machinery, tax relief for; tax relief for research
+taxes on development -> builders
+technology, subsidies for -> Be the Business Digital; business support; Help to Grow: Digital
+Technology Strategy Board = A:That UKTI work with the Technology .. That the British Standards Institution
+Towns Fund
+  - choice of towns = 2:Ministers had a large say .. Officials advised the department’s
+  - money and progress = 2:In July 2019 the government ; 2:In the end, Town Deals
+  - results = 2:The evaluation could say only .. Within those limits, footfall
+trade associations = A:That government departments and industry ; A:That an updated Code of .. That the Trade Association Forum develop an ; A:46 | That government involve
+  >> Trade Association Forum
+training by employers
+  - amount of = 7:Employers have cut back too ; 12:Chapter 7 showed that employers
+  - paying for = S:Pay employers across the country ; 12:The government has tried paying ; R12.4
+  - productivity and = 12:Lorraine Dearden and two ; R12.4
+training for people out of work = 12:The What Works Centre for Local
+training providers = 7:Many providers felt that this ; 12:Training providers are now paid ; R12.2 ; R12.5
+Treasury -> HM Treasury
+trials -> randomised trials
+UK Shared Prosperity Fund = 2:The UK Shared Prosperity Fund provided .. The evaluation of its support ; 9:MHCLG says that it struggled
+unemployed people, support for = 12:Under the Restart Scheme, which began ; 12:The government is now redesigning ; 12:In the autumn of 2026 about ; R12.6 ; S:**What it did.** In ; 12:Between 2003 and 2005
+  >> bonus for staying in work; training for people out of work
+unitary councils -> councils
+United States
+  - Air Force grants for research = 13:There is also some evidence ; S:When the US Air
+  - management = 10:Nicholas Bloom and two .. The authors estimated that management ; 5:He ranked British management
+  - programmes to keep people in work = 12:Of 12 programmes in the ; 8:It is graded moderate
+  >> Hawaii: non-compete clauses; Massachusetts: English classes
+Vermeulen, Wouter -> Hilber, Christian
+vouchers
+  - for business advice = 10:The UK’s Growth Vouchers Programme was run
+  - for software = 10:Help to Grow: Digital was ; R10.3
+West Midlands = 2:Greater Manchester and the West .. !The first two settlements began ; 9:The eight are Birmingham ; fig:cities
+West of England = 3:Some devolution deals came with .. The evaluators also concluded that
+What Works Centre for Local Economic Growth
+  - business advice = 10:The What Works Centre for Local .. It also looked at Business Link
+  - grants for research = 13:!The What Works Centre for Local ; 13:Eight of the 18
+  - local policies = 2:The What Works Centre for Local
+  - training = 12:The What Works Centre for Local
+wind farms = 11:Five offshore wind farms were ; R11.4
+Winser, Nick = 6:In 2022, when new lines and equipment
+young people without work or training = A:That resources to tackle NEETs
+  >> apprenticeships
+analyses made for this report = 1:Where the published evidence left ; C:This report contains eleven .. What the recommendations could be worth (Chapter 8)
+  - checks on = C:Apart from the changes described here .. The programs were then run again
+methods of this report
+  - checks on sentences = B:Apart from the notes on evidence .. Many of the sentences were first ; B:They show that a sentence says ; S:Every sentence that states
+  - choice of sources = B:The first choice was the official .. Almost every source cited in the ; B:The searches could use
+  - search for policies that work = S:Few policies for growth have been ; B:Before the report was finished, two .. The first search put forward two
+  >> analyses made for this report; artificial intelligence, use of in this report; evidence for the recommendations, grades of
+scope of this report = 1:What is covered. ; 8:Heseltine also wrote about regulation ; B:The report covers England, and
+Small Business Plan (2025) = 5:according to the government’s 2025 Small ; 5:The government’s 2026 update on ; 5:Relative to the size of
+SQW (evaluators) = 10:The British Business Bank had the consultants SQW .. But borrowers from ethnic minorities
+fairness of awards between places = 2:Ministers had a large say ; 9:There is also a question of fairness ; 9:The stronger objection to
+consultants, use of by councils = 2:Funding to build capacity, which only ; 8:One estimate of the average cost of a bid ; 9:Consultants prepared 90% of the
+governments since 2010 = 1:Who was in office
+National Economy and Recovery Taskforce = 4:In 2021 Build Back Better announced
+centre of government = 4:In a report of 2026 the .. Part of the answer, for ; A:89 | That an experienced
+  >> Cabinet Office; departments, reorganisation of; HM Treasury; National Economic Council; No.10 North; Prime Minister, economists working for
+Birmingham = 9:The eight are Birmingham ; fig:cities
+  >> West Midlands
+growth -> economic growth
+capital spending -> public investment
+investment by government -> public investment
+house prices -> homes
+ten-year plan -> *Hope for Britain* (ten-year plan, 2026)
+Department for Business and Trade -> Department for Business, Innovation, Science and Trade
+Department for Science, Innovation and Technology -> Department for Business, Innovation, Science and Trade
+Department for Communities and Local Government -> Ministry of Housing, Communities and Local Government (MHCLG)
+Department for Levelling Up, Housing and Communities -> Ministry of Housing, Communities and Local Government (MHCLG)
+local government department -> Ministry of Housing, Communities and Local Government (MHCLG)
+energy department -> Department for Energy Security and Net Zero (DESNZ)
+environment department -> Department for Environment, Food and Rural Affairs (Defra)
+Town Deals -> Towns Fund
+trailblazer deals -> Integrated Settlements
+single pot -> Local Growth Fund
+ESOL -> English classes for adults
+grid -> electricity grid
+power lines -> electricity grid
+developer contributions (section 106) -> builders
+employment support -> unemployed people, support for
+long-term unemployed people -> unemployed people, support for
+innovation -> research and development
+CMA -> Competition and Markets Authority (CMA)
+IFS -> Institute for Fiscal Studies (IFS)
+IfG -> Institute for Government (IfG)
+ERIS -> enhanced R&D intensive support (ERIS)
+tourist tax -> overnight stays, levy on
+Whitehall -> centre of government
+social housing -> council housing
+capital allowances -> plant and machinery, tax relief for
+courts -> infrastructure projects, approval of
+universities -> higher education
+pilots -> business support; evaluation; randomised trials; training by employers
+checks on this report -> methods of this report
+coalition government -> governments since 2010
+Conservative governments -> governments since 2010
+Labour government -> governments since 2010
+SMEs -> business support; finance for small firms; firms; grants for research; tax relief for research
+R&D -> grants for research; research and development; tax relief for research
+local growth funding -> bidding for funds; formulas for sharing out money; Integrated Settlements; levelling up funds, spending of; Local Growth Fund
+single budgets for mayors and city regions -> Integrated Settlements
+statistical power -> detectable effects; randomised trials
+section 106 agreements -> builders
+nationally significant infrastructure projects -> infrastructure projects, approval of
+fiscal devolution -> business rates; devolution; tax, sharing of with mayors
+job mobility -> non-compete clauses
+selection bias -> comparison groups
+National Planning Policy Framework -> planning permission
+Growth and Skills Levy -> Apprenticeship Levy; apprenticeships
+replication of analyses -> analyses made for this report
+Modern Industrial Strategy (2025) -> industrial strategies
+National Growth Strategy -> industrial strategies
+scrutiny of strategic authorities -> accountability; Parliament
+energy bills -> electricity grid
+political influence on funding decisions -> fairness of awards between places
+build-out rates -> builders
+land banking -> land
+high streets -> Future High Streets Fund
+foundation apprenticeships -> apprenticeships
+Andrews -> Alonso and Andrews (study of City Deals)
+Larsson -> Raja and Larsson (study of City Deals)
+Framingham -> Massachusetts: English classes
+Astra (AI model) -> artificial intelligence, use of in this report
+Claude (AI model) -> artificial intelligence, use of in this report
+Sol (AI model) -> artificial intelligence, use of in this report
+fragmentation of funding -> funding for local growth, fragmented
+funding for local growth, fragmented = 1:In 2023 the think tank Centre ; 2:Its own Levelling Up White ; 2:The timetables of the different ; 9:Preparing the bids to those rounds ; R9.1
+residents of deprived areas, who gets the new jobs = 9:Three earlier programmes have been .. A mayor with a growth fund ; R9.4
+statistical significance and confidence intervals = 3:A confidence interval is the range
+survival of firms = 5:!Firms whose leaders dropped out were ; 5:It says that 69% of the ; 10:SQW also found that
+institutional memory in government = 4:Institutional memory is poor. ; 14:It could not find out the ; R14.4
+metropolitan government, benefits of = 2:A footnote cites a finding ; 9:Among the countries of the OECD
+patents = 13:They also found that it led ; 13:!The effect was much larger ; 13:The main grants, for developing
+Trade Association Forum = A:That an updated Code of .. That the Trade Association Forum develop an
+Civil Service Learning = A:That Civil Service Learning develop .. That Civil Service Learning be recreated
+Focus on Enforcement = A:That the government survey the practices ; A:That regulators publish policy statements .. That all non-economic regulators publish
+Thames Gateway = A:Rejected, while agreeing that the Thames Gateway
+Local Growth Teams = A:That, at the earliest opportunity
+work experience = A:That the bureaucracy and paper work
+employers and schools = A:That business engagement be ; A:That all boards of governors
+Employer Training Pilots = 12:The government has tried paying ; R12.4
+Restart Scheme = 12:Under the Restart Scheme, which began
+notice periods = 10:In December it asked for
+roads -> National Highways

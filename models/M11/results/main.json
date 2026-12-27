@@ -1,0 +1,189 @@
+{
+ "luf": {
+  "total_m": 2983.21030045,
+  "councils": 309,
+  "scilly_m": 48.443497,
+  "moved_pct": {
+   "equal per head": 51.11980856302964,
+   "category 1 by population": 42.549311602634376,
+   "population x shortfall in GDP per head": 48.161406212959236
+  },
+  "r2_need": 0.32638059144307296,
+  "r2_chance": 0.030140074830346867,
+  "councils_used": 308,
+  "used_m": 2934.76680345,
+  "top_two_fifths": {
+   "money_pct": 78.1823470219938,
+   "pop_pct": 44.24408153927905
+  },
+  "rank_corr": 0.6238828575666987,
+  "r2_ci": [
+   0.23388784618712682,
+   0.4442202604635459
+  ],
+  "by_partnership": {
+   "areas": 38,
+   "moved_equal_pct": 25.951508321189138
+  },
+  "by_need_fifth": {
+   "1": {
+    "none_pct": 95.16129032258065,
+    "median": 0.0,
+    "p90": 0.0,
+    "mean": 3.452409029673684
+   },
+   "2": {
+    "none_pct": 75.40983606557377,
+    "median": 0.0,
+    "p90": 91.31983254554036,
+    "mean": 23.56307159620505
+   },
+   "3": {
+    "none_pct": 61.29032258064516,
+    "median": 0.0,
+    "p90": 108.94758461036368,
+    "mean": 32.59356144717839
+   },
+   "4": {
+    "none_pct": 26.229508196721312,
+    "median": 85.56932913632114,
+    "p90": 248.01644274509212,
+    "mean": 89.16560059104616
+   },
+   "5": {
+    "none_pct": 14.516129032258066,
+    "median": 116.50008860151866,
+    "p90": 216.30618034549317,
+    "mean": 94.27767688739277
+   }
+  }
+ },
+ "bids": {
+  "bids": 834,
+  "rejected": 618,
+  "cost_m_low": 16.68,
+  "cost_m_high": 25.02,
+  "wasted_m": [
+   12.36,
+   18.54
+  ],
+  "published_high_m": 73
+ },
+ "lgf": {
+  "moved_pct": {
+   "equal per head": 16.024936651758846,
+   "population x shortfall in GDP per head": 37.61699403388131
+  },
+  "corr_dose_gdp": -0.20748176637594418,
+  "corr_ex_london": 0.010638528639925522
+ },
+ "design_both": {
+  "constant prices": {
+   "crossings": {
+    "York and North Yorkshire": 3
+   },
+   "cutoff_from_1998": 0.6070165444107907,
+   "cutoff_from_2003": 0.3078906415840998,
+   "five_year_scale_from_2003": 1.0215393668523463,
+   "largest_one_area": {
+    "cutoff": 4.535686845049767,
+    "five_year_scale": 1.140950876338298
+   }
+  },
+  "current prices": {
+   "crossings": {},
+   "cutoff_from_1998": 0.10123035505465942,
+   "cutoff_from_2003": 0.0959934169040518,
+   "five_year_scale_from_2003": 0.9830662072288752,
+   "largest_one_area": {
+    "cutoff": 0.07758754497880771,
+    "five_year_scale": 0.9184628040915771
+   }
+  }
+ },
+ "design": {
+  "crossings": {
+   "York and North Yorkshire": 3
+  },
+  "moved_a_year_pct": {
+   "cut-off": 0.3078906415840998,
+   "sliding": 2.4324340953924177,
+   "sliding five-year": 1.0215393668523463
+  },
+  "largest_change_pct": {
+   "cut-off": 4.535686845049767,
+   "sliding": 2.7806063723762175,
+   "sliding five-year": 1.140950876338298
+  },
+  "rel_2023": {
+   "Cambridgeshire and Peterborough": 1.102,
+   "East Midlands": 0.759,
+   "Greater Lincolnshire": 0.771,
+   "Greater Manchester": 0.921,
+   "Hull and East Yorkshire": 0.777,
+   "Liverpool City Region": 0.787,
+   "North East": 0.744,
+   "South Yorkshire": 0.72,
+   "Tees Valley": 0.673,
+   "West Midlands": 0.795,
+   "West Yorkshire": 0.863,
+   "West of England": 1.211,
+   "York and North Yorkshire": 0.925
+  },
+  "eligible_2023": 11,
+  "per_head_902m": {
+   "Cambridgeshire and Peterborough": [
+    0.0,
+    0.0
+   ],
+   "East Midlands": [
+    47.65906795136915,
+    52.84266538507752
+   ],
+   "Greater Lincolnshire": [
+    47.65906795136915,
+    52.0962885043355
+   ],
+   "Greater Manchester": [
+    47.659067951369146,
+    20.92759130064122
+   ],
+   "Hull and East Yorkshire": [
+    47.65906795136915,
+    56.04742902955253
+   ],
+   "Liverpool City Region": [
+    47.65906795136915,
+    54.34033727103298
+   ],
+   "North East": [
+    47.65906795136915,
+    64.73679547338921
+   ],
+   "South Yorkshire": [
+    47.65906795136915,
+    70.20909850953676
+   ],
+   "Tees Valley": [
+    47.65906795136915,
+    75.08433969310188
+   ],
+   "West Midlands": [
+    47.65906795136915,
+    52.82152797361581
+   ],
+   "West Yorkshire": [
+    47.65906795136915,
+    36.196376226543336
+   ],
+   "West of England": [
+    0.0,
+    0.0
+   ],
+   "York and North Yorkshire": [
+    47.65906795136915,
+    15.669314756489944
+   ]
+  }
+ }
+}

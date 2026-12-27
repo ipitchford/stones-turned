@@ -1,0 +1,120 @@
+{
+ "vintages": {
+  "2020": {
+   "n": 120,
+   "share_unique_ids": 1.0,
+   "end_field_present": true,
+   "share_end_parsed": 0.9583333333333334,
+   "unparsed_examples": [
+    "Data Not Provided",
+    "Exempt under Freedom of Information Act 2000 sections 24 (National Security) 26 (Defence) and 35  (Formulation of government policy).",
+    "Exempt under Section 24 of Freedom of Information Act 2000 (National Security)",
+    "Exempt under Section 26 of Freedom of Information Act 2000 (Defence)"
+   ],
+   "pass": true
+  },
+  "2021": {
+   "n": 182,
+   "share_unique_ids": 0.9945054945054945,
+   "end_field_present": true,
+   "share_end_parsed": 0.967032967032967,
+   "unparsed_examples": [
+    "Exempt under Section 24 of the Freedom of Information Act 2000 (National security)",
+    "Exempt under Section 26 of the Freedom of Information Act 2000 (Defence)",
+    "Exempt under Section 35 of the Freedom of Information Act 2000 (formulation of government policy)",
+    "The project is not in a position to provide this information",
+    "The project is still at the planning stage and is not yet in a position to provide this information"
+   ],
+   "pass": true
+  },
+  "2022": {
+   "n": 232,
+   "share_unique_ids": 1.0,
+   "end_field_present": true,
+   "share_end_parsed": 0.9267241379310345,
+   "unparsed_examples": [
+    "Early planning GMPP project \n\n\n\n\n\n(The project has not yet passed SOC, or its programme equivalent)",
+    "Early planning GMPP project \n\n\n\n(The project has not yet passed SOC, or its programme equivalent)",
+    "Exempt under Section  24 and 26 of the Freedom of Information Act 2000 (National Security and Defence)",
+    "Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication)",
+    "Exempt under Section 24 and Section 26 of the Freedom of Information Act 2000 (National security / Defence).",
+    "Exempt under Section 24 of the Freedom of Information Act 2000 (National Security)",
+    "Exempt under Section 24 of the Freedom of Information Act 2000 (National security)",
+    "Exempt under Section 24,26 and 27 of the Freedom of Information Act 2000 (National Security, Defence and International Relations)"
+   ],
+   "pass": true
+  },
+  "2023": {
+   "n": 244,
+   "share_unique_ids": 1.0,
+   "end_field_present": true,
+   "share_end_parsed": 0.8770491803278688,
+   "unparsed_examples": [
+    "Early planning GMPP project \n\n(The project has not yet passed SOC, or its programme equivalent)",
+    "Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication)",
+    "Exempt under Section 24 of the Freedom of Information Act 2000 (National security)",
+    "Exempt under Section 26 of Freedom of Information Act 2000 (Defence).",
+    "Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests."
+   ],
+   "pass": true
+  },
+  "2024": {
+   "n": 227,
+   "share_unique_ids": 1.0,
+   "end_field_present": true,
+   "share_end_parsed": 0.8766519823788547,
+   "unparsed_examples": [
+    "ARMP adjustments - Project not yet in a position to give cost/schedule",
+    "Exempt under Section 22 of the Freedom of Information Act 2000 (Information intended for future publication)",
+    "Exempt under Section 24 of the Freedom of Information Act 2000 (National security)",
+    "Exempt under Section 26 of Freedom of Information Act 2000 (Exempt under Section 26 of the Freedom of Information Act 2000 (Defence)).",
+    "Exempt under Section 26 of the Freedom of Information Act 2000 (Defence)",
+    "Exempt under Section 31 (1) of the Freedom of Information Act 2000 (Law enforcement)",
+    "Exempt under Section 35 of the Freedom of Information Act 2000 (Exempt under Section 35 of the Freedom of Information Act 2000 (Formulation of government policy,etc.))",
+    "Exempt under Section 43 of the Freedom of Information Act 2000 (Commercial Interests) - Commercial interests."
+   ],
+   "pass": true
+  },
+  "2025": {
+   "n": 213,
+   "share_unique_ids": 1.0,
+   "end_field_present": true,
+   "share_end_parsed": 0.7276995305164319,
+   "unparsed_examples": [
+    "Low: 01/04/2032, Mid: 01/04/2032, High: 01/04/2032",
+    "Low: 01/04/2040, Mid: 01/04/2045, High: 01/04/2050",
+    "Low: 01/05/2035, Mid: 01/05/2035, High: 01/05/2035",
+    "Low: 05/03/2025, Mid: 05/03/2025, High: 05/03/2025",
+    "Low: 30/03/2030, Mid: 31/03/2030",
+    "Low: 30/05/2025, Mid: 30/05/2025, High: 30/05/2025",
+    "Low: 30/06/2028, Mid: 31/03/2030, High: 31/03/2032",
+    "Low: 31/01/2040, Mid: 31/01/2040, High: 31/01/2040"
+   ],
+   "pass": false
+  },
+  "2026": {
+   "n": 187,
+   "share_unique_ids": 1.0,
+   "end_field_present": true,
+   "share_end_parsed": 0.7379679144385026,
+   "unparsed_examples": [
+    "Exempt under Section 22 - Information intended for future publication",
+    "Exempt under Section 22 - Information intended for future publication, The GMPP project is still at the planning stage (Pre-SOC or equivalent) and is not yet in a position to provide cost/schedule information",
+    "Exempt under Section 23 - Information supplied by, or relating to, bodies dealing with security matters",
+    "Exempt under Section 24 - National security",
+    "Exempt under Section 35 - Formulation of government policy",
+    "Exempt under Section 35 - Formulation of government policy, Section 43 - Commercial interests",
+    "Exempt under Section 43 - Commercial interests",
+    "Low: 01/02/2030, Mid: 30/11/2030, High: 30/11/2030"
+   ],
+   "pass": false
+  }
+ },
+ "kept": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ]
+}

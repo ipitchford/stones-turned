@@ -1,0 +1,7013 @@
+{
+  "metadata": {
+    "blind_replication": true,
+    "bootstrap_draws": 499,
+    "seed": 20261223,
+    "uk_2024_current_price_all_industry_total_gbp_used_as_gdp_proxy": 2601632000000.0,
+    "input_files": [
+      "SPEC.md",
+      "data/economy.csv",
+      "data/bres_lad_ind_2023.csv",
+      "data/lookup.json",
+      "data/regionalgrossvalueaddedbalancedbyindustryandallinternationalterritoriallevelsitlregions.xlsx"
+    ]
+  },
+  "part_a": {
+    "early_2004_2006": {
+      "sample": {
+        "peer_countries": [
+          "FR",
+          "IT",
+          "ES",
+          "NL",
+          "BE",
+          "AT"
+        ],
+        "peer_country_count": 6,
+        "peer_city_count_excluding_largest": 110,
+        "uk_city_count_excluding_london": 39,
+        "usa_city_count_excluding_largest": 146,
+        "inferred_uk_gdp_usd_ppp": 2925454610886.19
+      },
+      "slopes": {
+        "peer_country_fe": {
+          "estimate": 0.03499251689787031,
+          "ci95": [
+            -0.00801208669638009,
+            0.08259910751436185
+          ],
+          "cluster_robust_se": 0.014370749089009392
+        },
+        "uk": {
+          "estimate": 0.005350673376929516,
+          "ci95": [
+            -0.0530756856679643,
+            0.046833889039180274
+          ],
+          "hc3_se": 0.026605224751334516
+        },
+        "uk_minus_peer": {
+          "estimate": -0.02964184352094079,
+          "ci95": [
+            -0.10936534715446604,
+            0.0317194796212957
+          ],
+          "wild_bootstrap_p_two_sided": 0.304
+        },
+        "usa": {
+          "estimate": 0.11167094323718071,
+          "ci95": [
+            0.08738484890691826,
+            0.13788671075815248
+          ],
+          "hc3_se": 0.013397430128346013
+        }
+      },
+      "largest_city_put_back_check": {
+        "peer_country_fe": {
+          "estimate": 0.057011987691955854,
+          "ci95": [
+            0.01912647147425558,
+            0.08785473936963012
+          ],
+          "cluster_robust_se": 0.012847007080996202
+        },
+        "uk": {
+          "estimate": 0.0564533831418339,
+          "ci95": [
+            -0.030941373176624654,
+            0.11189676892096324
+          ],
+          "hc3_se": 0.055673055109639914
+        },
+        "usa": {
+          "estimate": 0.11146397147475733,
+          "ci95": [
+            0.08929466439780157,
+            0.13665580156707416
+          ],
+          "hc3_se": 0.01228441967514722
+        }
+      },
+      "anchor1": {
+        "shortfall_percent": {
+          "estimate": 6.2986844316334505,
+          "ci95": [
+            -2.0596670534101627,
+            17.45777979102545
+          ]
+        },
+        "base_city_count": 24,
+        "base_geometric_mean_population": 372956.3348151966,
+        "base_geometric_mean_productivity": 89857.16731941336,
+        "worth": {
+          "output_gap_usd_ppp": {
+            "estimate": 35999386077.0502,
+            "ci95": [
+              -11771783497.123734,
+              99777876089.31978
+            ]
+          },
+          "share_of_inferred_uk_gdp_percent": {
+            "estimate": 1.2305569856763263,
+            "ci95": [
+              -0.402391595935846,
+              3.41067934255506
+            ]
+          },
+          "pounds_at_2024_national_total": {
+            "estimate": 32014564317.59072,
+            "ci95": [
+              -10468748525.17767,
+              88733325193.30205
+            ]
+          }
+        },
+        "city_counterfactuals": {
+          "Birmingham / West Midlands": {
+            "population": 2836996.895620858,
+            "actual_productivity_usd_ppp_per_worker": 88318.33333333333,
+            "counterfactual_productivity_usd_ppp_per_worker": 96469.08517214654
+          },
+          "Manchester": {
+            "population": 3080639.1903854404,
+            "actual_productivity_usd_ppp_per_worker": 94887.66666666667,
+            "counterfactual_productivity_usd_ppp_per_worker": 96747.61361040616
+          },
+          "Leeds": {
+            "population": 2425041.921469445,
+            "actual_productivity_usd_ppp_per_worker": 89242.66666666667,
+            "counterfactual_productivity_usd_ppp_per_worker": 95940.89899631291
+          },
+          "Liverpool": {
+            "population": 1477781.786553191,
+            "actual_productivity_usd_ppp_per_worker": 89965.33333333333,
+            "counterfactual_productivity_usd_ppp_per_worker": 94292.37622791802
+          },
+          "Sheffield": {
+            "population": 1097409.8106101283,
+            "actual_productivity_usd_ppp_per_worker": 82801.33333333333,
+            "counterfactual_productivity_usd_ppp_per_worker": 93315.56630338707
+          },
+          "Bristol": {
+            "population": 851251.8789526923,
+            "actual_productivity_usd_ppp_per_worker": 91381.0,
+            "counterfactual_productivity_usd_ppp_per_worker": 92489.84359921078
+          },
+          "Newcastle": {
+            "population": 1116405.8899238454,
+            "actual_productivity_usd_ppp_per_worker": 86414.66666666667,
+            "counterfactual_productivity_usd_ppp_per_worker": 93371.6224001159
+          },
+          "Nottingham": {
+            "population": 836547.9774809532,
+            "actual_productivity_usd_ppp_per_worker": 84601.66666666667,
+            "counterfactual_productivity_usd_ppp_per_worker": 92433.46822261007
+          }
+        }
+      },
+      "anchor2": {
+        "shortfall_percent": {
+          "estimate": 8.289825491651047,
+          "ci95": [
+            1.0019384011256893,
+            15.568058563902081
+          ]
+        },
+        "uk_ratio_2_to_9_over_lower": 0.992327551736582,
+        "mean_peer_ratio": 1.0745897740811179,
+        "peer_countries_with_at_least_14_cities": [
+          "FR",
+          "IT",
+          "ES",
+          "NL"
+        ],
+        "worth_applied_to_named_eight": {
+          "output_gap_usd_ppp": {
+            "estimate": 47379517361.83845,
+            "ci95": [
+              5726460456.789735,
+              88977397866.9858
+            ]
+          },
+          "share_of_inferred_uk_gdp_percent": {
+            "estimate": 1.619560843143147,
+            "ci95": [
+              0.19574600253514288,
+              3.04148960424419
+            ]
+          },
+          "pounds_at_2024_national_total": {
+            "estimate": 42135013154.68192,
+            "ci95": [
+              5092590640.675088,
+              79128366820.69022
+            ]
+          }
+        }
+      }
+    },
+    "main_2017_2019": {
+      "sample": {
+        "peer_countries": [
+          "FR",
+          "DE",
+          "IT",
+          "ES",
+          "NL",
+          "BE",
+          "AT",
+          "CH"
+        ],
+        "peer_country_count": 8,
+        "peer_city_count_excluding_largest": 173,
+        "uk_city_count_excluding_london": 42,
+        "usa_city_count_excluding_largest": 161,
+        "inferred_uk_gdp_usd_ppp": 3530206964006.26
+      },
+      "slopes": {
+        "peer_country_fe": {
+          "estimate": 0.05710277460379942,
+          "ci95": [
+            0.014956192110128736,
+            0.10179319505809183
+          ],
+          "cluster_robust_se": 0.014638483974408346
+        },
+        "uk": {
+          "estimate": -0.04164564541868154,
+          "ci95": [
+            -0.1127916922856702,
+            0.023988119378384156
+          ],
+          "hc3_se": 0.03567264100888407
+        },
+        "uk_minus_peer": {
+          "estimate": -0.09874842002248096,
+          "ci95": [
+            -0.18814401269064432,
+            -0.024317345509794187
+          ],
+          "wild_bootstrap_p_two_sided": 0.018
+        },
+        "usa": {
+          "estimate": 0.09684203593883683,
+          "ci95": [
+            0.06914653640513602,
+            0.1269380540412759
+          ],
+          "hc3_se": 0.015321797550516224
+        }
+      },
+      "largest_city_put_back_check": {
+        "peer_country_fe": {
+          "estimate": 0.06502846746858837,
+          "ci95": [
+            0.03402031437306686,
+            0.09842474637304245
+          ],
+          "cluster_robust_se": 0.011240316951098577
+        },
+        "uk": {
+          "estimate": 0.015933110510874426,
+          "ci95": [
+            -0.09272592572666802,
+            0.08940064281677262
+          ],
+          "hc3_se": 0.06334743587823334
+        },
+        "usa": {
+          "estimate": 0.09964820175722525,
+          "ci95": [
+            0.07268050086723478,
+            0.12847009426999317
+          ],
+          "hc3_se": 0.01451198119763004
+        }
+      },
+      "anchor1": {
+        "shortfall_percent": {
+          "estimate": 16.18178709267657,
+          "ci95": [
+            5.309931026641468,
+            28.513408948226786
+          ]
+        },
+        "base_city_count": 27,
+        "base_geometric_mean_population": 383661.6166285204,
+        "base_geometric_mean_productivity": 99884.72138639545,
+        "worth": {
+          "output_gap_usd_ppp": {
+            "estimate": 107017233211.81886,
+            "ci95": [
+              35116895542.02199,
+              188571640301.54248
+            ]
+          },
+          "share_of_inferred_uk_gdp_percent": {
+            "estimate": 3.0314719307666373,
+            "ci95": [
+              0.9947545823820351,
+              5.341659631409874
+            ]
+          },
+          "pounds_at_2024_national_total": {
+            "estimate": 78867743821.84268,
+            "ci95": [
+              25879853536.717384,
+              138970326301.84134
+            ]
+          }
+        },
+        "city_counterfactuals": {
+          "Birmingham / West Midlands": {
+            "population": 3104277.3758695093,
+            "actual_productivity_usd_ppp_per_worker": 94763.33333333333,
+            "counterfactual_productivity_usd_ppp_per_worker": 112550.92709289934
+          },
+          "Manchester": {
+            "population": 3360197.8109105267,
+            "actual_productivity_usd_ppp_per_worker": 103301.0,
+            "counterfactual_productivity_usd_ppp_per_worker": 113061.21782051303
+          },
+          "Leeds": {
+            "population": 2626448.646573135,
+            "actual_productivity_usd_ppp_per_worker": 94329.66666666667,
+            "counterfactual_productivity_usd_ppp_per_worker": 111481.7800508816
+          },
+          "Liverpool": {
+            "population": 1537311.5226596121,
+            "actual_productivity_usd_ppp_per_worker": 91034.33333333333,
+            "counterfactual_productivity_usd_ppp_per_worker": 108123.82169656323
+          },
+          "Sheffield": {
+            "population": 1192459.2607445456,
+            "actual_productivity_usd_ppp_per_worker": 81317.0,
+            "counterfactual_productivity_usd_ppp_per_worker": 106566.79507286563
+          },
+          "Bristol": {
+            "population": 958201.2549433535,
+            "actual_productivity_usd_ppp_per_worker": 98502.33333333333,
+            "counterfactual_productivity_usd_ppp_per_worker": 105244.1328516069
+          },
+          "Newcastle": {
+            "population": 1178923.5558417297,
+            "actual_productivity_usd_ppp_per_worker": 87345.0,
+            "counterfactual_productivity_usd_ppp_per_worker": 106497.34839267406
+          },
+          "Nottingham": {
+            "population": 922084.8259224243,
+            "actual_productivity_usd_ppp_per_worker": 91468.0,
+            "counterfactual_productivity_usd_ppp_per_worker": 105013.48836667532
+          }
+        }
+      },
+      "anchor2": {
+        "shortfall_percent": {
+          "estimate": 15.937988392721714,
+          "ci95": [
+            6.463720483932492,
+            27.497223196371706
+          ]
+        },
+        "uk_ratio_2_to_9_over_lower": 0.9496932742549846,
+        "mean_peer_ratio": 1.101055278072203,
+        "peer_countries_with_at_least_14_cities": [
+          "FR",
+          "DE",
+          "IT",
+          "ES",
+          "NL"
+        ],
+        "worth_applied_to_named_eight": {
+          "output_gap_usd_ppp": {
+            "estimate": 105404885812.8338,
+            "ci95": [
+              42747409694.821144,
+              181851159617.30334
+            ]
+          },
+          "share_of_inferred_uk_gdp_percent": {
+            "estimate": 2.9857990448586884,
+            "ci95": [
+              1.2109037835648364,
+              5.151288903779435
+            ]
+          },
+          "pounds_at_2024_national_total": {
+            "estimate": 77679503406.73799,
+            "ci95": [
+              31503260322.433525,
+              134017580533.17502
+            ]
+          }
+        }
+      }
+    },
+    "late_2019_2021": {
+      "sample": {
+        "peer_countries": [
+          "FR",
+          "IT",
+          "ES",
+          "NL",
+          "BE",
+          "AT"
+        ],
+        "peer_country_count": 6,
+        "peer_city_count_excluding_largest": 116,
+        "uk_city_count_excluding_london": 42,
+        "usa_city_count_excluding_largest": 160,
+        "inferred_uk_gdp_usd_ppp": 3441167281466.5776
+      },
+      "slopes": {
+        "peer_country_fe": {
+          "estimate": 0.03944755083423557,
+          "ci95": [
+            -0.0071725055999674195,
+            0.08798664400464133
+          ],
+          "cluster_robust_se": 0.01863498255571408
+        },
+        "uk": {
+          "estimate": -0.04775530882183737,
+          "ci95": [
+            -0.1288784149774631,
+            0.019226540689088745
+          ],
+          "hc3_se": 0.03638583760095048
+        },
+        "uk_minus_peer": {
+          "estimate": -0.08720285965607294,
+          "ci95": [
+            -0.17372931640483508,
+            -0.015679528725224448
+          ],
+          "wild_bootstrap_p_two_sided": 0.036
+        },
+        "usa": {
+          "estimate": 0.10027322006875344,
+          "ci95": [
+            0.07213671106055637,
+            0.13121812105764655
+          ],
+          "hc3_se": 0.01625541898984145
+        }
+      },
+      "largest_city_put_back_check": {
+        "peer_country_fe": {
+          "estimate": 0.0635559405498809,
+          "ci95": [
+            0.020942231354550308,
+            0.09584179687716726
+          ],
+          "cluster_robust_se": 0.017185973098775394
+        },
+        "uk": {
+          "estimate": 0.008002378329479032,
+          "ci95": [
+            -0.09377637901912013,
+            0.0786912732581174
+          ],
+          "hc3_se": 0.06168073141874235
+        },
+        "usa": {
+          "estimate": 0.10342161860618332,
+          "ci95": [
+            0.07319457480303737,
+            0.1347647954685608
+          ],
+          "hc3_se": 0.015409621033699568
+        }
+      },
+      "anchor1": {
+        "shortfall_percent": {
+          "estimate": 14.680263173089333,
+          "ci95": [
+            4.344966405131277,
+            27.90274809931889
+          ]
+        },
+        "base_city_count": 26,
+        "base_geometric_mean_population": 379590.9904297806,
+        "base_geometric_mean_productivity": 98511.85707952874,
+        "worth": {
+          "output_gap_usd_ppp": {
+            "estimate": 95187005157.10147,
+            "ci95": [
+              28172815073.970387,
+              180921758412.06277
+            ]
+          },
+          "share_of_inferred_uk_gdp_percent": {
+            "estimate": 2.766125485086389,
+            "ci95": [
+              0.8186993763919412,
+              5.257569412172152
+            ]
+          },
+          "pounds_at_2024_national_total": {
+            "estimate": 71964405780.16272,
+            "ci95": [
+              21299544960.013187,
+              136782608249.28261
+            ]
+          }
+        },
+        "city_counterfactuals": {
+          "Birmingham / West Midlands": {
+            "population": 3119897.2890451318,
+            "actual_productivity_usd_ppp_per_worker": 88770.66666666667,
+            "counterfactual_productivity_usd_ppp_per_worker": 107047.39131131415
+          },
+          "Manchester": {
+            "population": 3391520.661082008,
+            "actual_productivity_usd_ppp_per_worker": 102790.66666666667,
+            "counterfactual_productivity_usd_ppp_per_worker": 107400.48101897238
+          },
+          "Leeds": {
+            "population": 2648435.186372434,
+            "actual_productivity_usd_ppp_per_worker": 91833.0,
+            "counterfactual_productivity_usd_ppp_per_worker": 106357.80298618057
+          },
+          "Liverpool": {
+            "population": 1546493.9285680512,
+            "actual_productivity_usd_ppp_per_worker": 89085.33333333333,
+            "counterfactual_productivity_usd_ppp_per_worker": 104124.46602707946
+          },
+          "Sheffield": {
+            "population": 1201535.066503241,
+            "actual_productivity_usd_ppp_per_worker": 80317.66666666667,
+            "counterfactual_productivity_usd_ppp_per_worker": 103092.92728423956
+          },
+          "Bristol": {
+            "population": 966385.5205554522,
+            "actual_productivity_usd_ppp_per_worker": 96628.0,
+            "counterfactual_productivity_usd_ppp_per_worker": 102211.01098141624
+          },
+          "Newcastle": {
+            "population": 1189406.1460320717,
+            "actual_productivity_usd_ppp_per_worker": 83462.33333333333,
+            "counterfactual_productivity_usd_ppp_per_worker": 103051.67490686494
+          },
+          "Nottingham": {
+            "population": 931178.4251416163,
+            "actual_productivity_usd_ppp_per_worker": 86333.0,
+            "counterfactual_productivity_usd_ppp_per_worker": 102061.48609403404
+          }
+        }
+      },
+      "anchor2": {
+        "shortfall_percent": {
+          "estimate": 14.475193598379455,
+          "ci95": [
+            4.191576623055377,
+            25.316096289287703
+          ]
+        },
+        "uk_ratio_2_to_9_over_lower": 0.9435754893697103,
+        "mean_peer_ratio": 1.0801598682028322,
+        "peer_countries_with_at_least_14_cities": [
+          "FR",
+          "IT",
+          "ES",
+          "NL"
+        ],
+        "worth_applied_to_named_eight": {
+          "output_gap_usd_ppp": {
+            "estimate": 93857331537.81267,
+            "ci95": [
+              27178233859.359035,
+              164149876581.4695
+            ]
+          },
+          "share_of_inferred_uk_gdp_percent": {
+            "estimate": 2.727485293821926,
+            "ci95": [
+              0.7897969391297959,
+              4.770180091666775
+            ]
+          },
+          "pounds_at_2024_national_total": {
+            "estimate": 70959130199.36525,
+            "ci95": [
+              20547609903.42129,
+              124102531722.43217
+            ]
+          }
+        }
+      }
+    },
+    "trend_changes": {
+      "slope_difference": {
+        "estimate": -0.05756101613513215,
+        "ci95": [
+          -0.16037185148724004,
+          0.040487194537594
+        ]
+      },
+      "anchor1_shortfall_percentage_points": {
+        "estimate": 8.381578741455883,
+        "ci95": [
+          -6.898858610017383,
+          24.77912617725596
+        ]
+      },
+      "anchor2_shortfall_percentage_points": {
+        "estimate": 6.185368106728408,
+        "ci95": [
+          -7.463608315050786,
+          19.946371012377316
+        ]
+      }
+    }
+  },
+  "part_b": {
+    "year": 2023,
+    "real_estate_excluded": true,
+    "output_per_job_by_area_and_industry_gbp": {
+      "ITL1 TLC": {
+        "AB": {
+          "estimate": 38825.68807339449,
+          "ci95": [
+            34410.76237828879,
+            50079.609279609285
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 87369.36936936936,
+          "ci95": [
+            68681.08864027538,
+            113222.52990695614
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 163176.1442441054,
+          "ci95": [
+            84761.3141447006,
+            243387.83686607543
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 76965.5172413793,
+          "ci95": [
+            60746.46464646465,
+            88816.87761120668
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 46796.99248120301,
+          "ci95": [
+            43116.58653846154,
+            52355.261136712754
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 37593.62549800797,
+          "ci95": [
+            34133.21428571428,
+            43766.53696498054
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 21534.090909090908,
+          "ci95": [
+            20060.25641025641,
+            22719.32091477546
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 80540.54054054055,
+          "ci95": [
+            52678.4355179704,
+            94138.12500000001
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 155796.93034238488,
+          "ci95": [
+            124557.4879227053,
+            222186.6028708134
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 56436.09022556391,
+          "ci95": [
+            34041.13300492611,
+            76057.06879792635
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 37242.71844660194,
+          "ci95": [
+            32410.478966678394,
+            39662.42275234235
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 57267.08074534161,
+          "ci95": [
+            53929.48717948718,
+            61114.64864864865
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 52560.7476635514,
+          "ci95": [
+            45424.0,
+            59934.706696476096
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 42912.08791208791,
+          "ci95": [
+            36662.8354978355,
+            46294.791666666664
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 31428.571428571428,
+          "ci95": [
+            20601.220043572983,
+            40169.7700045208
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 44288.65979381443,
+          "ci95": [
+            39405.39927404719,
+            49868.90322803264
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL1 TLD": {
+        "AB": {
+          "estimate": 34523.371365476625,
+          "ci95": [
+            29586.181639664188,
+            38673.818842605535
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 100161.9937694704,
+          "ci95": [
+            80171.6986899889,
+            124937.20502248876
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 189634.1463414634,
+          "ci95": [
+            147904.05217558824,
+            239009.96232652507
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 79448.46796657382,
+          "ci95": [
+            71414.23860727086,
+            88886.70852956567
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 55076.48183556405,
+          "ci95": [
+            50532.02947845805,
+            59338.706876277654
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 52781.13663845223,
+          "ci95": [
+            49078.27365390231,
+            56768.402351508616
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 26521.166509877705,
+          "ci95": [
+            24030.079690768587,
+            28639.89410209747
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 95312.78331822302,
+          "ci95": [
+            86825.29697832307,
+            101735.30655074425
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 147248.17107484525,
+          "ci95": [
+            97848.17684412317,
+            180273.12936321134
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 54414.21119413506,
+          "ci95": [
+            44626.36078047364,
+            65295.20190414498
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 39158.22784810127,
+          "ci95": [
+            31525.870422045115,
+            46410.4655713566
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 65596.77883232672,
+          "ci95": [
+            62079.84721306838,
+            70511.03634804407
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 49403.44827586207,
+          "ci95": [
+            42714.19278881531,
+            54550.02122403535
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 44953.57142857143,
+          "ci95": [
+            41314.36288267553,
+            48651.4998466066
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 39545.18950437318,
+          "ci95": [
+            28472.954441809317,
+            49458.27350199797
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 51330.90909090909,
+          "ci95": [
+            45570.240638592746,
+            56833.1979799797
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL1 TLE": {
+        "AB": {
+          "estimate": 42425.89810135227,
+          "ci95": [
+            33063.634206218216,
+            61667.41722422371
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 80694.54545454546,
+          "ci95": [
+            75124.28476821192,
+            87743.45195729537
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 270702.6597856292,
+          "ci95": [
+            206402.34825910983,
+            348937.4059341088
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 78695.65217391304,
+          "ci95": [
+            72251.38775510204,
+            85863.28933747413
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 49573.333333333336,
+          "ci95": [
+            45523.90560875513,
+            54022.27434077079
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 44358.10810810811,
+          "ci95": [
+            41056.95285268758,
+            48451.14427860697
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 21872.122762148338,
+          "ci95": [
+            20279.295667112045,
+            23862.783018867925
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 89123.8670694864,
+          "ci95": [
+            67548.67377507444,
+            98038.88380635974
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 142484.55730954016,
+          "ci95": [
+            111655.19147326233,
+            170623.61236123613
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 56498.59943977591,
+          "ci95": [
+            49049.91710744454,
+            61997.77747935272
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 39341.28878281623,
+          "ci95": [
+            31240.378151260506,
+            46465.83805328299
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 74000.0,
+          "ci95": [
+            65749.0549464339,
+            85320.55555555556
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 47881.85654008439,
+          "ci95": [
+            42773.329493087556,
+            53072.50273672688
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 41660.22099447514,
+          "ci95": [
+            39746.04299471043,
+            43510.78243329323
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 31659.192825112106,
+          "ci95": [
+            26592.54037426301,
+            36489.30503252311
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 63388.53503184713,
+          "ci95": [
+            52174.20533430763,
+            74852.34699529216
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL1 TLF": {
+        "AB": {
+          "estimate": 61083.624954748404,
+          "ci95": [
+            41091.11447130612,
+            73855.49277861328
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 76239.31623931623,
+          "ci95": [
+            68562.2385636149,
+            84886.89529913597
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 165231.01018010965,
+          "ci95": [
+            129801.3215440466,
+            212226.40608514773
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 107225.93926917139,
+          "ci95": [
+            92936.93623725466,
+            120108.62936701773
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 45847.76119402985,
+          "ci95": [
+            43309.09855635857,
+            49598.03337055558
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 44045.307443365695,
+          "ci95": [
+            39077.89855072464,
+            49351.537733617224
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 23524.564183835184,
+          "ci95": [
+            22206.097902097903,
+            25236.520146520146
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 80152.28426395939,
+          "ci95": [
+            67763.57826837013,
+            90961.95788663442
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 142478.77758913412,
+          "ci95": [
+            106447.01136780345,
+            171063.83286867736
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 51889.908256880735,
+          "ci95": [
+            44156.06303533184,
+            63620.662599843105
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 37465.98125188993,
+          "ci95": [
+            33220.85885046883,
+            41050.10286931923
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 74587.15596330275,
+          "ci95": [
+            63814.57872729021,
+            91835.81047841594
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 49457.846952010375,
+          "ci95": [
+            42820.1129032258,
+            56160.06793312452
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 41295.055821371614,
+          "ci95": [
+            39797.33221219997,
+            42879.89956057753
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 26279.80922098569,
+          "ci95": [
+            18940.093388147103,
+            37320.83194583195
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 71570.2479338843,
+          "ci95": [
+            61046.6609778452,
+            83159.97687638502
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL1 TLG": {
+        "AB": {
+          "estimate": 36770.29747260121,
+          "ci95": [
+            30513.63787118538,
+            43579.93688903113
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 84130.19891500904,
+          "ci95": [
+            74844.97659303699,
+            95242.05629266716
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 178378.37837837837,
+          "ci95": [
+            114774.98108499261,
+            228765.80807240683
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 89820.35928143712,
+          "ci95": [
+            80332.10556511761,
+            97138.78114842904
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 48553.99061032864,
+          "ci95": [
+            45413.953001396,
+            50788.61793360948
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 44593.53278936235,
+          "ci95": [
+            40491.21844946319,
+            47804.15083732489
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 24010.695187165777,
+          "ci95": [
+            21822.450746914918,
+            26971.469782500415
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 89067.64168190128,
+          "ci95": [
+            74644.18493170889,
+            102075.24757258104
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 161617.70966368666,
+          "ci95": [
+            127802.54320528817,
+            198630.84762996164
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 52944.07158836689,
+          "ci95": [
+            47815.23428825228,
+            56927.479338842975
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 37023.15789473684,
+          "ci95": [
+            33004.40148087207,
+            40230.52152906068
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 75699.77924944813,
+          "ci95": [
+            71752.8343041905,
+            83496.3159445918
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 50153.20910973085,
+          "ci95": [
+            43091.317243827005,
+            55727.72863568216
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 45105.581708137186,
+          "ci95": [
+            41660.78189300412,
+            47916.28435789997
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 34020.13942680093,
+          "ci95": [
+            26657.981280040476,
+            40417.688764433326
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 53809.93897122929,
+          "ci95": [
+            44609.904347328025,
+            62499.08571734992
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL1 TLH": {
+        "AB": {
+          "estimate": 53773.36718209093,
+          "ci95": [
+            47021.03077645972,
+            58888.80937789854
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 106184.30355880273,
+          "ci95": [
+            83713.2046377346,
+            124735.54680739823
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 190257.5784124759,
+          "ci95": [
+            153346.42687627464,
+            238380.67592784573
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 100276.79782903663,
+          "ci95": [
+            91307.52254845519,
+            109010.95429456764
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 53497.19416386083,
+          "ci95": [
+            45099.1340881578,
+            62447.89955357723
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 46677.918424753865,
+          "ci95": [
+            41965.00857632933,
+            52790.693208430916
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 24221.453287197233,
+          "ci95": [
+            22276.735689616016,
+            26667.60845574933
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 87046.0424211071,
+          "ci95": [
+            73390.37185642691,
+            97022.71368798566
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 169883.16745997404,
+          "ci95": [
+            123389.82006601129,
+            197076.7264224474
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 60727.948003714024,
+          "ci95": [
+            50847.60300638488,
+            70076.27193304455
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 36039.724980901454,
+          "ci95": [
+            33360.88474111568,
+            39830.1241735204
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 85424.22756253065,
+          "ci95": [
+            77481.13125094998,
+            96818.65125768607
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 48273.267326732675,
+          "ci95": [
+            44482.51262924319,
+            51387.20347723589
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 43257.22145804677,
+          "ci95": [
+            41754.14740872419,
+            44681.23403445636
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 33151.64220824598,
+          "ci95": [
+            27370.78565387881,
+            39448.90072482603
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 56745.3213995118,
+          "ci95": [
+            49843.118818190786,
+            62859.019292705736
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL1 TLI": {
+        "AB": {
+          "estimate": 93453.14505776636,
+          "ci95": [
+            42367.18561220615,
+            124153.18566450971
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 104831.2757201646,
+          "ci95": [
+            84427.58845550055,
+            132361.36895890997
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 389970.50147492625,
+          "ci95": [
+            191836.2337463128,
+            588073.0822173073
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 119724.81572481572,
+          "ci95": [
+            107685.2984296893,
+            130808.211143695
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 76477.7397260274,
+          "ci95": [
+            58176.637920755136,
+            95633.8650455436
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 70246.74022066199,
+          "ci95": [
+            61209.73010303121,
+            81223.12634220715
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 38665.15323496027,
+          "ci95": [
+            32498.910223144783,
+            43081.22260880181
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 125401.90476190476,
+          "ci95": [
+            100381.55199786225,
+            137414.3751049235
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 232630.2701480728,
+          "ci95": [
+            139320.95898815422,
+            244461.14191623125
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 90915.40871546567,
+          "ci95": [
+            67764.64989755132,
+            101106.72225458945
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 60701.724137931036,
+          "ci95": [
+            43096.60270021233,
+            73658.25698956128
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 82072.90640394088,
+          "ci95": [
+            74319.68568839591,
+            86658.63341085894
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 66818.41432225064,
+          "ci95": [
+            55275.58279819491,
+            76854.32330827067
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 48659.05383360522,
+          "ci95": [
+            45788.093934535216,
+            51069.56926122498
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 70630.91482649843,
+          "ci95": [
+            54571.53371161549,
+            83768.41210997837
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 57028.16901408451,
+          "ci95": [
+            45739.176641937105,
+            65731.63414532236
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL1 TLJ": {
+        "AB": {
+          "estimate": 33872.166480862135,
+          "ci95": [
+            26417.484749037096,
+            41093.421915536936
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 102237.017310253,
+          "ci95": [
+            88531.26806756051,
+            118486.77003610108
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 264778.7610619469,
+          "ci95": [
+            205839.21853595763,
+            325858.97034594574
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 104282.51121076233,
+          "ci95": [
+            95573.0186523301,
+            113234.93334287254
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 60671.181339352894,
+          "ci95": [
+            50840.606644380234,
+            70883.17955997161
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 59262.193612280265,
+          "ci95": [
+            48583.891567762825,
+            71026.63210987233
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 26713.910761154857,
+          "ci95": [
+            24410.973982527576,
+            28529.501735084414
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 115575.25860249103,
+          "ci95": [
+            84070.97916973475,
+            139953.81200101966
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 154957.04467353952,
+          "ci95": [
+            112090.38935051496,
+            199276.2823357626
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 81357.63670647392,
+          "ci95": [
+            66364.35845661414,
+            96432.24698995806
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 51692.879611095224,
+          "ci95": [
+            43339.99427924783,
+            61821.357705581024
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 108938.28798938288,
+          "ci95": [
+            94456.61213233868,
+            123298.47864096644
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 52943.95280235988,
+          "ci95": [
+            49304.342708885735,
+            56479.7750477794
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 43998.35661462613,
+          "ci95": [
+            41839.26036119128,
+            46230.431704110895
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 38228.89305816135,
+          "ci95": [
+            31538.459340902686,
+            44814.04350797944
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 63023.983315954116,
+          "ci95": [
+            54815.389682287736,
+            72221.67522879598
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL1 TLK": {
+        "AB": {
+          "estimate": 41911.11413598312,
+          "ci95": [
+            32288.863846064633,
+            56311.192935306724
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 88747.22576380035,
+          "ci95": [
+            76478.56318127389,
+            100759.70271406136
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 164415.58441558442,
+          "ci95": [
+            120458.23248205768,
+            218236.79207672089
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 73536.06284218043,
+          "ci95": [
+            67345.76858654979,
+            80387.82394076513
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 45591.07052257737,
+          "ci95": [
+            42385.75679956555,
+            49321.302211302216
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 45711.583924349885,
+          "ci95": [
+            41794.84685451432,
+            49597.48838263629
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 24312.439729990358,
+          "ci95": [
+            23408.277390401305,
+            25424.116222830162
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 76677.79383189676,
+          "ci95": [
+            67205.75112716456,
+            82121.8966237992
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 147157.46421267893,
+          "ci95": [
+            104007.50756108158,
+            191792.0792633714
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 59888.43813387424,
+          "ci95": [
+            52612.73287267025,
+            67600.54287299867
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 56785.48421730728,
+          "ci95": [
+            32804.8553767668,
+            94452.94484252039
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 109374.73487740732,
+          "ci95": [
+            87947.62830493349,
+            143299.84059288507
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 50872.11929507456,
+          "ci95": [
+            45675.17951977881,
+            55375.23425986563
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 42055.883106895664,
+          "ci95": [
+            40088.8810655401,
+            43913.32947167553
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 31346.081739782527,
+          "ci95": [
+            28884.660917038047,
+            33895.48811893682
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 59462.41258741259,
+          "ci95": [
+            51332.04762765864,
+            69233.73036481484
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLC43 — Tyneside": {
+        "AB": {
+          "estimate": 41269.84126984127,
+          "ci95": [
+            41269.84126984127,
+            41269.84126984127
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 68305.08474576271,
+          "ci95": [
+            68305.08474576271,
+            68305.08474576271
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 95744.68085106384,
+          "ci95": [
+            95744.68085106384,
+            95744.68085106384
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 97600.0,
+          "ci95": [
+            97600.0,
+            97600.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 44580.0,
+          "ci95": [
+            44580.0,
+            44580.0
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 34727.27272727273,
+          "ci95": [
+            34727.27272727273,
+            34727.27272727273
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 21972.602739726026,
+          "ci95": [
+            21972.602739726026,
+            21972.602739726026
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 86962.6168224299,
+          "ci95": [
+            86962.6168224299,
+            86962.6168224299
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 128627.45098039215,
+          "ci95": [
+            128627.45098039215,
+            128627.45098039215
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 62086.95652173913,
+          "ci95": [
+            62086.95652173913,
+            62086.95652173913
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 39621.62162162162,
+          "ci95": [
+            39621.62162162162,
+            39621.62162162162
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 56500.0,
+          "ci95": [
+            56500.0,
+            56500.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 50444.444444444445,
+          "ci95": [
+            50444.444444444445,
+            50444.444444444445
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 46611.94029850746,
+          "ci95": [
+            46611.94029850746,
+            46611.94029850746
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 44545.454545454544,
+          "ci95": [
+            44545.454545454544,
+            44545.454545454544
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 42800.0,
+          "ci95": [
+            42800.0,
+            42800.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLC44 — Sunderland": {
+        "AB": {
+          "estimate": 45454.545454545456,
+          "ci95": [
+            45454.545454545456,
+            45454.545454545456
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 73050.0,
+          "ci95": [
+            73050.0,
+            73050.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 346545.45454545453,
+          "ci95": [
+            346545.45454545453,
+            346545.45454545453
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 89800.0,
+          "ci95": [
+            89800.0,
+            89800.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 56571.42857142857,
+          "ci95": [
+            56571.42857142857,
+            56571.42857142857
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 40428.57142857143,
+          "ci95": [
+            40428.57142857143,
+            40428.57142857143
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 18571.428571428572,
+          "ci95": [
+            18571.428571428572,
+            18571.428571428572
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 69666.66666666667,
+          "ci95": [
+            69666.66666666667,
+            69666.66666666667
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 231000.0,
+          "ci95": [
+            231000.0,
+            231000.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 62000.0,
+          "ci95": [
+            62000.0,
+            62000.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 36571.42857142857,
+          "ci95": [
+            36571.42857142857,
+            36571.42857142857
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 57000.0,
+          "ci95": [
+            57000.0,
+            57000.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 48454.545454545456,
+          "ci95": [
+            48454.545454545456,
+            48454.545454545456
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 45000.0,
+          "ci95": [
+            45000.0,
+            45000.0
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 19750.0,
+          "ci95": [
+            19750.0,
+            19750.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 27500.0,
+          "ci95": [
+            27500.0,
+            27500.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD33 — Manchester": {
+        "AB": {
+          "estimate": 20000.0,
+          "ci95": [
+            20000.0,
+            20000.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 67307.69230769231,
+          "ci95": [
+            67307.69230769231,
+            67307.69230769231
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 437500.0,
+          "ci95": [
+            437500.0,
+            437500.0
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 138444.44444444444,
+          "ci95": [
+            138444.44444444444,
+            138444.44444444444
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 66080.0,
+          "ci95": [
+            66080.0,
+            66080.0
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 46535.71428571428,
+          "ci95": [
+            46535.71428571428,
+            46535.71428571428
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 33289.47368421053,
+          "ci95": [
+            33289.47368421053,
+            33289.47368421053
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 95900.0,
+          "ci95": [
+            95900.0,
+            95900.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 208120.0,
+          "ci95": [
+            208120.0,
+            208120.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 76937.5,
+          "ci95": [
+            76937.5,
+            76937.5
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 49693.87755102041,
+          "ci95": [
+            49693.87755102041,
+            49693.87755102041
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 64541.666666666664,
+          "ci95": [
+            64541.666666666664,
+            64541.666666666664
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 60142.857142857145,
+          "ci95": [
+            60142.857142857145,
+            60142.857142857145
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 53679.24528301887,
+          "ci95": [
+            53679.24528301887,
+            53679.24528301887
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 80333.33333333333,
+          "ci95": [
+            80333.33333333333,
+            80333.33333333333
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 46625.0,
+          "ci95": [
+            46625.0,
+            46625.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD34 — Greater Manchester South West": {
+        "AB": {
+          "estimate": 61682.2429906542,
+          "ci95": [
+            61682.2429906542,
+            61682.2429906542
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 100705.88235294117,
+          "ci95": [
+            100705.88235294117,
+            100705.88235294117
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 184646.46464646465,
+          "ci95": [
+            184646.46464646465,
+            184646.46464646465
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 88187.5,
+          "ci95": [
+            88187.5,
+            88187.5
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 54837.20930232558,
+          "ci95": [
+            54837.20930232558,
+            54837.20930232558
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 62695.65217391304,
+          "ci95": [
+            62695.65217391304,
+            62695.65217391304
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 28842.105263157893,
+          "ci95": [
+            28842.105263157893,
+            28842.105263157893
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 96900.0,
+          "ci95": [
+            96900.0,
+            96900.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 64100.0,
+          "ci95": [
+            64100.0,
+            64100.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 42383.333333333336,
+          "ci95": [
+            42383.333333333336,
+            42383.333333333336
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 63638.88888888889,
+          "ci95": [
+            63638.88888888889,
+            63638.88888888889
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 59030.30303030303,
+          "ci95": [
+            59030.30303030303,
+            59030.30303030303
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 54500.0,
+          "ci95": [
+            54500.0,
+            54500.0
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 36270.833333333336,
+          "ci95": [
+            36270.833333333336,
+            36270.833333333336
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 59578.94736842105,
+          "ci95": [
+            59578.94736842105,
+            59578.94736842105
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 61000.0,
+          "ci95": [
+            61000.0,
+            61000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD35 — Greater Manchester South East": {
+        "AB": {
+          "estimate": 36363.63636363636,
+          "ci95": [
+            36363.63636363636,
+            36363.63636363636
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 75818.18181818182,
+          "ci95": [
+            75818.18181818182,
+            75818.18181818182
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 128792.56965944273,
+          "ci95": [
+            128792.56965944273,
+            128792.56965944273
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 58615.38461538462,
+          "ci95": [
+            58615.38461538462,
+            58615.38461538462
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 49114.28571428572,
+          "ci95": [
+            49114.28571428572,
+            49114.28571428572
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 44000.0,
+          "ci95": [
+            44000.0,
+            44000.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 24960.0,
+          "ci95": [
+            24960.0,
+            24960.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 81833.33333333333,
+          "ci95": [
+            81833.33333333333,
+            81833.33333333333
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 159065.42056074768,
+          "ci95": [
+            159065.42056074768,
+            159065.42056074768
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 50588.23529411765,
+          "ci95": [
+            50588.23529411765,
+            50588.23529411765
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 25024.39024390244,
+          "ci95": [
+            25024.39024390244,
+            25024.39024390244
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 62235.294117647056,
+          "ci95": [
+            62235.294117647056,
+            62235.294117647056
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 46437.5,
+          "ci95": [
+            46437.5,
+            46437.5
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 53972.22222222222,
+          "ci95": [
+            53972.22222222222,
+            53972.22222222222
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 25000.0,
+          "ci95": [
+            25000.0,
+            25000.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 69647.05882352941,
+          "ci95": [
+            69647.05882352941,
+            69647.05882352941
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD36 — Greater Manchester North West": {
+        "AB": {
+          "estimate": 37037.03703703704,
+          "ci95": [
+            37037.03703703704,
+            37037.03703703704
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 76160.0,
+          "ci95": [
+            76160.0,
+            76160.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 327804.8780487805,
+          "ci95": [
+            327804.8780487805,
+            327804.8780487805
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 65705.88235294117,
+          "ci95": [
+            65705.88235294117,
+            65705.88235294117
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 49710.52631578947,
+          "ci95": [
+            49710.52631578947,
+            49710.52631578947
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 63304.34782608696,
+          "ci95": [
+            63304.34782608696,
+            63304.34782608696
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 23230.76923076923,
+          "ci95": [
+            23230.76923076923,
+            23230.76923076923
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 55714.28571428572,
+          "ci95": [
+            55714.28571428572,
+            55714.28571428572
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 121578.94736842105,
+          "ci95": [
+            121578.94736842105,
+            121578.94736842105
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 37133.333333333336,
+          "ci95": [
+            37133.333333333336,
+            37133.333333333336
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 27950.0,
+          "ci95": [
+            27950.0,
+            27950.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 63428.57142857143,
+          "ci95": [
+            63428.57142857143,
+            63428.57142857143
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 47052.63157894737,
+          "ci95": [
+            47052.63157894737,
+            47052.63157894737
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 56694.444444444445,
+          "ci95": [
+            56694.444444444445,
+            56694.444444444445
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 24600.0,
+          "ci95": [
+            24600.0,
+            24600.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 46526.31578947369,
+          "ci95": [
+            46526.31578947369,
+            46526.31578947369
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD37 — Greater Manchester North East": {
+        "AB": {
+          "estimate": 19318.18181818182,
+          "ci95": [
+            19318.18181818182,
+            19318.18181818182
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 72821.42857142857,
+          "ci95": [
+            72821.42857142857,
+            72821.42857142857
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 57259.713701431494,
+          "ci95": [
+            57259.713701431494,
+            57259.713701431494
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 77642.85714285714,
+          "ci95": [
+            77642.85714285714,
+            77642.85714285714
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 49695.65217391304,
+          "ci95": [
+            49695.65217391304,
+            49695.65217391304
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 60936.17021276596,
+          "ci95": [
+            60936.17021276596,
+            60936.17021276596
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 25642.85714285714,
+          "ci95": [
+            25642.85714285714,
+            25642.85714285714
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 64666.666666666664,
+          "ci95": [
+            64666.666666666664,
+            64666.666666666664
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 105714.28571428571,
+          "ci95": [
+            105714.28571428571,
+            105714.28571428571
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 31333.333333333332,
+          "ci95": [
+            31333.333333333332,
+            31333.333333333332
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 27000.0,
+          "ci95": [
+            27000.0,
+            27000.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 63666.666666666664,
+          "ci95": [
+            63666.666666666664,
+            63666.666666666664
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 37608.69565217391,
+          "ci95": [
+            37608.69565217391,
+            37608.69565217391
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 34039.21568627451,
+          "ci95": [
+            34039.21568627451,
+            34039.21568627451
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 21777.777777777777,
+          "ci95": [
+            21777.777777777777,
+            21777.777777777777
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 29052.63157894737,
+          "ci95": [
+            29052.63157894737,
+            29052.63157894737
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD71 — East Merseyside": {
+        "AB": {
+          "estimate": 65536.7231638418,
+          "ci95": [
+            65536.7231638418,
+            65536.7231638418
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 101375.0,
+          "ci95": [
+            101375.0,
+            101375.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 157468.35443037975,
+          "ci95": [
+            157468.35443037975,
+            157468.35443037975
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 87416.66666666667,
+          "ci95": [
+            87416.66666666667,
+            87416.66666666667
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 55344.8275862069,
+          "ci95": [
+            55344.8275862069,
+            55344.8275862069
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 47818.181818181816,
+          "ci95": [
+            47818.181818181816,
+            47818.181818181816
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22100.0,
+          "ci95": [
+            22100.0,
+            22100.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 134084.50704225354,
+          "ci95": [
+            134084.50704225354,
+            134084.50704225354
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 68307.69230769231,
+          "ci95": [
+            68307.69230769231,
+            68307.69230769231
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 56000.0,
+          "ci95": [
+            56000.0,
+            56000.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 40285.71428571428,
+          "ci95": [
+            40285.71428571428,
+            40285.71428571428
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 73280.0,
+          "ci95": [
+            73280.0,
+            73280.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 38857.142857142855,
+          "ci95": [
+            38857.142857142855,
+            38857.142857142855
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 45162.16216216216,
+          "ci95": [
+            45162.16216216216,
+            45162.16216216216
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 33894.73684210526,
+          "ci95": [
+            33894.73684210526,
+            33894.73684210526
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 41684.21052631579,
+          "ci95": [
+            41684.21052631579,
+            41684.21052631579
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD72 — Liverpool": {
+        "AB": {
+          "estimate": 40000.0,
+          "ci95": [
+            40000.0,
+            40000.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 106500.0,
+          "ci95": [
+            106500.0,
+            106500.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 228235.29411764705,
+          "ci95": [
+            228235.29411764705,
+            228235.29411764705
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 81400.0,
+          "ci95": [
+            81400.0,
+            81400.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 51264.705882352944,
+          "ci95": [
+            51264.705882352944,
+            51264.705882352944
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 57857.142857142855,
+          "ci95": [
+            57857.142857142855,
+            57857.142857142855
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 23840.0,
+          "ci95": [
+            23840.0,
+            23840.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 119400.0,
+          "ci95": [
+            119400.0,
+            119400.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 145800.0,
+          "ci95": [
+            145800.0,
+            145800.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 46250.0,
+          "ci95": [
+            46250.0,
+            46250.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 24956.521739130436,
+          "ci95": [
+            24956.521739130436,
+            24956.521739130436
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 63440.0,
+          "ci95": [
+            63440.0,
+            63440.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 71000.0,
+          "ci95": [
+            71000.0,
+            71000.0
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 48181.818181818184,
+          "ci95": [
+            48181.818181818184,
+            48181.818181818184
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 52444.444444444445,
+          "ci95": [
+            52444.444444444445,
+            52444.444444444445
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 48600.0,
+          "ci95": [
+            48600.0,
+            48600.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD73 — Sefton": {
+        "AB": {
+          "estimate": 47222.22222222222,
+          "ci95": [
+            47222.22222222222,
+            47222.22222222222
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 68000.0,
+          "ci95": [
+            68000.0,
+            68000.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 146000.0,
+          "ci95": [
+            146000.0,
+            146000.0
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 69111.11111111111,
+          "ci95": [
+            69111.11111111111,
+            69111.11111111111
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 43866.666666666664,
+          "ci95": [
+            43866.666666666664,
+            43866.666666666664
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 44500.0,
+          "ci95": [
+            44500.0,
+            44500.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 21375.0,
+          "ci95": [
+            21375.0,
+            21375.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 42666.666666666664,
+          "ci95": [
+            42666.666666666664,
+            42666.666666666664
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 113142.85714285714,
+          "ci95": [
+            113142.85714285714,
+            113142.85714285714
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 36200.0,
+          "ci95": [
+            36200.0,
+            36200.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 31166.666666666668,
+          "ci95": [
+            31166.666666666668,
+            31166.666666666668
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 69555.55555555556,
+          "ci95": [
+            69555.55555555556,
+            69555.55555555556
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 41222.22222222222,
+          "ci95": [
+            41222.22222222222,
+            41222.22222222222
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 37312.5,
+          "ci95": [
+            37312.5,
+            37312.5
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 27200.0,
+          "ci95": [
+            27200.0,
+            27200.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 60000.0,
+          "ci95": [
+            60000.0,
+            60000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLD74 — Wirral": {
+        "AB": {
+          "estimate": 25000.0,
+          "ci95": [
+            25000.0,
+            25000.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 73222.22222222222,
+          "ci95": [
+            73222.22222222222,
+            73222.22222222222
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 68148.14814814815,
+          "ci95": [
+            68148.14814814815,
+            68148.14814814815
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 68200.0,
+          "ci95": [
+            68200.0,
+            68200.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 42214.28571428572,
+          "ci95": [
+            42214.28571428572,
+            42214.28571428572
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 38000.0,
+          "ci95": [
+            38000.0,
+            38000.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 17125.0,
+          "ci95": [
+            17125.0,
+            17125.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 50000.0,
+          "ci95": [
+            50000.0,
+            50000.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 48888.88888888889,
+          "ci95": [
+            48888.88888888889,
+            48888.88888888889
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 138250.0,
+          "ci95": [
+            138250.0,
+            138250.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 40714.28571428572,
+          "ci95": [
+            40714.28571428572,
+            40714.28571428572
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 71200.0,
+          "ci95": [
+            71200.0,
+            71200.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 43900.0,
+          "ci95": [
+            43900.0,
+            43900.0
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 48160.0,
+          "ci95": [
+            48160.0,
+            48160.0
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 20400.0,
+          "ci95": [
+            20400.0,
+            20400.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 45333.333333333336,
+          "ci95": [
+            45333.333333333336,
+            45333.333333333336
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLE32 — Sheffield": {
+        "AB": {
+          "estimate": 27184.466019417476,
+          "ci95": [
+            27184.466019417476,
+            27184.466019417476
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 68428.57142857143,
+          "ci95": [
+            68428.57142857143,
+            68428.57142857143
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 154838.70967741936,
+          "ci95": [
+            154838.70967741936,
+            154838.70967741936
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 89777.77777777778,
+          "ci95": [
+            89777.77777777778,
+            89777.77777777778
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 45794.8717948718,
+          "ci95": [
+            45794.8717948718,
+            45794.8717948718
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 43200.0,
+          "ci95": [
+            43200.0,
+            43200.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 21350.0,
+          "ci95": [
+            21350.0,
+            21350.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 107181.81818181818,
+          "ci95": [
+            107181.81818181818,
+            107181.81818181818
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 179500.0,
+          "ci95": [
+            179500.0,
+            179500.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 59428.57142857143,
+          "ci95": [
+            59428.57142857143,
+            59428.57142857143
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 31428.571428571428,
+          "ci95": [
+            31428.571428571428,
+            31428.571428571428
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 64894.73684210526,
+          "ci95": [
+            64894.73684210526,
+            64894.73684210526
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 61342.857142857145,
+          "ci95": [
+            61342.857142857145,
+            61342.857142857145
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 41844.444444444445,
+          "ci95": [
+            41844.444444444445,
+            41844.444444444445
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 26166.666666666668,
+          "ci95": [
+            26166.666666666668,
+            26166.666666666668
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 81000.0,
+          "ci95": [
+            81000.0,
+            81000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLE33 — Barnsley": {
+        "AB": {
+          "estimate": 23611.11111111111,
+          "ci95": [
+            23611.11111111111,
+            23611.11111111111
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 65750.0,
+          "ci95": [
+            65750.0,
+            65750.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 298181.8181818182,
+          "ci95": [
+            298181.8181818182,
+            298181.8181818182
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 76000.0,
+          "ci95": [
+            76000.0,
+            76000.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 42666.666666666664,
+          "ci95": [
+            42666.666666666664,
+            42666.666666666664
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 33142.857142857145,
+          "ci95": [
+            33142.857142857145,
+            33142.857142857145
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 21666.666666666668,
+          "ci95": [
+            21666.666666666668,
+            21666.666666666668
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 69000.0,
+          "ci95": [
+            69000.0,
+            69000.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 102000.0,
+          "ci95": [
+            102000.0,
+            102000.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 35500.0,
+          "ci95": [
+            35500.0,
+            35500.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 30500.0,
+          "ci95": [
+            30500.0,
+            30500.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 62857.142857142855,
+          "ci95": [
+            62857.142857142855,
+            62857.142857142855
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 43285.71428571428,
+          "ci95": [
+            43285.71428571428,
+            43285.71428571428
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 41285.71428571428,
+          "ci95": [
+            41285.71428571428,
+            41285.71428571428
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 20000.0,
+          "ci95": [
+            20000.0,
+            20000.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 79200.0,
+          "ci95": [
+            79200.0,
+            79200.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLE34 — Rotherham": {
+        "AB": {
+          "estimate": 59523.80952380953,
+          "ci95": [
+            59523.80952380953,
+            59523.80952380953
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 69142.85714285714,
+          "ci95": [
+            69142.85714285714,
+            69142.85714285714
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 170000.0,
+          "ci95": [
+            170000.0,
+            170000.0
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 100000.0,
+          "ci95": [
+            100000.0,
+            100000.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 44375.0,
+          "ci95": [
+            44375.0,
+            44375.0
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 46500.0,
+          "ci95": [
+            46500.0,
+            46500.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 24142.85714285714,
+          "ci95": [
+            24142.85714285714,
+            24142.85714285714
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 56500.0,
+          "ci95": [
+            56500.0,
+            56500.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 20000.0,
+          "ci95": [
+            20000.0,
+            20000.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 49714.28571428572,
+          "ci95": [
+            49714.28571428572,
+            49714.28571428572
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 40000.0,
+          "ci95": [
+            40000.0,
+            40000.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 69800.0,
+          "ci95": [
+            69800.0,
+            69800.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 40555.555555555555,
+          "ci95": [
+            40555.555555555555,
+            40555.555555555555
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 42733.333333333336,
+          "ci95": [
+            42733.333333333336,
+            42733.333333333336
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 18500.0,
+          "ci95": [
+            18500.0,
+            18500.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 42000.0,
+          "ci95": [
+            42000.0,
+            42000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLE41 — Bradford": {
+        "AB": {
+          "estimate": 13023.255813953489,
+          "ci95": [
+            13023.255813953489,
+            13023.255813953489
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 67583.33333333333,
+          "ci95": [
+            67583.33333333333,
+            67583.33333333333
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 209142.85714285713,
+          "ci95": [
+            209142.85714285713,
+            209142.85714285713
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 62222.22222222222,
+          "ci95": [
+            62222.22222222222,
+            62222.22222222222
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 49617.64705882353,
+          "ci95": [
+            49617.64705882353,
+            49617.64705882353
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 35900.0,
+          "ci95": [
+            35900.0,
+            35900.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 16200.0,
+          "ci95": [
+            16200.0,
+            16200.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 84800.0,
+          "ci95": [
+            84800.0,
+            84800.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 118833.33333333333,
+          "ci95": [
+            118833.33333333333,
+            118833.33333333333
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 88363.63636363637,
+          "ci95": [
+            88363.63636363637,
+            88363.63636363637
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 31083.333333333332,
+          "ci95": [
+            31083.333333333332,
+            31083.333333333332
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 70625.0,
+          "ci95": [
+            70625.0,
+            70625.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 40434.782608695656,
+          "ci95": [
+            40434.782608695656,
+            40434.782608695656
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 42111.11111111111,
+          "ci95": [
+            42111.11111111111,
+            42111.11111111111
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 28000.0,
+          "ci95": [
+            28000.0,
+            28000.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 31666.666666666668,
+          "ci95": [
+            31666.666666666668,
+            31666.666666666668
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLE42 — Leeds": {
+        "AB": {
+          "estimate": 51200.0,
+          "ci95": [
+            51200.0,
+            51200.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 81535.71428571429,
+          "ci95": [
+            81535.71428571429,
+            81535.71428571429
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 274240.0,
+          "ci95": [
+            274240.0,
+            274240.0
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 88454.54545454546,
+          "ci95": [
+            88454.54545454546,
+            88454.54545454546
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 61559.32203389831,
+          "ci95": [
+            61559.32203389831,
+            61559.32203389831
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 45818.181818181816,
+          "ci95": [
+            45818.181818181816,
+            45818.181818181816
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22531.25,
+          "ci95": [
+            22531.25,
+            22531.25
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 102461.53846153847,
+          "ci95": [
+            102461.53846153847,
+            102461.53846153847
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 129384.61538461539,
+          "ci95": [
+            129384.61538461539,
+            129384.61538461539
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 60491.228070175435,
+          "ci95": [
+            60491.228070175435,
+            60491.228070175435
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 51766.666666666664,
+          "ci95": [
+            51766.666666666664,
+            51766.666666666664
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 75952.38095238095,
+          "ci95": [
+            75952.38095238095,
+            75952.38095238095
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 50521.739130434784,
+          "ci95": [
+            50521.739130434784,
+            50521.739130434784
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 45686.567164179105,
+          "ci95": [
+            45686.567164179105,
+            45686.567164179105
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 42833.333333333336,
+          "ci95": [
+            42833.333333333336,
+            42833.333333333336
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 65250.0,
+          "ci95": [
+            65250.0,
+            65250.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLE44 — Calderdale and Kirklees": {
+        "AB": {
+          "estimate": 24651.162790697676,
+          "ci95": [
+            24651.162790697676,
+            24651.162790697676
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 78842.1052631579,
+          "ci95": [
+            78842.1052631579,
+            78842.1052631579
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 120175.43859649122,
+          "ci95": [
+            120175.43859649122,
+            120175.43859649122
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 70384.61538461539,
+          "ci95": [
+            70384.61538461539,
+            70384.61538461539
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 46545.454545454544,
+          "ci95": [
+            46545.454545454544,
+            46545.454545454544
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 52636.36363636364,
+          "ci95": [
+            52636.36363636364,
+            52636.36363636364
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 18294.117647058825,
+          "ci95": [
+            18294.117647058825,
+            18294.117647058825
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 67250.0,
+          "ci95": [
+            67250.0,
+            67250.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 223675.67567567568,
+          "ci95": [
+            223675.67567567568,
+            223675.67567567568
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 45071.42857142857,
+          "ci95": [
+            45071.42857142857,
+            45071.42857142857
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 29250.0,
+          "ci95": [
+            29250.0,
+            29250.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 72555.55555555556,
+          "ci95": [
+            72555.55555555556,
+            72555.55555555556
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 43760.0,
+          "ci95": [
+            43760.0,
+            43760.0
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 36909.09090909091,
+          "ci95": [
+            36909.09090909091,
+            36909.09090909091
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 26476.190476190477,
+          "ci95": [
+            26476.190476190477,
+            26476.190476190477
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 98400.0,
+          "ci95": [
+            98400.0,
+            98400.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLE45 — Wakefield": {
+        "AB": {
+          "estimate": 52307.692307692305,
+          "ci95": [
+            52307.692307692305,
+            52307.692307692305
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 74714.28571428571,
+          "ci95": [
+            74714.28571428571,
+            74714.28571428571
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 355609.756097561,
+          "ci95": [
+            355609.756097561,
+            355609.756097561
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 100500.0,
+          "ci95": [
+            100500.0,
+            100500.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 55769.230769230766,
+          "ci95": [
+            55769.230769230766,
+            55769.230769230766
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 38761.90476190476,
+          "ci95": [
+            38761.90476190476,
+            38761.90476190476
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22300.0,
+          "ci95": [
+            22300.0,
+            22300.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 67555.55555555556,
+          "ci95": [
+            67555.55555555556,
+            67555.55555555556
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 65000.0,
+          "ci95": [
+            65000.0,
+            65000.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 50000.0,
+          "ci95": [
+            50000.0,
+            50000.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 35857.142857142855,
+          "ci95": [
+            35857.142857142855,
+            35857.142857142855
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 75200.0,
+          "ci95": [
+            75200.0,
+            75200.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 40083.333333333336,
+          "ci95": [
+            40083.333333333336,
+            40083.333333333336
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 39608.69565217391,
+          "ci95": [
+            39608.69565217391,
+            39608.69565217391
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 26000.0,
+          "ci95": [
+            26000.0,
+            26000.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 50285.71428571428,
+          "ci95": [
+            50285.71428571428,
+            50285.71428571428
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLF14 — Nottingham": {
+        "AB": {
+          "estimate": 100000.0,
+          "ci95": [
+            100000.0,
+            100000.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 54909.09090909091,
+          "ci95": [
+            54909.09090909091,
+            54909.09090909091
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 132666.66666666666,
+          "ci95": [
+            132666.66666666666,
+            132666.66666666666
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 87000.0,
+          "ci95": [
+            87000.0,
+            87000.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 43733.333333333336,
+          "ci95": [
+            43733.333333333336,
+            43733.333333333336
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 28875.0,
+          "ci95": [
+            28875.0,
+            28875.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 27928.571428571428,
+          "ci95": [
+            27928.571428571428,
+            27928.571428571428
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 95500.0,
+          "ci95": [
+            95500.0,
+            95500.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 159555.55555555556,
+          "ci95": [
+            159555.55555555556,
+            159555.55555555556
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 47388.88888888889,
+          "ci95": [
+            47388.88888888889,
+            47388.88888888889
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 35611.11111111111,
+          "ci95": [
+            35611.11111111111,
+            35611.11111111111
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 64133.333333333336,
+          "ci95": [
+            64133.333333333336,
+            64133.333333333336
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 72541.66666666667,
+          "ci95": [
+            72541.66666666667,
+            72541.66666666667
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 41675.0,
+          "ci95": [
+            41675.0,
+            41675.0
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 28200.0,
+          "ci95": [
+            28200.0,
+            28200.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 53000.0,
+          "ci95": [
+            53000.0,
+            53000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLF16 — South Nottinghamshire": {
+        "AB": {
+          "estimate": 44444.444444444445,
+          "ci95": [
+            44444.444444444445,
+            44444.444444444445
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 108363.63636363637,
+          "ci95": [
+            108363.63636363637,
+            108363.63636363637
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 261691.54228855722,
+          "ci95": [
+            261691.54228855722,
+            261691.54228855722
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 77161.29032258065,
+          "ci95": [
+            77161.29032258065,
+            77161.29032258065
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 52888.88888888889,
+          "ci95": [
+            52888.88888888889,
+            52888.88888888889
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 36400.0,
+          "ci95": [
+            36400.0,
+            36400.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 24777.777777777777,
+          "ci95": [
+            24777.777777777777,
+            24777.777777777777
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 80400.0,
+          "ci95": [
+            80400.0,
+            80400.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 69152.54237288136,
+          "ci95": [
+            69152.54237288136,
+            69152.54237288136
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 103052.63157894737,
+          "ci95": [
+            103052.63157894737,
+            103052.63157894737
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 22095.238095238095,
+          "ci95": [
+            22095.238095238095,
+            22095.238095238095
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 67681.15942028986,
+          "ci95": [
+            67681.15942028986,
+            67681.15942028986
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 41818.181818181816,
+          "ci95": [
+            41818.181818181816,
+            41818.181818181816
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 40193.54838709677,
+          "ci95": [
+            40193.54838709677,
+            40193.54838709677
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 18333.333333333332,
+          "ci95": [
+            18333.333333333332,
+            18333.333333333332
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 86285.71428571429,
+          "ci95": [
+            86285.71428571429,
+            86285.71428571429
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLG31 — Birmingham": {
+        "AB": {
+          "estimate": 72727.27272727272,
+          "ci95": [
+            72727.27272727272,
+            72727.27272727272
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 77838.70967741935,
+          "ci95": [
+            77838.70967741935,
+            77838.70967741935
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 64255.31914893617,
+          "ci95": [
+            64255.31914893617,
+            64255.31914893617
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 93050.0,
+          "ci95": [
+            93050.0,
+            93050.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 51138.88888888889,
+          "ci95": [
+            51138.88888888889,
+            51138.88888888889
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 45636.36363636364,
+          "ci95": [
+            45636.36363636364,
+            45636.36363636364
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22948.71794871795,
+          "ci95": [
+            22948.71794871795,
+            22948.71794871795
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 90590.90909090909,
+          "ci95": [
+            90590.90909090909,
+            90590.90909090909
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 159708.33333333334,
+          "ci95": [
+            159708.33333333334,
+            159708.33333333334
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 51358.20895522388,
+          "ci95": [
+            51358.20895522388,
+            51358.20895522388
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 31180.0,
+          "ci95": [
+            31180.0,
+            31180.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 68628.57142857143,
+          "ci95": [
+            68628.57142857143,
+            68628.57142857143
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 62472.72727272727,
+          "ci95": [
+            62472.72727272727,
+            62472.72727272727
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 50111.11111111111,
+          "ci95": [
+            50111.11111111111,
+            50111.11111111111
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 42900.0,
+          "ci95": [
+            42900.0,
+            42900.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 43307.692307692305,
+          "ci95": [
+            43307.692307692305,
+            43307.692307692305
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLG32 — Solihull": {
+        "AB": {
+          "estimate": 44705.882352941175,
+          "ci95": [
+            44705.882352941175,
+            44705.882352941175
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 107250.0,
+          "ci95": [
+            107250.0,
+            107250.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 382666.6666666667,
+          "ci95": [
+            382666.6666666667,
+            382666.6666666667
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 128714.28571428571,
+          "ci95": [
+            128714.28571428571,
+            128714.28571428571
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 57187.5,
+          "ci95": [
+            57187.5,
+            57187.5
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 38400.0,
+          "ci95": [
+            38400.0,
+            38400.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 45222.22222222222,
+          "ci95": [
+            45222.22222222222,
+            45222.22222222222
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 106666.66666666667,
+          "ci95": [
+            106666.66666666667,
+            106666.66666666667
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 260250.0,
+          "ci95": [
+            260250.0,
+            260250.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 57384.61538461538,
+          "ci95": [
+            57384.61538461538,
+            57384.61538461538
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 42187.5,
+          "ci95": [
+            42187.5,
+            42187.5
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 75714.28571428571,
+          "ci95": [
+            75714.28571428571,
+            75714.28571428571
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 42000.0,
+          "ci95": [
+            42000.0,
+            42000.0
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 40000.0,
+          "ci95": [
+            40000.0,
+            40000.0
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 27600.0,
+          "ci95": [
+            27600.0,
+            27600.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 78666.66666666667,
+          "ci95": [
+            78666.66666666667,
+            78666.66666666667
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLG36 — Dudley": {
+        "AB": {
+          "estimate": 22222.222222222223,
+          "ci95": [
+            22222.222222222223,
+            22222.222222222223
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 68466.66666666667,
+          "ci95": [
+            68466.66666666667,
+            68466.66666666667
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 80952.38095238095,
+          "ci95": [
+            80952.38095238095,
+            80952.38095238095
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 86714.28571428571,
+          "ci95": [
+            86714.28571428571,
+            86714.28571428571
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 40818.181818181816,
+          "ci95": [
+            40818.181818181816,
+            40818.181818181816
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 45142.857142857145,
+          "ci95": [
+            45142.857142857145,
+            45142.857142857145
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 23428.571428571428,
+          "ci95": [
+            23428.571428571428,
+            23428.571428571428
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 42800.0,
+          "ci95": [
+            42800.0,
+            42800.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 106400.0,
+          "ci95": [
+            106400.0,
+            106400.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 41285.71428571428,
+          "ci95": [
+            41285.71428571428,
+            41285.71428571428
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 31500.0,
+          "ci95": [
+            31500.0,
+            31500.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 75800.0,
+          "ci95": [
+            75800.0,
+            75800.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 35272.72727272727,
+          "ci95": [
+            35272.72727272727,
+            35272.72727272727
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 36631.57894736842,
+          "ci95": [
+            36631.57894736842,
+            36631.57894736842
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 47555.555555555555,
+          "ci95": [
+            47555.555555555555,
+            47555.555555555555
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 41000.0,
+          "ci95": [
+            41000.0,
+            41000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLG37 — Sandwell": {
+        "AB": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 79500.0,
+          "ci95": [
+            79500.0,
+            79500.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 145405.4054054054,
+          "ci95": [
+            145405.4054054054,
+            145405.4054054054
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 71571.42857142857,
+          "ci95": [
+            71571.42857142857,
+            71571.42857142857
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 44000.0,
+          "ci95": [
+            44000.0,
+            44000.0
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 54250.0,
+          "ci95": [
+            54250.0,
+            54250.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22666.666666666668,
+          "ci95": [
+            22666.666666666668,
+            22666.666666666668
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 49600.0,
+          "ci95": [
+            49600.0,
+            49600.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 83200.0,
+          "ci95": [
+            83200.0,
+            83200.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 28666.666666666668,
+          "ci95": [
+            28666.666666666668,
+            28666.666666666668
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 28750.0,
+          "ci95": [
+            28750.0,
+            28750.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 76285.71428571429,
+          "ci95": [
+            76285.71428571429,
+            76285.71428571429
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 44636.36363636364,
+          "ci95": [
+            44636.36363636364,
+            44636.36363636364
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 49555.555555555555,
+          "ci95": [
+            49555.555555555555,
+            49555.555555555555
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 22000.0,
+          "ci95": [
+            22000.0,
+            22000.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 90285.71428571429,
+          "ci95": [
+            90285.71428571429,
+            90285.71428571429
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLG38 — Walsall": {
+        "AB": {
+          "estimate": 35000.0,
+          "ci95": [
+            35000.0,
+            35000.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 62666.666666666664,
+          "ci95": [
+            62666.666666666664,
+            62666.666666666664
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 145600.0,
+          "ci95": [
+            145600.0,
+            145600.0
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 74600.0,
+          "ci95": [
+            74600.0,
+            74600.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 38157.89473684211,
+          "ci95": [
+            38157.89473684211,
+            38157.89473684211
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 47777.77777777778,
+          "ci95": [
+            47777.77777777778,
+            47777.77777777778
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22400.0,
+          "ci95": [
+            22400.0,
+            22400.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 244444.44444444444,
+          "ci95": [
+            244444.44444444444,
+            244444.44444444444
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 56571.42857142857,
+          "ci95": [
+            56571.42857142857,
+            56571.42857142857
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 36500.0,
+          "ci95": [
+            36500.0,
+            36500.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 33700.0,
+          "ci95": [
+            33700.0,
+            33700.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 71555.55555555556,
+          "ci95": [
+            71555.55555555556,
+            71555.55555555556
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 39272.72727272727,
+          "ci95": [
+            39272.72727272727,
+            39272.72727272727
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 39571.42857142857,
+          "ci95": [
+            39571.42857142857,
+            39571.42857142857
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 17000.0,
+          "ci95": [
+            17000.0,
+            17000.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 32000.0,
+          "ci95": [
+            32000.0,
+            32000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLG39 — Wolverhampton": {
+        "AB": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 84230.76923076923,
+          "ci95": [
+            84230.76923076923,
+            84230.76923076923
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 103333.33333333333,
+          "ci95": [
+            103333.33333333333,
+            103333.33333333333
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 78600.0,
+          "ci95": [
+            78600.0,
+            78600.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 45055.555555555555,
+          "ci95": [
+            45055.555555555555,
+            45055.555555555555
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 37857.142857142855,
+          "ci95": [
+            37857.142857142855,
+            37857.142857142855
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 20166.666666666668,
+          "ci95": [
+            20166.666666666668,
+            20166.666666666668
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 84666.66666666667,
+          "ci95": [
+            84666.66666666667,
+            84666.66666666667
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 125714.28571428571,
+          "ci95": [
+            125714.28571428571,
+            125714.28571428571
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 40000.0,
+          "ci95": [
+            40000.0,
+            40000.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 38166.666666666664,
+          "ci95": [
+            38166.666666666664,
+            38166.666666666664
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 76000.0,
+          "ci95": [
+            76000.0,
+            76000.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 45000.0,
+          "ci95": [
+            45000.0,
+            45000.0
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 39000.0,
+          "ci95": [
+            39000.0,
+            39000.0
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 72000.0,
+          "ci95": [
+            72000.0,
+            72000.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 40000.0,
+          "ci95": [
+            40000.0,
+            40000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLK51 — Bristol, City of": {
+        "AB": {
+          "estimate": 41379.31034482759,
+          "ci95": [
+            41379.31034482759,
+            41379.31034482759
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 64500.0,
+          "ci95": [
+            64500.0,
+            64500.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 98823.5294117647,
+          "ci95": [
+            98823.5294117647,
+            98823.5294117647
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 94230.76923076923,
+          "ci95": [
+            94230.76923076923,
+            94230.76923076923
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 54428.57142857143,
+          "ci95": [
+            54428.57142857143,
+            54428.57142857143
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 41333.333333333336,
+          "ci95": [
+            41333.333333333336,
+            41333.333333333336
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22950.0,
+          "ci95": [
+            22950.0,
+            22950.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 88181.81818181818,
+          "ci95": [
+            88181.81818181818,
+            88181.81818181818
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 94750.0,
+          "ci95": [
+            94750.0,
+            94750.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 70659.09090909091,
+          "ci95": [
+            70659.09090909091,
+            70659.09090909091
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 31346.153846153848,
+          "ci95": [
+            31346.153846153848,
+            31346.153846153848
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 70187.5,
+          "ci95": [
+            70187.5,
+            70187.5
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 61296.2962962963,
+          "ci95": [
+            61296.2962962963,
+            61296.2962962963
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 48191.48936170213,
+          "ci95": [
+            48191.48936170213,
+            48191.48936170213
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 37714.28571428572,
+          "ci95": [
+            37714.28571428572,
+            37714.28571428572
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 105750.0,
+          "ci95": [
+            105750.0,
+            105750.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "ITL3 TLK52 — Bath & North East Somerset and South Gloucestershire": {
+        "AB": {
+          "estimate": 23236.514522821577,
+          "ci95": [
+            23236.514522821577,
+            23236.514522821577
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 108585.36585365854,
+          "ci95": [
+            108585.36585365854,
+            108585.36585365854
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 142162.16216216216,
+          "ci95": [
+            142162.16216216216,
+            142162.16216216216
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 86588.23529411765,
+          "ci95": [
+            86588.23529411765,
+            86588.23529411765
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 45647.05882352941,
+          "ci95": [
+            45647.05882352941,
+            45647.05882352941
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 56545.454545454544,
+          "ci95": [
+            56545.454545454544,
+            56545.454545454544
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 23100.0,
+          "ci95": [
+            23100.0,
+            23100.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 87800.0,
+          "ci95": [
+            87800.0,
+            87800.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 154666.66666666666,
+          "ci95": [
+            154666.66666666666,
+            154666.66666666666
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 50520.0,
+          "ci95": [
+            50520.0,
+            50520.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 225028.57142857142,
+          "ci95": [
+            225028.57142857142,
+            225028.57142857142
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 72263.15789473684,
+          "ci95": [
+            72263.15789473684,
+            72263.15789473684
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 58076.92307692308,
+          "ci95": [
+            58076.92307692308,
+            58076.92307692308
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 41470.58823529412,
+          "ci95": [
+            41470.58823529412,
+            41470.58823529412
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 29454.545454545456,
+          "ci95": [
+            29454.545454545456,
+            29454.545454545456
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 53411.76470588235,
+          "ci95": [
+            53411.76470588235,
+            53411.76470588235
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "City Newcastle": {
+        "AB": {
+          "estimate": 42352.94117647059,
+          "ci95": [
+            41269.84126984127,
+            45454.545454545456
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 70222.22222222222,
+          "ci95": [
+            68305.08474576271,
+            73050.0
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 230980.39215686274,
+          "ci95": [
+            95744.68085106384,
+            346545.45454545453
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 95866.66666666667,
+          "ci95": [
+            89800.0,
+            97600.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 47203.125,
+          "ci95": [
+            44580.0,
+            56571.42857142857
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 36103.44827586207,
+          "ci95": [
+            34727.27272727273,
+            40428.57142857143
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 21425.287356321838,
+          "ci95": [
+            18571.428571428572,
+            21972.602739726026
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 84836.0655737705,
+          "ci95": [
+            69666.66666666667,
+            86962.6168224299
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 155088.85298869145,
+          "ci95": [
+            128627.45098039215,
+            231000.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 62075.18796992481,
+          "ci95": [
+            62000.0,
+            62086.95652173913
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 39136.36363636364,
+          "ci95": [
+            36571.42857142857,
+            39621.62162162162
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 56581.395348837206,
+          "ci95": [
+            56500.0,
+            57000.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 50019.41747572816,
+          "ci95": [
+            48454.545454545456,
+            50444.444444444445
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 46255.813953488374,
+          "ci95": [
+            45000.0,
+            46611.94029850746
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 37933.333333333336,
+          "ci95": [
+            19750.0,
+            44545.454545454544
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 40250.0,
+          "ci95": [
+            27500.0,
+            42800.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "City Manchester": {
+        "AB": {
+          "estimate": 34710.74380165289,
+          "ci95": [
+            22400.273110982373,
+            50889.11854567147
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 78076.19047619047,
+          "ci95": [
+            71518.18181818182,
+            89240.41003671971
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 204598.87583035257,
+          "ci95": [
+            108824.91741387447,
+            332800.0
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 81492.7536231884,
+          "ci95": [
+            64567.9012345679,
+            104433.33333333333
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 54509.43396226415,
+          "ci95": [
+            49483.69565217391,
+            60903.76569037657
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 54283.63636363636,
+          "ci95": [
+            48275.862068965514,
+            62580.08658008658
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 28870.466321243523,
+          "ci95": [
+            24415.384615384617,
+            31815.068493150684
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 90500.0,
+          "ci95": [
+            67782.60869565218,
+            95481.1320754717
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 159956.42701525055,
+          "ci95": [
+            77435.89743589744,
+            201812.53879577902
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 54908.55457227139,
+          "ci95": [
+            38278.690228690226,
+            71887.86820528394
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 43674.740484429065,
+          "ci95": [
+            26373.737373737375,
+            55329.57746478873
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 62642.335766423355,
+          "ci95": [
+            60176.20437956204,
+            64231.05027932961
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 50983.333333333336,
+          "ci95": [
+            42371.134020618556,
+            57791.666666666664
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 46008.92857142857,
+          "ci95": [
+            38021.36752136752,
+            54888.32487309645
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 50312.5,
+          "ci95": [
+            23590.909090909092,
+            68867.46987951807
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 50234.23423423423,
+          "ci95": [
+            39536.84210526316,
+            61000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "City Liverpool": {
+        "AB": {
+          "estimate": 51785.71428571428,
+          "ci95": [
+            30555.555555555555,
+            63541.666666666664
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 93957.8947368421,
+          "ci95": [
+            70715.55555555556,
+            102882.35294117648
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 156380.09049773755,
+          "ci95": [
+            89189.18918918919,
+            209545.45454545456
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 79841.26984126984,
+          "ci95": [
+            68631.57894736843,
+            85382.71604938271
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 49967.391304347824,
+          "ci95": [
+            43068.96551724138,
+            53656.86274509804
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 50263.15789473684,
+          "ci95": [
+            41466.666666666664,
+            56329.67032967033
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22058.823529411766,
+          "ci95": [
+            19250.0,
+            23342.85714285714
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 109305.13595166164,
+          "ci95": [
+            45325.0,
+            123703.70370370371
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 125366.61466458658,
+          "ci95": [
+            63138.99961424714,
+            142388.05970149254
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 64000.0,
+          "ci95": [
+            44240.0,
+            99000.0
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 33192.98245614035,
+          "ci95": [
+            26241.379310344826,
+            40363.92857142857
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 66872.92817679558,
+          "ci95": [
+            64095.23809523809,
+            72842.1052631579
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 54786.88524590164,
+          "ci95": [
+            39274.509803921566,
+            68117.02127659574
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 46030.075187969924,
+          "ci95": [
+            40729.41176470588,
+            48175.0
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 40106.666666666664,
+          "ci95": [
+            23800.0,
+            49728.813559322036
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 47254.23728813559,
+          "ci95": [
+            42318.840579710144,
+            54979.29292929293
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "City Sheffield": {
+        "AB": {
+          "estimate": 33836.8580060423,
+          "ci95": [
+            23611.11111111111,
+            47232.47232472325
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 67957.44680851063,
+          "ci95": [
+            65750.0,
+            68836.73469387754
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 183823.5294117647,
+          "ci95": [
+            154838.70967741936,
+            298181.8181818182
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 88761.90476190476,
+          "ci95": [
+            76000.0,
+            95619.04761904762
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 44800.0,
+          "ci95": [
+            42666.666666666664,
+            45794.8717948718
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 41000.0,
+          "ci95": [
+            33142.857142857145,
+            45000.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 22000.0,
+          "ci95": [
+            21350.0,
+            23400.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 97214.28571428571,
+          "ci95": [
+            59000.0,
+            107181.81818181818
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 151529.41176470587,
+          "ci95": [
+            38222.22222222222,
+            179500.0
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 54877.19298245614,
+          "ci95": [
+            35500.0,
+            59428.57142857143
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 33029.41176470588,
+          "ci95": [
+            30500.0,
+            37150.0
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 65527.27272727273,
+          "ci95": [
+            62857.142857142855,
+            68000.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 55196.07843137255,
+          "ci95": [
+            41320.0,
+            61342.857142857145
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 41918.91891891892,
+          "ci95": [
+            41285.71428571428,
+            42272.72727272727
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 23400.0,
+          "ci95": [
+            19000.0,
+            26166.666666666668
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 72000.0,
+          "ci95": [
+            52941.17647058824,
+            81000.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "City Leeds": {
+        "AB": {
+          "estimate": 32195.121951219513,
+          "ci95": [
+            20775.19379844961,
+            51875.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 76306.3063063063,
+          "ci95": [
+            70911.11111111111,
+            80087.46753246753
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 259345.21342726896,
+          "ci95": [
+            182204.51527224435,
+            314596.77419354836
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 81250.0,
+          "ci95": [
+            67045.45454545454,
+            94739.13043478261
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 54092.024539877304,
+          "ci95": [
+            47884.61538461538,
+            59788.23529411765
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 43125.0,
+          "ci95": [
+            37838.709677419356,
+            48090.90909090909
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 20243.243243243243,
+          "ci95": [
+            17312.5,
+            22476.190476190477
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 94877.69784172662,
+          "ci95": [
+            67360.0,
+            101482.86604361371
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 145109.82658959538,
+          "ci95": [
+            91916.66666666667,
+            195466.66666666666
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 60566.666666666664,
+          "ci95": [
+            46863.63636363636,
+            72210.52631578948
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 43075.47169811321,
+          "ci95": [
+            29937.5,
+            50473.958333333336
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 74270.83333333333,
+          "ci95": [
+            71647.05882352941,
+            75709.67741935483
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 45556.6037735849,
+          "ci95": [
+            40220.338983050846,
+            49302.899820904626
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 42176.10062893082,
+          "ci95": [
+            38017.857142857145,
+            45062.5
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 34905.26315789474,
+          "ci95": [
+            26303.030303030304,
+            41518.987341772154
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 67436.61971830986,
+          "ci95": [
+            38526.31578947369,
+            86869.56521739131
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "City Nottingham": {
+        "AB": {
+          "estimate": 44776.119402985074,
+          "ci95": [
+            44444.444444444445,
+            100000.0
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 81636.36363636363,
+          "ci95": [
+            54909.09090909091,
+            108363.63636363637
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 165043.69538077404,
+          "ci95": [
+            132666.66666666666,
+            261691.54228855722
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 81019.60784313726,
+          "ci95": [
+            77161.29032258065,
+            87000.0
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 47166.666666666664,
+          "ci95": [
+            43733.333333333336,
+            52888.88888888889
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 31769.23076923077,
+          "ci95": [
+            28875.0,
+            36400.0
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 26695.652173913044,
+          "ci95": [
+            24777.777777777777,
+            27928.571428571428
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 90466.66666666667,
+          "ci95": [
+            80400.0,
+            95500.0
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 137238.49372384936,
+          "ci95": [
+            69152.54237288136,
+            159555.55555555556
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 66618.18181818182,
+          "ci95": [
+            47388.88888888889,
+            103052.63157894737
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 30631.57894736842,
+          "ci95": [
+            22095.238095238095,
+            35611.11111111111
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 65251.14155251141,
+          "ci95": [
+            64133.333333333336,
+            67681.15942028986
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 62885.71428571428,
+          "ci95": [
+            41818.181818181816,
+            72541.66666666667
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 41261.261261261265,
+          "ci95": [
+            40193.54838709677,
+            41675.0
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 23076.923076923078,
+          "ci95": [
+            18333.333333333332,
+            28200.0
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 65263.15789473684,
+          "ci95": [
+            53000.0,
+            86285.71428571429
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "City Birmingham": {
+        "AB": {
+          "estimate": 41474.654377880186,
+          "ci95": [
+            21192.052980132452,
+            56458.08567329371
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 80308.41121495327,
+          "ci95": [
+            71680.85106382979,
+            91141.17647058824
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 133161.5120274914,
+          "ci95": [
+            78258.979398617,
+            248969.07216494845
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 90901.96078431372,
+          "ci95": [
+            77647.05882352941,
+            104603.77358490566
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 47292.397660818715,
+          "ci95": [
+            41254.23728813559,
+            50827.380952380954
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 45543.30708661417,
+          "ci95": [
+            40620.68965517241,
+            49978.90625
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 25486.11111111111,
+          "ci95": [
+            22055.555555555555,
+            35603.80434782609
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 92210.8345534407,
+          "ci95": [
+            71205.55555555556,
+            118907.61486103234
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 158041.95804195805,
+          "ci95": [
+            91069.76744186046,
+            197830.08877615727
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 48960.78431372549,
+          "ci95": [
+            36142.142857142855,
+            52100.8021773385
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 34767.857142857145,
+          "ci95": [
+            31005.232558139534,
+            40161.016949152545
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 71041.47465437787,
+          "ci95": [
+            69260.00112198817,
+            76000.0
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 52037.03703703704,
+          "ci95": [
+            39203.125,
+            59202.020202020205
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 45722.543352601155,
+          "ci95": [
+            38346.93877551021,
+            49395.16129032258
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 40183.90804597701,
+          "ci95": [
+            26763.636363636364,
+            51372.53478523897
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 52041.237113402065,
+          "ci95": [
+            40547.304439746295,
+            76597.98408488065
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      },
+      "City Bristol": {
+        "AB": {
+          "estimate": 24266.14481409002,
+          "ci95": [
+            23236.514522821577,
+            41379.31034482759
+          ],
+          "label": "Agriculture, forestry, fishing, mining and quarrying"
+        },
+        "C": {
+          "estimate": 94131.14754098361,
+          "ci95": [
+            64500.0,
+            108585.36585365854
+          ],
+          "label": "Manufacturing"
+        },
+        "DE": {
+          "estimate": 118993.7106918239,
+          "ci95": [
+            98823.5294117647,
+            142162.16216216216
+          ],
+          "label": "Utilities, water, sewerage and waste"
+        },
+        "F": {
+          "estimate": 89900.0,
+          "ci95": [
+            86588.23529411765,
+            94230.76923076923
+          ],
+          "label": "Construction"
+        },
+        "G": {
+          "estimate": 50101.44927536232,
+          "ci95": [
+            45647.05882352941,
+            54428.57142857143
+          ],
+          "label": "Wholesale and retail trade; motor repair"
+        },
+        "H": {
+          "estimate": 50140.350877192985,
+          "ci95": [
+            41333.333333333336,
+            56545.454545454544
+          ],
+          "label": "Transportation and storage"
+        },
+        "I": {
+          "estimate": 23025.0,
+          "ci95": [
+            22950.0,
+            23100.0
+          ],
+          "label": "Accommodation and food services"
+        },
+        "J": {
+          "estimate": 88027.02702702703,
+          "ci95": [
+            87800.0,
+            88181.81818181818
+          ],
+          "label": "Information and communication"
+        },
+        "K": {
+          "estimate": 108576.92307692308,
+          "ci95": [
+            94750.0,
+            154666.66666666666
+          ],
+          "label": "Financial and insurance activities"
+        },
+        "M": {
+          "estimate": 63362.31884057971,
+          "ci95": [
+            50520.0,
+            70659.09090909091
+          ],
+          "label": "Professional, scientific and technical activities"
+        },
+        "N": {
+          "estimate": 109264.36781609195,
+          "ci95": [
+            31346.153846153848,
+            225028.57142857142
+          ],
+          "label": "Administrative and support services"
+        },
+        "O": {
+          "estimate": 71314.28571428571,
+          "ci95": [
+            70187.5,
+            72263.15789473684
+          ],
+          "label": "Public administration and defence"
+        },
+        "P": {
+          "estimate": 59716.981132075474,
+          "ci95": [
+            58076.92307692308,
+            61296.2962962963
+          ],
+          "label": "Education"
+        },
+        "Q": {
+          "estimate": 45370.37037037037,
+          "ci95": [
+            41470.58823529412,
+            48191.48936170213
+          ],
+          "label": "Human health and social work"
+        },
+        "R": {
+          "estimate": 34080.0,
+          "ci95": [
+            29454.545454545456,
+            37714.28571428572
+          ],
+          "label": "Arts, entertainment and recreation"
+        },
+        "S": {
+          "estimate": 78787.87878787878,
+          "ci95": [
+            53411.76470588235,
+            105750.0
+          ],
+          "label": "Other services"
+        },
+        "T": {
+          "estimate": null,
+          "ci95": [
+            null,
+            null
+          ],
+          "label": "Household activities"
+        }
+      }
+    },
+    "decompositions": {
+      "england_excluding_london": {
+        "target_output_per_job": {
+          "estimate": 58303.435298159835,
+          "ci95": [
+            55488.003261107784,
+            61304.184401927654
+          ]
+        },
+        "reference_output_per_job": {
+          "estimate": 60102.29110836402,
+          "ci95": [
+            58128.653180859204,
+            62419.074799066366
+          ]
+        },
+        "gap_reference_minus_eight": {
+          "estimate": 1798.8558102041861,
+          "ci95": [
+            -1625.4201650567375,
+            5529.670781338121
+          ]
+        },
+        "industry_mix_component": {
+          "estimate": -870.0952044472676,
+          "ci95": [
+            -1630.2205318856415,
+            16.67630469601292
+          ]
+        },
+        "within_industry_component": {
+          "estimate": 2668.951014651459,
+          "ci95": [
+            -666.6976785501535,
+            5986.368760919467
+          ]
+        },
+        "industry_mix_share_of_gap": {
+          "estimate": -0.4836936899064212,
+          "ci95": [
+            -6.05633790740631,
+            3.675136183210362
+          ]
+        },
+        "identity_error": 5.229594535194337e-12
+      },
+      "london": {
+        "target_output_per_job": {
+          "estimate": 58303.435298159835,
+          "ci95": [
+            55577.14700654396,
+            61336.662847814834
+          ]
+        },
+        "reference_output_per_job": {
+          "estimate": 90607.13395749527,
+          "ci95": [
+            68044.11421877988,
+            110688.3110889975
+          ]
+        },
+        "gap_reference_minus_eight": {
+          "estimate": 32303.698659335438,
+          "ci95": [
+            9176.338812756492,
+            52878.985424063976
+          ]
+        },
+        "industry_mix_component": {
+          "estimate": 6412.272515228038,
+          "ci95": [
+            -2271.7126356008466,
+            13996.512539633572
+          ]
+        },
+        "within_industry_component": {
+          "estimate": 25891.42614410742,
+          "ci95": [
+            10887.90036987266,
+            39229.835538143154
+          ]
+        },
+        "industry_mix_share_of_gap": {
+          "estimate": 0.19849963878284746,
+          "ci95": [
+            -0.21952603517460223,
+            0.2869924880568186
+          ]
+        },
+        "identity_error": 2.1827872842550278e-11
+      }
+    },
+    "target_itl3_count": 28,
+    "england_excluding_london_itl3_count": 120,
+    "london_itl3_count": 21
+  },
+  "decision": {
+    "outcome": "supports the case for large-city policy",
+    "uk_slope_below_peer_with_interval_excluding_zero": true,
+    "both_anchor_shortfalls_positive_with_intervals_excluding_zero": true,
+    "both_shortfall_intervals_include_zero": false,
+    "industry_mix_explains_more_than_half_of_england_ex_london_gap": false
+  },
+  "ambiguities": [
+    {
+      "issue": "Whether the five named core peer countries are exempt from the five-city minimum.",
+      "choice": "Applied the five-city minimum to every peer country; a country with no usable cities cannot enter a slope."
+    },
+    {
+      "issue": "Whether population should be the mean annual GDP/per-capita ratio or the ratio of period means.",
+      "choice": "Computed annual GDP divided by annual GDP per person after applying unit multipliers, then averaged the available annual populations."
+    },
+    {
+      "issue": "Different variables sometimes have different numbers of available years within a period.",
+      "choice": "Averaged every variable over its own available years, as the instruction says to average years available; did not impute missing years."
+    },
+    {
+      "issue": "The specification asks for robust country-clustered inference and a wild bootstrap, but the UK is only one country.",
+      "choice": "Used country-clustered SEs for the peer FE slope, HC3 for UK and USA slopes, hierarchical country/city pairs bootstrap CIs, and a null-imposed hybrid wild test: one Rademacher sign per peer country and one per UK city."
+    },
+    {
+      "issue": "How to resample ranked cities for Anchor 2 without bootstrap draws deleting rank groups.",
+      "choice": "Fixed the original rank strata (2-9 and 10+) and resampled cities with replacement within each stratum; resampled eligible peer countries with replacement."
+    },
+    {
+      "issue": "Anchor 2's UK ranks 2-9 are not exactly the named eight English cities (Glasgow enters and Nottingham does not).",
+      "choice": "Estimated the prescribed national rank ratio literally, then applied its percentage shortfall to the actual output of the named eight only for the worth calculation."
+    },
+    {
+      "issue": "The supplied 2024 national-pound aggregate is UK GVA, while the text says 2024 GDP.",
+      "choice": "Used the workbook's 2024 UK current-price all-industry total (£2.601632tn) as the only supplied 2024 pound-denominated national-total proxy; labelled it rather than silently treating it as GDP."
+    },
+    {
+      "issue": "How to infer the period UK GDP denominator in OECD USD PPP from rounded FUA shares of the national total.",
+      "choice": "For each year, divided FUA GDP by its national percentage and took the median across FUAs, then averaged annual medians over the period."
+    },
+    {
+      "issue": "Whether 'England excluding London' also excludes the eight cities.",
+      "choice": "Used all England outside London, including the eight cities, because that is the literal aggregate named in the specification."
+    },
+    {
+      "issue": "No Part B sampling or interval scheme is specified, although the requested deliverable asks for intervals.",
+      "choice": "Reported descriptive spatial-bootstrap intervals by resampling constituent ITL3 areas with replacement. These describe geographic-composition sensitivity, not ONS/BRES measurement error."
+    },
+    {
+      "issue": "BRES reports zero section-T jobs in every supplied geography while the GVA workbook reports positive section-T output.",
+      "choice": "Reported section-T output per job as not estimable and excluded T from the productivity totals and Kitagawa decomposition; otherwise division by zero makes the model undefined."
+    },
+    {
+      "issue": "How to pair early and late bootstrap draws for change intervals.",
+      "choice": "Used the same peer-country eligibility intersection but independently resampled each period; change intervals are from subtracting the two deterministic draw arrays and are not a city-panel bootstrap."
+    }
+  ],
+  "validation_tests": [
+    {
+      "test": "country fixed-effect slope",
+      "expected": 0.5,
+      "observed": 0.5,
+      "passed": true
+    },
+    {
+      "test": "Kitagawa exact identity",
+      "expected_error": 0.0,
+      "observed_error": 0.0,
+      "passed": true
+    },
+    {
+      "test": "employment-weighted productivity",
+      "expected": 17.5,
+      "observed": 17.5,
+      "passed": true
+    }
+  ]
+}

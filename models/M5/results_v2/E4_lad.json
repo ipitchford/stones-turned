@@ -1,0 +1,46 @@
+{
+ "Y1": {
+  "outcome": "Y1",
+  "n_lads": 296,
+  "n_treated_lads": 70,
+  "beta": -0.03921068247082772,
+  "pct": -3.845189352619127,
+  "n_clusters": 78,
+  "se_cluster_area_cr1": 0.03645859812203281,
+  "p_perm_area": 0.45930813837232554,
+  "dropped_unbalanced": []
+ },
+ "Y2": {
+  "outcome": "Y2",
+  "n_lads": 296,
+  "n_treated_lads": 70,
+  "beta": -0.004158079297610041,
+  "pct": -0.4149446455379846,
+  "n_clusters": 78,
+  "se_cluster_area_cr1": 0.09657995849336079,
+  "p_perm_area": 0.9622075584883023,
+  "dropped_unbalanced": []
+ },
+ "Y3": {
+  "outcome": "Y3",
+  "n_lads": 296,
+  "n_treated_lads": 70,
+  "beta": -0.030186232015091317,
+  "pct": -2.973517765111322,
+  "n_clusters": 78,
+  "se_cluster_area_cr1": 0.04136961611321927,
+  "p_perm_area": 0.6080783843231353,
+  "dropped_unbalanced": []
+ },
+ "P1": {
+  "outcome": "P1",
+  "n_lads": 296,
+  "n_treated_lads": 70,
+  "beta": 0.03090284864467386,
+  "pct": 3.1385298539442275,
+  "n_clusters": 78,
+  "se_cluster_area_cr1": 0.07549552992706562,
+  "p_perm_area": 0.6572685462907418,
+  "dropped_unbalanced": []
+ }
+}

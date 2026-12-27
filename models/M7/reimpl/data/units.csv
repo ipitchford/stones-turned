@@ -1,0 +1,327 @@
+code,name,region,y0,y1,ny,first,g,row
+E06000001,Hartlepool,North East,2001,2025,25,2018-05-22,2018.0,Hartlepool Borough Council
+E06000002,Middlesbrough,North East,2001,2025,25,2008-02-20,2007.0,Middlesbrough Borough Council
+E06000003,Redcar and Cleveland,North East,2001,2025,25,2007-07-19,2007.0,Redcar & Cleveland Borough Council
+E06000004,Stockton-on-Tees,North East,2001,2025,25,2010-03-24,2009.0,Stockton-on-Tees Borough Council
+E06000005,Darlington,North East,2001,2025,25,2011-05-06,2011.0,Darlington Borough Council
+E06000006,Halton,North West,2001,2025,25,2013-04-17,2013.0,Halton Borough Council
+E06000007,Warrington,North West,2001,2025,25,2014-07-21,2014.0,Warrington Borough Council
+E06000008,Blackburn with Darwen,North West,2001,2025,25,2011-01-27,2010.0,Blackburn with Darwen Borough Council
+E06000009,Blackpool,North West,2001,2025,25,2016-01-20,2015.0,Blackpool Council
+E06000010,"Kingston upon Hull, City of",Yorkshire and the Humber,2001,2025,25,2017-11-23,2017.0,Kingston upon Hull City Council
+E06000011,East Riding of Yorkshire,Yorkshire and the Humber,2001,2025,25,2016-04-06,2016.0,East Riding of Yorkshire Council
+E06000012,North East Lincolnshire,Yorkshire and the Humber,2001,2025,25,2018-03-22,2017.0,North East Lincolnshire Borough Council
+E06000013,North Lincolnshire,Yorkshire and the Humber,2001,2025,25,2011-06-28,2011.0,North Lincolnshire Council
+E06000014,York,Yorkshire and the Humber,2001,2025,25,2025-02-27,2024.0,York City Council
+E06000015,Derby,East Midlands,2001,2025,25,2017-01-25,2016.0,Derby City Council
+E06000016,Leicester,East Midlands,2001,2025,25,2010-11-25,2010.0,Leicester City Council
+E06000017,Rutland,East Midlands,2001,2025,25,2011-07-11,2011.0,Rutland Council
+E06000018,Nottingham,East Midlands,2001,2025,25,2014-09-17,2014.0,Nottingham City Council
+E06000019,"Herefordshire, County of",West Midlands,2001,2025,25,2015-10-16,2015.0,Herefordshire District Council
+E06000020,Telford and Wrekin,West Midlands,2001,2025,25,2007-12-01,2007.0,Telford and Wrekin Council
+E06000021,Stoke-on-Trent,West Midlands,2001,2025,25,2009-10-01,2009.0,Stoke on Trent City Council
+E06000022,Bath and North East Somerset,South West,2001,2025,25,2014-07-10,2014.0,Bath & North East Somerset Council
+E06000023,"Bristol, City of",South West,2001,2025,25,2011-06-21,2011.0,Bristol City Council
+E06000024,North Somerset,South West,2001,2025,25,2012-04-10,2012.0,North Somerset Council
+E06000025,South Gloucestershire,South West,2001,2025,25,2013-12-11,2013.0,South Gloucestershire Council
+E06000026,Plymouth,South West,2001,2025,25,2007-04-23,2007.0,Plymouth City Council
+E06000027,Torbay,South West,2001,2025,25,2015-12-10,2015.0,Torbay Council
+E06000028,Bournemouth,South West,2001,2018,18,2012-10-30,2012.0,Bournemouth Borough Council
+E06000029,Poole,South West,2001,2018,18,2009-02-19,2008.0,"Poole, Borough of"
+E06000030,Swindon,South West,2001,2025,25,2015-03-26,2014.0,Swindon Borough Council
+E06000031,Peterborough,East of England,2001,2025,25,2011-02-23,2010.0,Peterborough City Council
+E06000032,Luton,East of England,2001,2025,25,2017-11-07,2017.0,Luton Borough Council
+E06000033,Southend-on-Sea,East of England,2001,2025,25,2007-12-13,2007.0,Southend-on-Sea Borough Council
+E06000034,Thurrock,East of England,2001,2025,25,2011-12-21,2011.0,Thurrock Council
+E06000035,Medway,South East,2001,2025,25,,,
+E06000036,Bracknell Forest,South East,2001,2025,25,2008-02-07,2007.0,Bracknell Forest Borough Council
+E06000037,West Berkshire,South East,2001,2025,25,2012-07-16,2012.0,West Berkshire District Council
+E06000038,Reading,South East,2001,2025,25,2008-01-31,2007.0,Reading Borough Council
+E06000039,Slough,South East,2001,2025,25,2008-12-16,2008.0,Slough Borough Council
+E06000040,Windsor and Maidenhead,South East,2001,2025,25,2022-02-08,2021.0,"Windsor & Maidenhead, Royal Borough of"
+E06000041,Wokingham,South East,2001,2025,25,2010-01-29,2009.0,Wokingham District Council
+E06000042,Milton Keynes,South East,2001,2025,25,2013-07-10,2013.0,Milton Keynes Council
+E06000043,Brighton and Hove,South East,2001,2025,25,2016-03-24,2015.0,Brighton & Hove Council
+E06000044,Portsmouth,South East,2001,2025,25,2012-01-24,2011.0,Portsmouth City Council
+E06000045,Southampton,South East,2001,2025,25,2010-01-20,2009.0,Southampton City Council
+E06000046,Isle of Wight,South East,2001,2025,25,2012-03-21,2011.0,Isle of Wight Council
+E06000047,County Durham,North East,2009,2025,17,2020-10-21,2020.0,Durham Council
+E06000049,Cheshire East,North West,2009,2025,17,2017-07-27,2017.0,Cheshire East Council
+E06000050,Cheshire West and Chester,North West,2009,2025,17,2015-01-29,2014.0,Cheshire West and Chester Council
+E06000051,Shropshire,West Midlands,2009,2025,17,2011-02-24,2010.0,Shropshire Council
+E06000052,Cornwall,South West,2009,2025,17,2016-11-22,2016.0,Cornwall Council
+E06000053,Isles of Scilly,South West,2001,2025,25,2021-03-25,2020.0,Isles of Scilly Council
+E06000054,Wiltshire,South West,2009,2025,17,2015-01-20,2014.0,Wiltshire Council
+E06000055,Bedford,East of England,2001,2025,25,2008-04-16,2008.0,Bedford Borough Council
+E06000056,Central Bedfordshire,East of England,2009,2025,17,2009-11-19,2009.0,Central Bedfordshire Council
+E06000057,Northumberland,North East,2009,2025,17,2009-03-25,2008.0,Northumberland National Park
+E07000004,Aylesbury Vale,South East,2001,2019,19,2021-09-15,2021.0,Aylesbury Vale District Council
+E07000005,Chiltern,South East,2001,2019,19,2011-11-15,2011.0,Chiltern District Council
+E07000006,South Bucks,South East,2001,2019,19,2011-02-22,2010.0,South Buckinghamshire District Council
+E07000007,Wycombe,South East,2001,2019,19,2008-07-07,2008.0,Wycombe District Council
+E07000008,Cambridge,East of England,2001,2025,25,2018-10-18,2018.0,Cambridge City Council
+E07000009,East Cambridgeshire,East of England,2001,2025,25,2009-10-20,2009.0,East Cambridgeshire District Council
+E07000010,Fenland,East of England,2001,2025,25,2014-05-08,2014.0,Fenland District Council
+E07000011,Huntingdonshire,East of England,2001,2025,25,2009-09-23,2009.0,Huntingdonshire District Council
+E07000012,South Cambridgeshire,East of England,2001,2025,25,2007-01-25,2006.0,South Cambridgeshire District Council
+E07000026,Allerdale,North West,2001,2022,22,2014-07-16,2014.0,Allerdale District Council
+E07000027,Barrow-in-Furness,North West,2001,2022,22,2019-06-04,2019.0,Barrow-in-Furness Borough Council
+E07000028,Carlisle,North West,2001,2022,22,2016-11-08,2016.0,Carlisle City Council
+E07000029,Copeland,North West,2001,2022,22,2013-12-05,2013.0,Copeland District Council
+E07000030,Eden,North West,2001,2022,22,2010-03-31,2009.0,Eden District Council
+E07000031,South Lakeland,North West,2001,2022,22,2010-10-20,2010.0,South Lakeland District Council
+E07000032,Amber Valley,East Midlands,2001,2025,25,2026-03-02,2025.0,Amber Valley Borough Council
+E07000033,Bolsover,East Midlands,2001,2025,25,2020-03-04,2019.0,Bolsover District Council
+E07000034,Chesterfield,East Midlands,2001,2025,25,2013-07-24,2013.0,Chesterfield Borough Council
+E07000035,Derbyshire Dales,East Midlands,2001,2025,25,2017-12-07,2017.0,Derbyshire Dales District Council
+E07000036,Erewash,East Midlands,2001,2025,25,2014-03-06,2013.0,Erewash Borough Council
+E07000037,High Peak,East Midlands,2001,2025,25,2016-04-14,2016.0,High Peak Borough Council
+E07000038,North East Derbyshire,East Midlands,2001,2025,25,2021-11-29,2021.0,North East Derbyshire District Council
+E07000039,South Derbyshire,East Midlands,2001,2025,25,2016-06-13,2016.0,South Derbyshire District Council
+E07000040,East Devon,South West,2001,2025,25,2016-01-28,2015.0,East Devon District Council
+E07000041,Exeter,South West,2001,2025,25,2012-02-21,2011.0,Exeter City Council
+E07000042,Mid Devon,South West,2001,2025,25,2007-07-11,2007.0,Mid Devon District Council
+E07000043,North Devon,South West,2001,2025,25,2018-10-29,2018.0,North Devon District Council
+E07000044,South Hams,South West,2001,2025,25,2006-12-21,2006.0,South Hams District Council
+E07000045,Teignbridge,South West,2001,2025,25,2014-05-06,2014.0,Teignbridge District Council
+E07000046,Torridge,South West,2001,2025,25,2018-10-29,2018.0,Torridge District Council
+E07000047,West Devon,South West,2001,2025,25,2011-04-19,2011.0,West Devon Borough Council
+E07000048,Christchurch,South West,2001,2018,18,2014-04-01,2014.0,Christchurch Borough Council
+E07000049,East Dorset,South West,2001,2018,18,2014-04-28,2014.0,East Dorset District Council
+E07000050,North Dorset,South West,2001,2018,18,2016-01-15,2015.0,North Dorset District Council
+E07000051,Purbeck,South West,2001,2018,18,2012-11-13,2012.0,Purbeck District Council
+E07000052,West Dorset,South West,2001,2018,18,2015-10-22,2015.0,West Dorset District Council
+E07000053,Weymouth and Portland,South West,2001,2018,18,2015-10-15,2015.0,Weymouth and Portland Borough Council
+E07000061,Eastbourne,South East,2001,2025,25,2013-02-20,2012.0,Eastbourne Borough Council
+E07000062,Hastings,South East,2001,2025,25,2014-02-19,2013.0,Hastings Borough Council
+E07000063,Lewes,South East,2001,2025,25,2016-05-11,2016.0,Lewes District Council
+E07000064,Rother,South East,2001,2025,25,2014-09-29,2014.0,Rother District Council
+E07000065,Wealden,South East,2001,2025,25,2012-11-28,2012.0,Wealden District Council
+E07000066,Basildon,East of England,2001,2025,25,,,
+E07000067,Braintree,East of England,2001,2025,25,2011-09-19,2011.0,Braintree District Council
+E07000068,Brentwood,East of England,2001,2025,25,2022-03-23,2021.0,Brentwood Borough Council
+E07000069,Castle Point,East of England,2001,2025,25,,,
+E07000070,Chelmsford,East of England,2001,2025,25,2008-02-20,2007.0,Chelmsford Borough Council
+E07000071,Colchester,East of England,2001,2025,25,2008-12-11,2008.0,Colchester Borough Council
+E07000072,Epping Forest,East of England,2001,2025,25,2023-03-06,2022.0,Epping Forest District Council
+E07000073,Harlow,East of England,2001,2025,25,2020-12-10,2020.0,Harlow District Council
+E07000074,Maldon,East of England,2001,2025,25,2017-07-21,2017.0,Maldon District Council
+E07000075,Rochford,East of England,2001,2025,25,2011-12-13,2011.0,Rochford District Council
+E07000076,Tendring,East of England,2001,2025,25,2021-01-26,2020.0,Tendring District Council (Joint North Essex (Braintree & Colchester) Local Plan part 1)
+E07000077,Uttlesford,East of England,2001,2025,25,2026-03-25,2025.0,Uttlesford District Council
+E07000078,Cheltenham,South West,2001,2025,25,2017-12-11,2017.0,Cheltenham Borough Council
+E07000079,Cotswold,South West,2001,2025,25,2018-08-03,2018.0,Cotswold District Council
+E07000080,Forest of Dean,South West,2001,2025,25,2012-02-23,2011.0,Forest of Dean District Council
+E07000081,Gloucester,South West,2001,2025,25,2017-11-23,2017.0,Gloucester City Council
+E07000082,Stroud,South West,2001,2025,25,2015-11-19,2015.0,Stroud District Council
+E07000083,Tewkesbury,South West,2001,2025,25,2017-12-11,2017.0,Tewkesbury Borough Council
+E07000084,Basingstoke and Deane,South East,2001,2025,25,2016-05-26,2016.0,Basingstoke and Deane Borough Council
+E07000085,East Hampshire,South East,2001,2025,25,2014-05-08,2014.0,East Hampshire District Council
+E07000086,Eastleigh,South East,2001,2025,25,2022-04-25,2022.0,Eastleigh Borough Council
+E07000087,Fareham,South East,2001,2025,25,2011-08-04,2011.0,Fareham Borough Council
+E07000088,Gosport,South East,2001,2025,25,2015-10-01,2015.0,Gosport Borough Council
+E07000089,Hart,South East,2001,2025,25,2020-04-30,2020.0,Hart District Council
+E07000090,Havant,South East,2001,2025,25,2011-03-01,2010.0,Havant Borough Council
+E07000091,New Forest,South East,2001,2025,25,2009-10-26,2009.0,New Forest District Council
+E07000092,Rushmoor,South East,2001,2025,25,2011-10-06,2011.0,Rushmoor Borough Council
+E07000093,Test Valley,South East,2001,2025,25,2016-01-27,2015.0,Test Valley Borough Council
+E07000094,Winchester,South East,2001,2025,25,2013-03-20,2012.0,Winchester City Council (inc South Downs NPA)
+E07000095,Broxbourne,East of England,2001,2025,25,2020-06-23,2020.0,Broxbourne Borough Council
+E07000096,Dacorum,East of England,2001,2025,25,2013-09-25,2013.0,Dacorum Borough Council
+E07000098,Hertsmere,East of England,2001,2025,25,2013-01-16,2012.0,Hertsmere Borough Council
+E07000099,North Hertfordshire,East of England,2001,2025,25,2022-11-08,2022.0,North Hertfordshire District Council
+E07000102,Three Rivers,East of England,2001,2025,25,2011-10-17,2011.0,Three Rivers District Council
+E07000103,Watford,East of England,2001,2025,25,2013-01-30,2012.0,Watford Borough Council
+E07000105,Ashford,South East,2001,2025,25,2008-07-10,2008.0,Ashford District Council
+E07000106,Canterbury,South East,2001,2025,25,2017-07-13,2017.0,Canterbury City Council
+E07000107,Dartford,South East,2001,2025,25,2011-09-26,2011.0,Dartford Borough Council
+E07000108,Dover,South East,2001,2025,25,2010-02-24,2009.0,Dover District Council
+E07000109,Gravesham,South East,2001,2025,25,2014-09-30,2014.0,Gravesham Borough Council
+E07000110,Maidstone,South East,2001,2025,25,2017-10-25,2017.0,Maidstone Borough Council
+E07000111,Sevenoaks,South East,2001,2025,25,2011-02-22,2010.0,Sevenoaks District Council
+E07000112,Folkestone and Hythe,South East,2001,2025,25,2013-09-18,2013.0,Folkestone & Hythe District Council
+E07000113,Swale,South East,2001,2025,25,2017-07-26,2017.0,Swale Borough Council
+E07000114,Thanet,South East,2001,2025,25,2020-07-09,2020.0,Thanet District Council
+E07000115,Tonbridge and Malling,South East,2001,2025,25,2007-09-25,2007.0,Tonbridge and Malling Borough Council
+E07000116,Tunbridge Wells,South East,2001,2025,25,2010-06-17,2010.0,Tunbridge Wells Borough Council
+E07000117,Burnley,North West,2001,2025,25,2018-07-31,2018.0,Burnley Borough Council
+E07000118,Chorley,North West,2001,2025,25,2012-07-17,2012.0,Chorley Council
+E07000119,Fylde,North West,2001,2025,25,2018-10-22,2018.0,Fylde Borough Council
+E07000120,Hyndburn,North West,2001,2025,25,2012-01-19,2011.0,Hyndburn Borough Council
+E07000121,Lancaster,North West,2001,2025,25,2008-07-23,2008.0,Lancaster City Council
+E07000122,Pendle,North West,2001,2025,25,2015-12-17,2015.0,Pendle Borough Council
+E07000123,Preston,North West,2001,2025,25,2012-07-02,2012.0,Preston Borough Council
+E07000124,Ribble Valley,North West,2001,2025,25,2014-12-16,2014.0,Ribble Valley Borough Council
+E07000125,Rossendale,North West,2001,2025,25,2011-11-08,2011.0,Rossendale Borough Council
+E07000126,South Ribble,North West,2001,2025,25,2012-07-18,2012.0,South Ribble Borough Council
+E07000127,West Lancashire,North West,2001,2025,25,2013-10-16,2013.0,West Lancashire District Council
+E07000128,Wyre,North West,2001,2025,25,2019-02-28,2018.0,Wyre Borough Council
+E07000129,Blaby,East Midlands,2001,2025,25,2013-02-21,2012.0,Blaby District Council
+E07000130,Charnwood,East Midlands,2001,2025,25,2015-11-09,2015.0,Charnwood Borough Council
+E07000131,Harborough,East Midlands,2001,2025,25,2011-11-14,2011.0,Harborough District Council
+E07000132,Hinckley and Bosworth,East Midlands,2001,2025,25,2009-12-15,2009.0,Hinckley and Bosworth Borough Council
+E07000133,Melton,East Midlands,2001,2025,25,2018-10-10,2018.0,Melton Borough Council
+E07000134,North West Leicestershire,East Midlands,2001,2025,25,2017-11-21,2017.0,North West Leicestershire District Council
+E07000135,Oadby and Wigston,East Midlands,2001,2025,25,2010-09-28,2010.0,Oadby and Wigston Borough Council
+E07000136,Boston,East Midlands,2001,2025,25,2019-03-08,2018.0,Boston Borough Council (South East Lincs Local Plan)
+E07000137,East Lindsey,East Midlands,2001,2025,25,2018-07-18,2018.0,East Lindsey District Council
+E07000138,Lincoln,East Midlands,2001,2025,25,2017-04-24,2017.0,Lincoln City Council
+E07000139,North Kesteven,East Midlands,2001,2025,25,2017-04-24,2017.0,North Kesteven District Council
+E07000140,South Holland,East Midlands,2001,2025,25,2019-03-08,2018.0,South Holland District Council (South East Lincs Local Plan)
+E07000141,South Kesteven,East Midlands,2001,2025,25,2010-07-05,2010.0,South Kesteven District Council
+E07000142,West Lindsey,East Midlands,2001,2025,25,2017-04-24,2017.0,West Lindsey District Council
+E07000143,Breckland,East of England,2001,2025,25,2009-12-17,2009.0,Breckland District Council
+E07000144,Broadland,East of England,2001,2025,25,2011-03-22,2010.0,Broadland District Council
+E07000145,Great Yarmouth,East of England,2001,2025,25,2015-12-21,2015.0,Great Yarmouth Borough Council
+E07000146,King’s Lynn and West Norfolk,East of England,2001,2025,25,2011-07-28,2011.0,Kings Lynn & West Norfolk Borough Council
+E07000147,North Norfolk,East of England,2001,2025,25,2008-09-24,2008.0,North Norfolk District Council
+E07000148,Norwich,East of England,2001,2025,25,2011-03-22,2010.0,Norwich City Council
+E07000149,South Norfolk,East of England,2001,2025,25,2011-03-22,2010.0,South Norfolk Council
+E07000150,Corby,East Midlands,2001,2020,20,2008-06-12,2008.0,Corby Borough Council
+E07000151,Daventry,East Midlands,2001,2020,20,2014-12-15,2014.0,Daventry Dictrict Council
+E07000152,East Northamptonshire,East Midlands,2001,2020,20,2008-06-12,2008.0,East Northamptonshire Council
+E07000153,Kettering,East Midlands,2001,2020,20,2008-06-12,2008.0,Kettering Borough Council
+E07000154,Northampton,East Midlands,2001,2020,20,2014-12-15,2014.0,Northampton Borough Council
+E07000155,South Northamptonshire,East Midlands,2001,2020,20,2014-12-15,2014.0,South Northamptonshire Council
+E07000156,Wellingborough,East Midlands,2001,2020,20,2008-06-12,2008.0,Wellingborough Borough Council
+E07000163,Craven,Yorkshire and the Humber,2001,2022,22,2019-11-12,2019.0,Craven District Council
+E07000164,Hambleton,Yorkshire and the Humber,2001,2022,22,2007-04-03,2007.0,Hambleton District Council
+E07000165,Harrogate,Yorkshire and the Humber,2001,2022,22,2009-02-11,2008.0,Harrogate Borough Council
+E07000166,Richmondshire,Yorkshire and the Humber,2001,2022,22,2014-12-09,2014.0,Richmondshire District Council
+E07000167,Ryedale,Yorkshire and the Humber,2001,2022,22,2013-09-05,2013.0,Ryedale District Council
+E07000168,Scarborough,Yorkshire and the Humber,2001,2022,22,2017-07-03,2017.0,Scarborough Borough Council
+E07000169,Selby,Yorkshire and the Humber,2001,2022,22,2013-10-22,2013.0,Selby District Council
+E07000170,Ashfield,East Midlands,2001,2025,25,,,
+E07000171,Bassetlaw,East Midlands,2001,2025,25,2011-12-22,2011.0,Bassetlaw District Council
+E07000172,Broxtowe,East Midlands,2001,2025,25,2014-09-17,2014.0,Broxtowe Borough Council
+E07000173,Gedling,East Midlands,2001,2025,25,2014-09-17,2014.0,Gedling Borough Council
+E07000174,Mansfield,East Midlands,2001,2025,25,2020-09-08,2020.0,Mansfield District Council
+E07000175,Newark and Sherwood,East Midlands,2001,2025,25,2011-03-29,2010.0,Newark and Sherwood District Council
+E07000176,Rushcliffe,East Midlands,2001,2025,25,2014-12-22,2014.0,Rushcliffe Borough Council
+E07000177,Cherwell,South East,2001,2025,25,2015-07-20,2015.0,Cherwell District Council
+E07000178,Oxford,South East,2001,2025,25,2011-03-14,2010.0,Oxford City Council
+E07000179,South Oxfordshire,South East,2001,2025,25,2012-12-13,2012.0,South Oxfordshire District Council
+E07000180,Vale of White Horse,South East,2001,2025,25,2016-12-14,2016.0,Vale of White Horse District Council
+E07000181,West Oxfordshire,South East,2001,2025,25,2018-09-27,2018.0,West Oxfordshire District Council
+E07000187,Mendip,South West,2001,2022,22,2014-12-15,2014.0,Mendip District Council
+E07000188,Sedgemoor,South West,2001,2022,22,2011-10-12,2011.0,Sedgemoor District Council
+E07000189,South Somerset,South West,2001,2022,22,2015-03-05,2014.0,South Somerset District Council
+E07000190,Taunton Deane,South West,2001,2018,18,2012-09-11,2012.0,Taunton Deane Borough Council
+E07000191,West Somerset,South West,2001,2018,18,2016-11-23,2016.0,West Somerset District Council
+E07000192,Cannock Chase,West Midlands,2001,2025,25,2014-06-11,2014.0,Cannock Chase District Council
+E07000193,East Staffordshire,West Midlands,2001,2025,25,2015-10-15,2015.0,East Staffordshire Borough Council
+E07000194,Lichfield,West Midlands,2001,2025,25,2015-02-17,2014.0,Lichfield District Council
+E07000195,Newcastle-under-Lyme,West Midlands,2001,2025,25,2009-10-01,2009.0,Newcastle under Lyme Borough Council
+E07000196,South Staffordshire,West Midlands,2001,2025,25,2012-12-11,2012.0,South Staffordshire District Council
+E07000197,Stafford,West Midlands,2001,2025,25,2014-06-19,2014.0,Stafford Borough Council
+E07000198,Staffordshire Moorlands,West Midlands,2001,2025,25,2014-03-26,2013.0,Staffordshire Moorlands District Council
+E07000199,Tamworth,West Midlands,2001,2025,25,2016-02-23,2015.0,Tamworth Borough Council
+E07000200,Babergh,East of England,2001,2025,25,2014-02-25,2013.0,Babergh District Council
+E07000201,Forest Heath,East of England,2001,2018,18,2010-05-12,2010.0,Forest Heath District Council
+E07000202,Ipswich,East of England,2001,2025,25,2011-12-14,2011.0,Ipswich Borough Council
+E07000203,Mid Suffolk,East of England,2001,2025,25,2008-09-04,2008.0,Mid Suffolk District Council
+E07000204,St Edmundsbury,East of England,2001,2018,18,2010-12-14,2010.0,St Edmundsbury Borough Council
+E07000205,Suffolk Coastal,East of England,2001,2018,18,2013-07-05,2013.0,Suffolk Coastal District Council
+E07000206,Waveney,East of England,2001,2018,18,2009-01-29,2008.0,Waveney District Council
+E07000207,Elmbridge,South East,2001,2025,25,2011-07-20,2011.0,Elmbridge Borough Council
+E07000208,Epsom and Ewell,South East,2001,2025,25,2007-07-24,2007.0,Epsom and Ewell Borough Council
+E07000209,Guildford,South East,2001,2025,25,2019-04-25,2019.0,Guildford Borough Council
+E07000210,Mole Valley,South East,2001,2025,25,2009-10-01,2009.0,Mole Valley District Council
+E07000211,Reigate and Banstead,South East,2001,2025,25,2014-07-03,2014.0,Reigate & Banstead District Council
+E07000212,Runnymede,South East,2001,2025,25,2020-07-16,2020.0,Runnymede Borough Council
+E07000213,Spelthorne,South East,2001,2025,25,2009-02-26,2008.0,Spelthorne Borough Council
+E07000214,Surrey Heath,South East,2001,2025,25,2012-02-01,2011.0,Surrey Heath Borough Council
+E07000215,Tandridge,South East,2001,2025,25,2008-10-15,2008.0,Tandridge District Council
+E07000216,Waverley,South East,2001,2025,25,2018-02-20,2017.0,Waverley Borough Council
+E07000217,Woking,South East,2001,2025,25,2012-10-25,2012.0,Woking Borough Council
+E07000218,North Warwickshire,West Midlands,2001,2025,25,2014-10-09,2014.0,North Warwickshire Borough Council
+E07000219,Nuneaton and Bedworth,West Midlands,2001,2025,25,2019-06-11,2019.0,Nuneaton and Bedworth Borough Council
+E07000220,Rugby,West Midlands,2001,2025,25,2011-06-21,2011.0,Rugby Borough Council
+E07000221,Stratford-on-Avon,West Midlands,2001,2025,25,2016-07-11,2016.0,Stratford on Avon District Council
+E07000222,Warwick,West Midlands,2001,2025,25,2017-09-21,2017.0,Warwick District Council
+E07000223,Adur,South East,2001,2025,25,2017-12-14,2017.0,Adur District Council
+E07000224,Arun,South East,2001,2025,25,2018-07-18,2018.0,Arun District Council
+E07000225,Chichester,South East,2001,2025,25,2015-07-14,2015.0,Chichester District Council
+E07000226,Crawley,South East,2001,2025,25,2007-11-28,2007.0,Crawley Borough Council
+E07000227,Horsham,South East,2001,2025,25,2007-02-02,2006.0,Horsham District Council
+E07000228,Mid Sussex,South East,2001,2025,25,2018-03-28,2017.0,Mid Sussex District Council
+E07000229,Worthing,South East,2001,2025,25,2011-04-12,2011.0,Worthing Borough Council
+E07000234,Bromsgrove,West Midlands,2001,2025,25,2017-01-25,2016.0,Bromsgrove District Council
+E07000235,Malvern Hills,West Midlands,2001,2025,25,2016-02-25,2015.0,Malvern Hills District Council
+E07000236,Redditch,West Midlands,2001,2025,25,2017-01-30,2016.0,Redditch Borough Council
+E07000237,Worcester,West Midlands,2001,2025,25,2016-02-25,2015.0,Worcester City Council
+E07000238,Wychavon,West Midlands,2001,2025,25,2016-02-25,2015.0,Wychavon District Council
+E07000239,Wyre Forest,West Midlands,2001,2025,25,2010-12-09,2010.0,Wyre Forest District Council
+E07000240,St Albans,East of England,2001,2025,25,,,
+E07000241,Welwyn Hatfield,East of England,2001,2025,25,2023-10-12,2023.0,Welwyn Hatfield District Council
+E07000242,East Hertfordshire,East of England,2001,2025,25,2018-10-23,2018.0,East Hertfordshire District Council
+E07000243,Stevenage,East of England,2001,2025,25,2019-05-22,2019.0,Stevenage Borough Council
+E08000001,Bolton,North West,2001,2025,25,2011-03-02,2010.0,Bolton Metropolitan Borough Council
+E08000002,Bury,North West,2001,2025,25,2024-03-21,2023.0,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan"
+E08000003,Manchester,North West,2001,2025,25,2012-07-11,2012.0,Manchester City Council
+E08000004,Oldham,North West,2001,2025,25,2011-11-09,2011.0,Oldham Metropolitan Borough Council
+E08000005,Rochdale,North West,2001,2025,25,2016-10-19,2016.0,Rochdale Metropolitan Borough Council
+E08000006,Salford,North West,2001,2025,25,2024-03-21,2023.0,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan"
+E08000007,Stockport,North West,2001,2025,25,2011-03-17,2010.0,Stockport Metropolitan Borough Council
+E08000008,Tameside,North West,2001,2025,25,2024-03-21,2023.0,"Greater Manchester, Bolton, Bury, Oldham, Salford, Rochdale,Tameside, Trafford & Wigan - Places for Everyone Plan"
+E08000009,Trafford,North West,2001,2025,25,2012-01-25,2011.0,Trafford Metropolitan Borough Council
+E08000010,Wigan,North West,2001,2025,25,2013-09-11,2013.0,Wigan Metropolitan Borough Council
+E08000011,Knowsley,North West,2001,2025,25,2016-01-06,2015.0,Knowsley Metropolitan Borough Council
+E08000012,Liverpool,North West,2001,2025,25,2022-01-26,2021.0,Liverpool City Council
+E08000013,St. Helens,North West,2001,2025,25,2012-10-31,2012.0,St Helens Metropolitan Borough Council
+E08000014,Sefton,North West,2001,2025,25,2017-04-20,2017.0,Sefton Metropolitan Borough Council
+E08000015,Wirral,North West,2001,2025,25,2025-03-31,2024.0,Wirral Local Plan 2021-2037
+E08000017,Doncaster,Yorkshire and the Humber,2001,2025,25,2012-05-18,2012.0,Doncaster Metropolitan Borough Council
+E08000018,Rotherham,Yorkshire and the Humber,2001,2025,25,2014-09-10,2014.0,Rotherham Metropolitan Borough Council
+E08000021,Newcastle upon Tyne,North East,2001,2025,25,2015-03-26,2014.0,Newcastle Upon Tyne City Council
+E08000022,North Tyneside,North East,2001,2025,25,2017-07-20,2017.0,North Tyneside Metropolitan Borough Council
+E08000023,South Tyneside,North East,2001,2025,25,2007-06-28,2007.0,South Tyneside Metropolitan Borough Council
+E08000024,Sunderland,North East,2001,2025,25,2020-01-30,2019.0,Sunderland City Council
+E08000025,Birmingham,West Midlands,2001,2025,25,2017-01-10,2016.0,Birmingham City Council
+E08000026,Coventry,West Midlands,2001,2025,25,2017-12-06,2017.0,Coventry City Council
+E08000027,Dudley,West Midlands,2001,2025,25,2011-02-03,2010.0,Dudley Council
+E08000028,Sandwell,West Midlands,2001,2025,25,2011-02-03,2010.0,Sandwell Metropolitan Borough Council
+E08000029,Solihull,West Midlands,2001,2025,25,2013-12-03,2013.0,Solihull Metropolitan Borough Council
+E08000030,Walsall,West Midlands,2001,2025,25,2011-02-03,2010.0,Walsall Metropolitan Borough Council
+E08000031,Wolverhampton,West Midlands,2001,2025,25,2011-02-03,2010.0,Wolverhampton City Council
+E08000032,Bradford,Yorkshire and the Humber,2001,2025,25,2017-07-18,2017.0,Bradford District Council
+E08000033,Calderdale,Yorkshire and the Humber,2001,2025,25,2023-03-22,2022.0,Calderdale Metropolitan Borough Council
+E08000034,Kirklees,Yorkshire and the Humber,2001,2025,25,2019-02-27,2018.0,Kirklees Metropolitan Borough Council
+E08000035,Leeds,Yorkshire and the Humber,2001,2025,25,2014-11-12,2014.0,Leeds City Council
+E08000036,Wakefield,Yorkshire and the Humber,2001,2025,25,2009-04-15,2009.0,Wakefield Council
+E08000037,Gateshead,North East,2001,2025,25,2015-03-26,2014.0,Gateshead Metropolitan Borough Council
+E08000038,Barnsley,Yorkshire and the Humber,2001,2025,25,2011-09-08,2011.0,Barnsley Metropolitan Borough Council
+E08000039,Sheffield,Yorkshire and the Humber,2001,2025,25,2009-03-04,2008.0,Sheffield City Council
+E09000001,City of London,London,2001,2025,25,2011-09-08,2011.0,City of London
+E09000002,Barking and Dagenham,London,2001,2025,25,2010-07-21,2010.0,"Barking & Dagenham, London Borough of"
+E09000003,Barnet,London,2001,2025,25,2012-09-11,2012.0,"Barnet, London Borough of"
+E09000004,Bexley,London,2001,2025,25,2012-02-22,2011.0,"Bexley, London Borough of"
+E09000005,Brent,London,2001,2025,25,2010-07-12,2010.0,"Brent, London Borough of"
+E09000006,Bromley,London,2001,2025,25,2019-01-16,2018.0,"Bromley, London Borough of"
+E09000007,Camden,London,2001,2025,25,2010-11-08,2010.0,"Camden, London Borough of"
+E09000008,Croydon,London,2001,2025,25,2013-04-22,2013.0,"Croydon, London Borough of"
+E09000009,Ealing,London,2001,2025,25,2012-04-03,2012.0,"Ealing, London Borough of"
+E09000010,Enfield,London,2001,2025,25,2010-11-10,2010.0,"Enfield, London Borough of"
+E09000011,Greenwich,London,2001,2025,25,2014-07-30,2014.0,"Greenwich, Royal Borough of"
+E09000012,Hackney,London,2001,2025,25,2010-11-24,2010.0,"Hackney , London Borough of"
+E09000013,Hammersmith and Fulham,London,2001,2025,25,2011-10-19,2011.0,"Hammersmith & Fulham, London Borough of"
+E09000014,Haringey,London,2001,2025,25,2013-03-18,2012.0,"Haringey, London Borough of"
+E09000015,Harrow,London,2001,2025,25,2012-02-16,2011.0,"Harrow, London Borough of"
+E09000016,Havering,London,2001,2025,25,2008-07-23,2008.0,"Havering, London Borough of"
+E09000017,Hillingdon,London,2001,2025,25,2012-11-08,2012.0,"Hillingdon, London Borough of"
+E09000018,Hounslow,London,2001,2025,25,2015-09-15,2015.0,"Hounslow, London Borough of"
+E09000019,Islington,London,2001,2025,25,2011-02-17,2010.0,"Islington, London Borough of"
+E09000020,Kensington and Chelsea,London,2001,2025,25,2010-12-08,2010.0,"Kensington & Chelsea, Royal Borough of"
+E09000021,Kingston upon Thames,London,2001,2025,25,2012-04-17,2012.0,"Kingston Upon Thames, London Borough of"
+E09000022,Lambeth,London,2001,2025,25,2011-01-19,2010.0,"Lambeth, London Borough of"
+E09000023,Lewisham,London,2001,2025,25,2011-06-29,2011.0,"Lewisham, London Borough of"
+E09000024,Merton,London,2001,2025,25,2011-07-13,2011.0,"Merton, London Borough of"
+E09000025,Newham,London,2001,2025,25,2012-01-26,2011.0,"Newham, London Borough of"
+E09000026,Redbridge,London,2001,2025,25,2008-03-13,2007.0,"Redbridge, London Borough of"
+E09000027,Richmond upon Thames,London,2001,2025,25,2009-04-21,2009.0,"Richmond Upon Thames, London Borough of"
+E09000028,Southwark,London,2001,2025,25,2011-04-06,2011.0,"Southwark, London Borough of"
+E09000029,Sutton,London,2001,2025,25,2009-12-08,2009.0,"Sutton, London Borough of"
+E09000030,Tower Hamlets,London,2001,2025,25,2010-09-15,2010.0,"Tower Hamlets, London Borough of"
+E09000031,Waltham Forest,London,2001,2025,25,2012-03-01,2011.0,"Waltham Forest, London Borough of"
+E09000032,Wandsworth,London,2001,2025,25,2010-10-20,2010.0,"Wandsworth, London Borough of"
+E09000033,Westminster,London,2001,2025,25,2011-01-26,2010.0,"Westminster, City of"

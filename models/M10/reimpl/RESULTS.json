@@ -1,0 +1,1879 @@
+{
+  "metadata": {
+    "title": "M10 blind replication",
+    "seed": 20261223,
+    "confidence_level": 0.95,
+    "simulation_detection_rule": "one-sided t > 1.96",
+    "inputs": [
+      "SPEC.md",
+      "data/gdp_local_authority.xlsx",
+      "data/awards.csv",
+      "data/council_to_partnership.csv",
+      "data/jobs_by_small_area_2015.csv",
+      "data/jobs_by_small_area_2019.csv"
+    ]
+  },
+  "self_tests": {
+    "hc3_matches_statsmodels": true,
+    "population_weighted_gdp_hand_check": 17.5,
+    "effect_conversion_round_trip": true,
+    "welch_zero_difference_hand_check": true,
+    "posterior_zero_variance_limit": true
+  },
+  "data_diagnostics": {
+    "partnerships": 38,
+    "councils_in_workbook_panel": 361,
+    "mapped_partnership_councils": 296,
+    "small_areas_matched": 6791,
+    "award_total_gbp_m": 9081.289999999997,
+    "missing_values_in_council_panel": 0,
+    "normalized_code_changes": {
+      "E08000016": "E08000038",
+      "E08000019": "E08000039"
+    }
+  },
+  "A_dose_response": [
+    {
+      "window": "2014-2019",
+      "prior_growth_window": "2004-2014",
+      "n": 38,
+      "dose_coefficient": 0.7047708140759897,
+      "dose_coefficient_se_hc3": 1.0290606737158476,
+      "dose_coefficient_95ci": [
+        -1.3121510443135955,
+        2.721692672465575
+      ],
+      "mean_end_real_gdp_per_head_gbp": 36784.702931265274,
+      "annual_gdp_per_award_gbp": 2.5924785030411273,
+      "annual_gdp_per_award_gbp_se": 3.785369118088516,
+      "annual_gdp_per_award_gbp_95ci": [
+        -4.826708636602511,
+        10.011665642684765
+      ],
+      "smallest_detectable_effect_gbp_per_gbp": 10.599033530647844,
+      "r_squared": 0.03570530737917588
+    },
+    {
+      "window": "2014-2024",
+      "prior_growth_window": "2004-2014",
+      "n": 38,
+      "dose_coefficient": 2.8475442223659404,
+      "dose_coefficient_se_hc3": 1.6696754793698012,
+      "dose_coefficient_95ci": [
+        -0.42495958306852,
+        6.120048027800401
+      ],
+      "mean_end_real_gdp_per_head_gbp": 36887.42781545785,
+      "annual_gdp_per_award_gbp": 10.503858195384769,
+      "annual_gdp_per_award_gbp_se": 6.159003372049352,
+      "annual_gdp_per_award_gbp_95ci": [
+        -1.5675665944927086,
+        22.57528298526225
+      ],
+      "smallest_detectable_effect_gbp_per_gbp": 17.245209441738186,
+      "r_squared": 0.09786785110656648
+    },
+    {
+      "window": "2004-2009",
+      "prior_growth_window": "1999-2004",
+      "n": 38,
+      "dose_coefficient": -1.0250483778157444,
+      "dose_coefficient_se_hc3": 1.1515913670241436,
+      "dose_coefficient_95ci": [
+        -3.282125982090313,
+        1.232029226458824
+      ],
+      "mean_end_real_gdp_per_head_gbp": 32401.200012653197,
+      "annual_gdp_per_award_gbp": -3.3212797512253633,
+      "annual_gdp_per_award_gbp_se": 3.731294221579399,
+      "annual_gdp_per_award_gbp_95ci": [
+        -10.634482041243402,
+        3.991922538792675
+      ],
+      "smallest_detectable_effect_gbp_per_gbp": 10.447623820422317,
+      "r_squared": 0.14534997900376323
+    },
+    {
+      "window": "2009-2014",
+      "prior_growth_window": "2004-2009",
+      "n": 38,
+      "dose_coefficient": -0.08236861809358798,
+      "dose_coefficient_se_hc3": 0.8412101585844323,
+      "dose_coefficient_95ci": [
+        -1.7311102323483025,
+        1.5663729961611268
+      ],
+      "mean_end_real_gdp_per_head_gbp": 34525.10668835741,
+      "annual_gdp_per_award_gbp": -0.2843785327453691,
+      "annual_gdp_per_award_gbp_se": 2.9042870472457576,
+      "annual_gdp_per_award_gbp_95ci": [
+        -5.976676546113232,
+        5.407919480622494
+      ],
+      "smallest_detectable_effect_gbp_per_gbp": 8.132003732288121,
+      "r_squared": 0.1963786147883787
+    }
+  ],
+  "B_placebo_power": [
+    {
+      "window": "1999-2004",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "1999-2004",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "1999-2004",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "1999-2004",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 5,
+      "draws": 150,
+      "power": 0.03333333333333333,
+      "power_95ci_wilson": [
+        0.01432043189809255,
+        0.07565179617877894
+      ]
+    },
+    {
+      "window": "1999-2004",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 7,
+      "draws": 150,
+      "power": 0.04666666666666667,
+      "power_95ci_wilson": [
+        0.022786549161261972,
+        0.09318647239912747
+      ]
+    },
+    {
+      "window": "1999-2004",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 11,
+      "draws": 150,
+      "power": 0.07333333333333333,
+      "power_95ci_wilson": [
+        0.041438815160384994,
+        0.12653579336704038
+      ]
+    },
+    {
+      "window": "1999-2004",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 16,
+      "draws": 150,
+      "power": 0.10666666666666667,
+      "power_95ci_wilson": [
+        0.06673036965207342,
+        0.16624622258414684
+      ]
+    },
+    {
+      "window": "1999-2004",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 22,
+      "draws": 150,
+      "power": 0.14666666666666667,
+      "power_95ci_wilson": [
+        0.0988943721258812,
+        0.2120846005608929
+      ]
+    },
+    {
+      "window": "2000-2005",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2000-2005",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2000-2005",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2000-2005",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2000-2005",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 6,
+      "draws": 150,
+      "power": 0.04,
+      "power_95ci_wilson": [
+        0.01845916060207442,
+        0.08451346421655606
+      ]
+    },
+    {
+      "window": "2000-2005",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 11,
+      "draws": 150,
+      "power": 0.07333333333333333,
+      "power_95ci_wilson": [
+        0.041438815160384994,
+        0.12653579336704038
+      ]
+    },
+    {
+      "window": "2000-2005",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 18,
+      "draws": 150,
+      "power": 0.12,
+      "power_95ci_wilson": [
+        0.07726903087841022,
+        0.18170835484132794
+      ]
+    },
+    {
+      "window": "2000-2005",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 21,
+      "draws": 150,
+      "power": 0.14,
+      "power_95ci_wilson": [
+        0.09342648818551796,
+        0.20455208775949718
+      ]
+    },
+    {
+      "window": "2001-2006",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 1,
+      "draws": 150,
+      "power": 0.006666666666666667,
+      "power_95ci_wilson": [
+        0.0011778013350174366,
+        0.03679283977481815
+      ]
+    },
+    {
+      "window": "2001-2006",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 2,
+      "draws": 150,
+      "power": 0.013333333333333334,
+      "power_95ci_wilson": [
+        0.0036641291512270503,
+        0.04730690870036751
+      ]
+    },
+    {
+      "window": "2001-2006",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2001-2006",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2001-2006",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2001-2006",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 7,
+      "draws": 150,
+      "power": 0.04666666666666667,
+      "power_95ci_wilson": [
+        0.022786549161261972,
+        0.09318647239912747
+      ]
+    },
+    {
+      "window": "2001-2006",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 13,
+      "draws": 150,
+      "power": 0.08666666666666667,
+      "power_95ci_wilson": [
+        0.051347178274724174,
+        0.14262822373621914
+      ]
+    },
+    {
+      "window": "2001-2006",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 19,
+      "draws": 150,
+      "power": 0.12666666666666668,
+      "power_95ci_wilson": [
+        0.08261129487936036,
+        0.18936648758213687
+      ]
+    },
+    {
+      "window": "2002-2007",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2002-2007",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2002-2007",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2002-2007",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2002-2007",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 8,
+      "draws": 150,
+      "power": 0.05333333333333334,
+      "power_95ci_wilson": [
+        0.027269539920193826,
+        0.1017038783819546
+      ]
+    },
+    {
+      "window": "2002-2007",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 10,
+      "draws": 150,
+      "power": 0.06666666666666667,
+      "power_95ci_wilson": [
+        0.03661185666960744,
+        0.11836235511605896
+      ]
+    },
+    {
+      "window": "2002-2007",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 14,
+      "draws": 150,
+      "power": 0.09333333333333334,
+      "power_95ci_wilson": [
+        0.05641186747708652,
+        0.1505639312756158
+      ]
+    },
+    {
+      "window": "2002-2007",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 18,
+      "draws": 150,
+      "power": 0.12,
+      "power_95ci_wilson": [
+        0.07726903087841022,
+        0.18170835484132794
+      ]
+    },
+    {
+      "window": "2003-2008",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2003-2008",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2003-2008",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2003-2008",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 6,
+      "draws": 150,
+      "power": 0.04,
+      "power_95ci_wilson": [
+        0.01845916060207442,
+        0.08451346421655606
+      ]
+    },
+    {
+      "window": "2003-2008",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 7,
+      "draws": 150,
+      "power": 0.04666666666666667,
+      "power_95ci_wilson": [
+        0.022786549161261972,
+        0.09318647239912747
+      ]
+    },
+    {
+      "window": "2003-2008",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 9,
+      "draws": 150,
+      "power": 0.06,
+      "power_95ci_wilson": [
+        0.03188404420920533,
+        0.11008977083470209
+      ]
+    },
+    {
+      "window": "2003-2008",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 18,
+      "draws": 150,
+      "power": 0.12,
+      "power_95ci_wilson": [
+        0.07726903087841022,
+        0.18170835484132794
+      ]
+    },
+    {
+      "window": "2003-2008",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 29,
+      "draws": 150,
+      "power": 0.19333333333333333,
+      "power_95ci_wilson": [
+        0.13811889170191843,
+        0.2638628581771686
+      ]
+    },
+    {
+      "window": "2004-2009",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2004-2009",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2004-2009",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2004-2009",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 5,
+      "draws": 150,
+      "power": 0.03333333333333333,
+      "power_95ci_wilson": [
+        0.01432043189809255,
+        0.07565179617877894
+      ]
+    },
+    {
+      "window": "2004-2009",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 8,
+      "draws": 150,
+      "power": 0.05333333333333334,
+      "power_95ci_wilson": [
+        0.027269539920193826,
+        0.1017038783819546
+      ]
+    },
+    {
+      "window": "2004-2009",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 15,
+      "draws": 150,
+      "power": 0.1,
+      "power_95ci_wilson": [
+        0.061541383826314106,
+        0.15843481166814719
+      ]
+    },
+    {
+      "window": "2004-2009",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 23,
+      "draws": 150,
+      "power": 0.15333333333333332,
+      "power_95ci_wilson": [
+        0.10439953770520066,
+        0.2195798317233324
+      ]
+    },
+    {
+      "window": "2004-2009",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 26,
+      "draws": 150,
+      "power": 0.17333333333333334,
+      "power_95ci_wilson": [
+        0.1211206322638728,
+        0.24185992738993722
+      ]
+    },
+    {
+      "window": "2005-2010",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2005-2010",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2005-2010",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2005-2010",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2005-2010",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 6,
+      "draws": 150,
+      "power": 0.04,
+      "power_95ci_wilson": [
+        0.01845916060207442,
+        0.08451346421655606
+      ]
+    },
+    {
+      "window": "2005-2010",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 11,
+      "draws": 150,
+      "power": 0.07333333333333333,
+      "power_95ci_wilson": [
+        0.041438815160384994,
+        0.12653579336704038
+      ]
+    },
+    {
+      "window": "2005-2010",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 17,
+      "draws": 150,
+      "power": 0.11333333333333333,
+      "power_95ci_wilson": [
+        0.0719742391403741,
+        0.17400274983760514
+      ]
+    },
+    {
+      "window": "2005-2010",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 30,
+      "draws": 150,
+      "power": 0.2,
+      "power_95ci_wilson": [
+        0.14384081582284963,
+        0.27114133079799635
+      ]
+    },
+    {
+      "window": "2006-2011",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 2,
+      "draws": 150,
+      "power": 0.013333333333333334,
+      "power_95ci_wilson": [
+        0.0036641291512270503,
+        0.04730690870036751
+      ]
+    },
+    {
+      "window": "2006-2011",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 2,
+      "draws": 150,
+      "power": 0.013333333333333334,
+      "power_95ci_wilson": [
+        0.0036641291512270503,
+        0.04730690870036751
+      ]
+    },
+    {
+      "window": "2006-2011",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 2,
+      "draws": 150,
+      "power": 0.013333333333333334,
+      "power_95ci_wilson": [
+        0.0036641291512270503,
+        0.04730690870036751
+      ]
+    },
+    {
+      "window": "2006-2011",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 5,
+      "draws": 150,
+      "power": 0.03333333333333333,
+      "power_95ci_wilson": [
+        0.01432043189809255,
+        0.07565179617877894
+      ]
+    },
+    {
+      "window": "2006-2011",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 10,
+      "draws": 150,
+      "power": 0.06666666666666667,
+      "power_95ci_wilson": [
+        0.03661185666960744,
+        0.11836235511605896
+      ]
+    },
+    {
+      "window": "2006-2011",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 20,
+      "draws": 150,
+      "power": 0.13333333333333333,
+      "power_95ci_wilson": [
+        0.0879980047055142,
+        0.196980174497742
+      ]
+    },
+    {
+      "window": "2006-2011",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 26,
+      "draws": 150,
+      "power": 0.17333333333333334,
+      "power_95ci_wilson": [
+        0.1211206322638728,
+        0.24185992738993722
+      ]
+    },
+    {
+      "window": "2006-2011",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 38,
+      "draws": 150,
+      "power": 0.25333333333333335,
+      "power_95ci_wilson": [
+        0.19049122729084522,
+        0.32849409326407264
+      ]
+    },
+    {
+      "window": "2007-2012",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 1,
+      "draws": 150,
+      "power": 0.006666666666666667,
+      "power_95ci_wilson": [
+        0.0011778013350174366,
+        0.03679283977481815
+      ]
+    },
+    {
+      "window": "2007-2012",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 1,
+      "draws": 150,
+      "power": 0.006666666666666667,
+      "power_95ci_wilson": [
+        0.0011778013350174366,
+        0.03679283977481815
+      ]
+    },
+    {
+      "window": "2007-2012",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 3,
+      "draws": 150,
+      "power": 0.02,
+      "power_95ci_wilson": [
+        0.006824751322967459,
+        0.05714668327038608
+      ]
+    },
+    {
+      "window": "2007-2012",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2007-2012",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 8,
+      "draws": 150,
+      "power": 0.05333333333333334,
+      "power_95ci_wilson": [
+        0.027269539920193826,
+        0.1017038783819546
+      ]
+    },
+    {
+      "window": "2007-2012",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 12,
+      "draws": 150,
+      "power": 0.08,
+      "power_95ci_wilson": [
+        0.04635364151865291,
+        0.13462136375053146
+      ]
+    },
+    {
+      "window": "2007-2012",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 17,
+      "draws": 150,
+      "power": 0.11333333333333333,
+      "power_95ci_wilson": [
+        0.0719742391403741,
+        0.17400274983760514
+      ]
+    },
+    {
+      "window": "2007-2012",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 20,
+      "draws": 150,
+      "power": 0.13333333333333333,
+      "power_95ci_wilson": [
+        0.0879980047055142,
+        0.196980174497742
+      ]
+    },
+    {
+      "window": "2008-2013",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 5,
+      "draws": 150,
+      "power": 0.03333333333333333,
+      "power_95ci_wilson": [
+        0.01432043189809255,
+        0.07565179617877894
+      ]
+    },
+    {
+      "window": "2008-2013",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 5,
+      "draws": 150,
+      "power": 0.03333333333333333,
+      "power_95ci_wilson": [
+        0.01432043189809255,
+        0.07565179617877894
+      ]
+    },
+    {
+      "window": "2008-2013",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 6,
+      "draws": 150,
+      "power": 0.04,
+      "power_95ci_wilson": [
+        0.01845916060207442,
+        0.08451346421655606
+      ]
+    },
+    {
+      "window": "2008-2013",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 7,
+      "draws": 150,
+      "power": 0.04666666666666667,
+      "power_95ci_wilson": [
+        0.022786549161261972,
+        0.09318647239912747
+      ]
+    },
+    {
+      "window": "2008-2013",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 14,
+      "draws": 150,
+      "power": 0.09333333333333334,
+      "power_95ci_wilson": [
+        0.05641186747708652,
+        0.1505639312756158
+      ]
+    },
+    {
+      "window": "2008-2013",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 22,
+      "draws": 150,
+      "power": 0.14666666666666667,
+      "power_95ci_wilson": [
+        0.0988943721258812,
+        0.2120846005608929
+      ]
+    },
+    {
+      "window": "2008-2013",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 29,
+      "draws": 150,
+      "power": 0.19333333333333333,
+      "power_95ci_wilson": [
+        0.13811889170191843,
+        0.2638628581771686
+      ]
+    },
+    {
+      "window": "2008-2013",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 41,
+      "draws": 150,
+      "power": 0.2733333333333333,
+      "power_95ci_wilson": [
+        0.20834143203423522,
+        0.34964507874595946
+      ]
+    },
+    {
+      "window": "2009-2014",
+      "q_gbp_per_gbp": 0.0,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2009-2014",
+      "q_gbp_per_gbp": 0.2,
+      "detections": 4,
+      "draws": 150,
+      "power": 0.02666666666666667,
+      "power_95ci_wilson": [
+        0.010417940822967993,
+        0.06655389051214453
+      ]
+    },
+    {
+      "window": "2009-2014",
+      "q_gbp_per_gbp": 0.5,
+      "detections": 5,
+      "draws": 150,
+      "power": 0.03333333333333333,
+      "power_95ci_wilson": [
+        0.01432043189809255,
+        0.07565179617877894
+      ]
+    },
+    {
+      "window": "2009-2014",
+      "q_gbp_per_gbp": 1.0,
+      "detections": 6,
+      "draws": 150,
+      "power": 0.04,
+      "power_95ci_wilson": [
+        0.01845916060207442,
+        0.08451346421655606
+      ]
+    },
+    {
+      "window": "2009-2014",
+      "q_gbp_per_gbp": 2.0,
+      "detections": 10,
+      "draws": 150,
+      "power": 0.06666666666666667,
+      "power_95ci_wilson": [
+        0.03661185666960744,
+        0.11836235511605896
+      ]
+    },
+    {
+      "window": "2009-2014",
+      "q_gbp_per_gbp": 3.0,
+      "detections": 15,
+      "draws": 150,
+      "power": 0.1,
+      "power_95ci_wilson": [
+        0.061541383826314106,
+        0.15843481166814719
+      ]
+    },
+    {
+      "window": "2009-2014",
+      "q_gbp_per_gbp": 4.0,
+      "detections": 23,
+      "draws": 150,
+      "power": 0.15333333333333332,
+      "power_95ci_wilson": [
+        0.10439953770520066,
+        0.2195798317233324
+      ]
+    },
+    {
+      "window": "2009-2014",
+      "q_gbp_per_gbp": 5.0,
+      "detections": 36,
+      "draws": 150,
+      "power": 0.24,
+      "power_95ci_wilson": [
+        0.17869313331595332,
+        0.31429139375544646
+      ]
+    }
+  ],
+  "C_councils_by_lot": [
+    {
+      "n_requested": 50,
+      "actual_n_min": 50,
+      "actual_n_max": 50,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.5,
+      "q_gbp_per_gbp": 0.2,
+      "detections": 117,
+      "draws": 1500,
+      "power": 0.078,
+      "power_95ci_wilson": [
+        0.06548140922514466,
+        0.09267453030268853
+      ]
+    },
+    {
+      "n_requested": 50,
+      "actual_n_min": 50,
+      "actual_n_max": 50,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.25,
+      "q_gbp_per_gbp": 0.2,
+      "detections": 252,
+      "draws": 1500,
+      "power": 0.168,
+      "power_95ci_wilson": [
+        0.14993333249275018,
+        0.18776280950545035
+      ]
+    },
+    {
+      "n_requested": 100,
+      "actual_n_min": 100,
+      "actual_n_max": 100,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.5,
+      "q_gbp_per_gbp": 0.2,
+      "detections": 85,
+      "draws": 1500,
+      "power": 0.056666666666666664,
+      "power_95ci_wilson": [
+        0.04605898663346571,
+        0.06953927527176187
+      ]
+    },
+    {
+      "n_requested": 100,
+      "actual_n_min": 100,
+      "actual_n_max": 100,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.25,
+      "q_gbp_per_gbp": 0.2,
+      "detections": 136,
+      "draws": 1500,
+      "power": 0.09066666666666667,
+      "power_95ci_wilson": [
+        0.07716248750222955,
+        0.1062620731140257
+      ]
+    },
+    {
+      "n_requested": 150,
+      "actual_n_min": 150,
+      "actual_n_max": 150,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.5,
+      "q_gbp_per_gbp": 0.2,
+      "detections": 85,
+      "draws": 1500,
+      "power": 0.056666666666666664,
+      "power_95ci_wilson": [
+        0.04605898663346571,
+        0.06953927527176187
+      ]
+    },
+    {
+      "n_requested": 150,
+      "actual_n_min": 150,
+      "actual_n_max": 150,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.25,
+      "q_gbp_per_gbp": 0.2,
+      "detections": 108,
+      "draws": 1500,
+      "power": 0.072,
+      "power_95ci_wilson": [
+        0.05998329482631877,
+        0.08620329787015658
+      ]
+    },
+    {
+      "n_requested": 150,
+      "actual_n_min": 150,
+      "actual_n_max": 150,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.5,
+      "q_gbp_per_gbp": 0.5,
+      "detections": 196,
+      "draws": 1500,
+      "power": 0.13066666666666665,
+      "power_95ci_wilson": [
+        0.11454976201483218,
+        0.1486704441438085
+      ]
+    },
+    {
+      "n_requested": 150,
+      "actual_n_min": 150,
+      "actual_n_max": 150,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.5,
+      "q_gbp_per_gbp": 1.0,
+      "detections": 593,
+      "draws": 1500,
+      "power": 0.3953333333333333,
+      "power_95ci_wilson": [
+        0.3708884513108845,
+        0.4203129428532068
+      ]
+    },
+    {
+      "n_requested": 150,
+      "actual_n_min": 150,
+      "actual_n_max": 150,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.5,
+      "q_gbp_per_gbp": 2.0,
+      "detections": 1308,
+      "draws": 1500,
+      "power": 0.872,
+      "power_95ci_wilson": [
+        0.854137675880635,
+        0.88796182766355
+      ]
+    },
+    {
+      "n_requested": 150,
+      "actual_n_min": 150,
+      "actual_n_max": 150,
+      "eligible_count_min": 179,
+      "eligible_count_max": 179,
+      "funding_probability": 0.5,
+      "q_gbp_per_gbp": 3.0,
+      "detections": 1490,
+      "draws": 1500,
+      "power": 0.9933333333333333,
+      "power_95ci_wilson": [
+        0.9877715110569365,
+        0.9963747839658177
+      ]
+    }
+  ],
+  "C2_small_areas_by_lot": [
+    {
+      "n_requested": 300,
+      "actual_n": 300,
+      "q_multiplier": 1.0,
+      "extra_jobs_per_treated_area": 25.727664099617517,
+      "detections": 109,
+      "draws": 1500,
+      "power": 0.07266666666666667,
+      "power_95ci_wilson": [
+        0.06059296430671563,
+        0.08692355581546618
+      ]
+    },
+    {
+      "n_requested": 300,
+      "actual_n": 300,
+      "q_multiplier": 5.0,
+      "extra_jobs_per_treated_area": 128.63832049808758,
+      "detections": 1129,
+      "draws": 1500,
+      "power": 0.7526666666666667,
+      "power_95ci_wilson": [
+        0.730205008863828,
+        0.7738374854789071
+      ]
+    },
+    {
+      "n_requested": 600,
+      "actual_n": 600,
+      "q_multiplier": 1.0,
+      "extra_jobs_per_treated_area": 25.727664099617517,
+      "detections": 205,
+      "draws": 1500,
+      "power": 0.13666666666666666,
+      "power_95ci_wilson": [
+        0.120209270167276,
+        0.15498028282272253
+      ]
+    },
+    {
+      "n_requested": 600,
+      "actual_n": 600,
+      "q_multiplier": 5.0,
+      "extra_jobs_per_treated_area": 128.63832049808758,
+      "detections": 1447,
+      "draws": 1500,
+      "power": 0.9646666666666667,
+      "power_95ci_wilson": [
+        0.9540735206139236,
+        0.9728858951034544
+      ]
+    },
+    {
+      "n_requested": 1200,
+      "actual_n": 1200,
+      "q_multiplier": 1.0,
+      "extra_jobs_per_treated_area": 25.727664099617517,
+      "detections": 299,
+      "draws": 1500,
+      "power": 0.19933333333333333,
+      "power_95ci_wilson": [
+        0.179895527706852,
+        0.22030720329955047
+      ]
+    },
+    {
+      "n_requested": 1200,
+      "actual_n": 1200,
+      "q_multiplier": 5.0,
+      "extra_jobs_per_treated_area": 128.63832049808758,
+      "detections": 1497,
+      "draws": 1500,
+      "power": 0.998,
+      "power_95ci_wilson": [
+        0.9941361954746901,
+        0.9993195915280091
+      ]
+    }
+  ],
+  "C2_auxiliary": {
+    "eligible_small_areas": 6593,
+    "log_job_growth_sd_sample": 0.20095664970918833
+  },
+  "D_value_of_testing": {
+    "base_grid": [
+      {
+        "m": 0.6,
+        "s": 0.25,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -3.4430746035472755,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": -0.1359604483361709,
+        "gain_over_better_alternative": -0.1359604483361709,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.6,
+        "s": 0.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -3.4430746035472755,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": -0.005883128227129553,
+        "gain_over_better_alternative": -0.005883128227129553,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.6,
+        "s": 0.75,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -3.4430746035472755,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 0.4257739498245175,
+        "gain_over_better_alternative": 0.4257739498245175,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.6,
+        "s": 1.0,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -3.4430746035472755,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 0.9595145431684056,
+        "gain_over_better_alternative": 0.9595145431684056,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.6,
+        "s": 1.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -3.4430746035472755,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 2.090050131064836,
+        "gain_over_better_alternative": 2.090050131064836,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.8,
+        "s": 0.25,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": -0.06862487749002694,
+        "gain_over_better_alternative": -0.06862487749002694,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.8,
+        "s": 0.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 0.28179169794806214,
+        "gain_over_better_alternative": 0.28179169794806214,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.8,
+        "s": 0.75,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 0.844603405368028,
+        "gain_over_better_alternative": 0.844603405368028,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.8,
+        "s": 1.0,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 1.438667938178149,
+        "gain_over_better_alternative": 1.438667938178149,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 0.8,
+        "s": 1.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": -1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 2.6236134925004118,
+        "gain_over_better_alternative": 2.6236134925004118,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.0,
+        "s": 0.25,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 0.23459416497046812,
+        "gain_over_better_alternative": 0.23459416497046812,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.0,
+        "s": 0.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 0.7850974402953342,
+        "gain_over_better_alternative": 0.7850974402953342,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.0,
+        "s": 0.75,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 1.4010333856032926,
+        "gain_over_better_alternative": 1.4010333856032926,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.0,
+        "s": 1.0,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 2.016753319763745,
+        "gain_over_better_alternative": 2.016753319763745,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.0,
+        "s": 1.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 3.220454689020602,
+        "gain_over_better_alternative": 3.220454689020602,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.2,
+        "s": 0.25,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 1.1889613402443093,
+        "gain_over_better_alternative": -0.5325759615293277,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.2,
+        "s": 0.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 1.5393779156823986,
+        "gain_over_better_alternative": -0.1821593860912385,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.2,
+        "s": 0.75,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 2.1021896231023645,
+        "gain_over_better_alternative": 0.3806523213287274,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.2,
+        "s": 1.0,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 2.6962541559124853,
+        "gain_over_better_alternative": 0.9747168541388482,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.2,
+        "s": 1.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 1.721537301773637,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 3.881199710234748,
+        "gain_over_better_alternative": 2.159662408461111,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.5,
+        "s": 0.25,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 4.303843254434094,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 2.978981338148956,
+        "gain_over_better_alternative": -1.3248619162851378,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.5,
+        "s": 0.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 4.303843254434094,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 3.0506939639484623,
+        "gain_over_better_alternative": -1.2531492904856316,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.5,
+        "s": 0.75,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 4.303843254434094,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 3.4062291552024755,
+        "gain_over_better_alternative": -0.8976140992316184,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.5,
+        "s": 1.0,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 4.303843254434094,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 3.898943160023552,
+        "gain_over_better_alternative": -0.4049000944105421,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.5,
+        "s": 1.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 4.303843254434094,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 4.990432755298434,
+        "gain_over_better_alternative": 0.6865895008643399,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 2.0,
+        "s": 0.25,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 8.607686508868188,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 5.977961661147119,
+        "gain_over_better_alternative": -2.629724847721069,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 2.0,
+        "s": 0.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 8.607686508868188,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 5.979357297662432,
+        "gain_over_better_alternative": -2.628329211205756,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 2.0,
+        "s": 0.75,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 8.607686508868188,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 6.0602692170590124,
+        "gain_over_better_alternative": -2.5474172918091753,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 2.0,
+        "s": 1.0,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 8.607686508868188,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 6.31597940588306,
+        "gain_over_better_alternative": -2.2917071029851277,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 2.0,
+        "s": 1.5,
+        "estimate_error_sd": 0.5,
+        "roll_out_at_once_net_value": 8.607686508868188,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 7.133163038663647,
+        "gain_over_better_alternative": -1.4745234702045407,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      }
+    ],
+    "negative_gain_cells": 14,
+    "base_grid_cells": 30,
+    "alternative_error_cases_m1_s075": [
+      {
+        "m": 1.0,
+        "s": 0.75,
+        "estimate_error_sd": 0.25,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 1.600227344510301,
+        "gain_over_better_alternative": 1.600227344510301,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.0,
+        "s": 0.75,
+        "estimate_error_sd": 1.0,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 1.0047217471877725,
+        "gain_over_better_alternative": 1.0047217471877725,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.0,
+        "s": 0.75,
+        "estimate_error_sd": 2.0,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 0.5796730442384008,
+        "gain_over_better_alternative": 0.5796730442384008,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      },
+      {
+        "m": 1.0,
+        "s": 0.75,
+        "estimate_error_sd": 5.0,
+        "roll_out_at_once_net_value": 0.0,
+        "never_net_value": 0.0,
+        "test_then_decide_net_value": 0.23334614684217633,
+        "gain_over_better_alternative": 0.23334614684217633,
+        "interval": null,
+        "interval_reason": "Exact expected values under the specified normal model; no sampling or Monte Carlo uncertainty."
+      }
+    ]
+  },
+  "E_what_can_be_tested": {
+    "eligible_councils_2014": 179,
+    "council_window_sd_values": [
+      0.06609237614369207,
+      0.05682711158365011,
+      0.04936432483189921,
+      0.04731171540338542,
+      0.045040092477098205,
+      0.05344534755128896,
+      0.050742794291983424,
+      0.05088627348052772,
+      0.05180813417631029,
+      0.04920977235421237,
+      0.05260668584458755,
+      0.05934112560781815,
+      0.05914272735498579,
+      0.06572874909957882,
+      0.06855112162303195,
+      0.06444788673489214,
+      0.0736226662395567,
+      0.0663469444388541,
+      0.05933505669882658,
+      0.057426535547158826,
+      0.054855764681528765
+    ],
+    "entries": [
+      {
+        "case": "whole_councils",
+        "support_per_unit_gbp": 50726256.983240224,
+        "yearly_output_per_unit_gbp": 4243230320.357542,
+        "sd": 0.05724443838880321,
+        "units_per_arm_raw": 8998.630847693195,
+        "units_per_arm_ceiling": 8999,
+        "total_support_one_arm_gbp_using_ceiling": 456485586592.1788,
+        "interval": null,
+        "interval_reason": "Deterministic formula evaluated on the supplied data or constants."
+      },
+      {
+        "case": "small_area_projects",
+        "support_per_unit_gbp": 7500000.0,
+        "yearly_output_per_unit_gbp": 224812303.41783613,
+        "sd": 0.20095664970918833,
+        "units_per_arm_raw": 14239.824905867836,
+        "units_per_arm_ceiling": 14240,
+        "total_support_one_arm_gbp_using_ceiling": 106800000000.0,
+        "interval": null,
+        "interval_reason": "Deterministic formula evaluated on the supplied data or constants."
+      },
+      {
+        "case": "vouchers",
+        "support_per_unit_gbp": 565.62,
+        "yearly_output_per_unit_gbp": 270550.0,
+        "sd": 0.8964325127972544,
+        "units_per_arm_raw": 72154433.72558884,
+        "units_per_arm_ceiling": 72154434,
+        "total_support_one_arm_gbp_using_ceiling": 40811990959.08,
+        "interval": null,
+        "interval_reason": "Deterministic formula evaluated on the supplied data or constants."
+      },
+      {
+        "case": "grants_Y_250000",
+        "support_per_unit_gbp": 314573.4597156398,
+        "yearly_output_per_unit_gbp": 250000.0,
+        "sd": 0.8964325127972544,
+        "units_per_arm_raw": 199.1834822962365,
+        "units_per_arm_ceiling": 200,
+        "total_support_one_arm_gbp_using_ceiling": 62914691.94312797,
+        "interval": null,
+        "interval_reason": "Deterministic formula evaluated on the supplied data or constants."
+      },
+      {
+        "case": "grants_Y_1000000",
+        "support_per_unit_gbp": 314573.4597156398,
+        "yearly_output_per_unit_gbp": 1000000.0,
+        "sd": 0.8964325127972544,
+        "units_per_arm_raw": 3186.935716739784,
+        "units_per_arm_ceiling": 3187,
+        "total_support_one_arm_gbp_using_ceiling": 1002545616.1137441,
+        "interval": null,
+        "interval_reason": "Deterministic formula evaluated on the supplied data or constants."
+      },
+      {
+        "case": "grants_Y_2500000",
+        "support_per_unit_gbp": 314573.4597156398,
+        "yearly_output_per_unit_gbp": 2500000.0,
+        "sd": 0.8964325127972544,
+        "units_per_arm_raw": 19918.348229623658,
+        "units_per_arm_ceiling": 19919,
+        "total_support_one_arm_gbp_using_ceiling": 6265988744.0758295,
+        "interval": null,
+        "interval_reason": "Deterministic formula evaluated on the supplied data or constants."
+      }
+    ]
+  },
+  "ambiguities": [
+    {
+      "issue": "Confidence-interval convention was not stated.",
+      "choice": "Use two-sided normal 95% intervals for HC3 regression estimates and 95% Wilson binomial intervals for simulated detection proportions."
+    },
+    {
+      "issue": "The two changed council codes could be treated as old or new identifiers.",
+      "choice": "Normalize E08000016 to E08000038 and E08000019 to E08000039 in both the workbook data and mapping before joining."
+    },
+    {
+      "issue": "The scale of the prior-growth control was not explicit.",
+      "choice": "Use 100 times the log change, matching the response scale; rescaling this control does not change the dose coefficient or fit."
+    },
+    {
+      "issue": "The conversion from a log-growth coefficient to GBP could be exact or a marginal approximation, and the mean could be weighted.",
+      "choice": "Use the specified mean of areas as the unweighted partnership mean and the marginal conversion q = beta times mean end-year GDP per head divided by 10,000."
+    },
+    {
+      "issue": "The placebo residual-shuffle construction did not say whether to retain fitted values or how to translate q into growth.",
+      "choice": "Retain fitted growth from the starting-level-only regression, permute its residuals, and add each area's exact induced growth, 100*log(1 + q*award_per_head/end-year_GDP_per_head), using the fixed 2014 award dose."
+    },
+    {
+      "issue": "Whether placebo simulations should use independent shuffles for each q was unstated.",
+      "choice": "Use the same 150 residual permutations for all q values within a window, reducing Monte Carlo noise in comparisons."
+    },
+    {
+      "issue": "No random seed was given.",
+      "choice": "Use NumPy generator seed 20261223, with separate spawned streams for B, C, and C2."
+    },
+    {
+      "issue": "The council eligibility phrase 'always had more than 20,000 people' did not identify the year span.",
+      "choice": "Interpret always as every supplied year, 1998-2024. For each simulated start year, form the median among those always-large councils, then require candidate population above 20,000 in that start year and GDP per head at or below the median."
+    },
+    {
+      "issue": "C and E did not say whether 'councils' meant only councils in the partnership mapping or every local authority in the workbook.",
+      "choice": "Use all 361 local authorities in the workbook for C and E. Use the 296 mapped councils only when constructing the 38 partnership aggregates for A and B."
+    },
+    {
+      "issue": "Sharing council funds 'equally per head' could refer to equal council awards or equal resident awards.",
+      "choice": "Allocate the GBP 4.54bn in proportion to funded councils' start-year populations, yielding one common per-resident award among funded councils."
+    },
+    {
+      "issue": "How the true council effect enters log GDP growth was unstated.",
+      "choice": "Add q times award per resident to end-year annual GDP per head, so the added log growth is log(1 + q*award_per_head/end-year_GDP_per_head). Population for allocating support is measured at the window start."
+    },
+    {
+      "issue": "Random-year sampling and non-divisible funded counts were not specified.",
+      "choice": "Sample integer start years 1999-2019 uniformly; sample councils without replacement; fund exactly floor(N/2) or floor(N/4), with at least one funded council."
+    },
+    {
+      "issue": "The phrase '50, 100, 150 or all if fewer' could mean a separate all-council scenario.",
+      "choice": "Treat 50, 100, and 150 as the requested N scenarios and cap each at all eligible councils if fewer; do not add a fourth all-council scenario."
+    },
+    {
+      "issue": "C2 did not state a simulation count, sampling scheme, or cutoff reference distribution.",
+      "choice": "Use 1,500 draws as in C, sample n eligible areas without replacement and exactly floor(n/2) treated, add extra jobs to 2019 before taking logs, use the Welch unequal-variance statistic, and apply the specified one-sided t > 1.96 rule as a fixed normal cutoff."
+    },
+    {
+      "issue": "In D, 'error 0.5' could be a variance or standard deviation, and cost timing was not explicit.",
+      "choice": "Treat error as the estimate's standard deviation. Compute exact normal-model expected values; charge the one-off 0.02 test cost undiscounted in year 1; apply 10% net scale in years 1-3 and full rollout, if selected, in years 4-10."
+    },
+    {
+      "issue": "The meaning of 'spread' and 'sd from C2' in E was not defined.",
+      "choice": "Use the sample standard deviation (ddof=1) of five-year log growth. For councils, fix the eligibility set using 2014 as instructed and average the 21 window-specific SDs. For small areas, use the sample SD of log job growth among areas above 500 jobs in both years."
+    },
+    {
+      "issue": "E's formula produces non-integer n and did not say how to report total support.",
+      "choice": "Report the raw n and round up to a whole unit for the headline units per arm; compute total support for one supported arm as ceiling(n) times g."
+    }
+  ]
+}

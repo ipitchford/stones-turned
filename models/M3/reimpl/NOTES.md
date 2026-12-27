@@ -1,0 +1,21 @@
+# M3 independent re-implementation: notes on ambiguities
+
+Written from `models/M3/PREREG.md` and the workbook (incl. Notes sheet) only. Code: `reimpl.py`; output: `results_reimpl.json`. RNG: `numpy.random.default_rng(20261221)` (PCG64), one generator used first for H1 primary then for H1 S1.
+
+## Ambiguities and how they were resolved
+
+1. **Control "ratio within ±5% of its average".** Read as |ratio(t)/mean_t(ratio) − 1| ≤ 5% for every year 1997–2024, with the average taken as the arithmetic mean of the 28 yearly ratios. Correlation is Pearson on the 27 first differences 1997–2024.
+2. **Bootstrap scope of L.** The spec resamples years for slopes; it does not say whether L_band is recomputed per replicate. Primary: L held fixed at its point value (it is defined on a fixed year set). Variant also stored (`ci95_R_variant_L_resampled`): L recomputed from the drawn pre years plus drawn post years ≤ 2019. Classification uses the fixed-L intervals. The two give nearly identical intervals.
+3. **Degenerate bootstrap draws** (fewer than two distinct years, slope undefined) would be redrawn; none occurred.
+4. **Bootstrap for S1.** The same procedure with post = 2010–2024 (15 years resampled); L still from 1997–2019 ex 2008–09 as the spec defines it once.
+5. **L_T is near zero and negative.** P1–P4 are negative in most years, so Σ_{q≤10} Q̄_q < 0 and L_T = −0.0022. R_T = S_T / L_T is therefore numerically degenerate (huge, sign-flipped). The spec does not anticipate this; it was computed exactly as written and flagged, not altered. The classification rule was applied mechanically.
+6. **H1 when D is small.** D > 0, so H1 is "applicable" per the rule, but D (≈ £16/job/yr in the primary period) is small relative to individual d_q, so all S and R are ratios with a near-zero denominator; the bootstrap interval for D spans zero. The spec only has a D ≤ 0 rule; no other handling was applied.
+7. **H2 t-intervals.** OLS with classical standard errors, t critical value with n − 2 df (8 for 2010–2019, 19 for 1997–2019 ex 2008–09). No autocorrelation correction (none specified).
+8. **H2 P5/P15 sensitivity.** Tail point = (P5 + P15)/2 (levels averaged, then logged), used in place of P10 in log(P50/P10). All values positive. Applied to both periods. Not applied to log(P90/P50).
+9. **H3/H4 "endpoint averages".** Endpoint means m_i and employees n_i are each averaged over the three endpoint years; s_i = n̄_i / Σ n̄_j over included groups. The shift-share is on the employment-weighted mean of included groups; within + between + cross equals its change exactly.
+10. **Exclusion rule scope.** Applied per comparison: a section is dropped from a comparison if any of its six endpoint years is suppressed. So A is dropped from pre (1997–99 suppressed) but not post; H and L (2006 suppressed) are dropped from both, because 2005–07 is an endpoint in both. A non-spec sensitivity (`NONSPEC_sens_*`) keeps H and L, averaging over the endpoint years that are reported.
+11. **"Its employment share" for excluded sections.** Reported as section employees / Table 1 total employees in each endpoint year where the section is reported, plus their mean. For A in the pre comparison, the share comes from post-endpoint years only (it is suppressed in all pre-endpoint years).
+12. **Reconstruction check.** Done per endpoint year (included groups only, that year's n and m) against Table 1 mean KP EW, and also for the endpoint averages. Flag if |gap| > 5% in any endpoint year. Note 3 says trimming is "within the relevant grouping for each table", so section and band means are trimmed differently from the whole-sample mean; this, and the omitted sections (included sections cover ≈ 92–93% of Table 1 employees), are expected sources of gap. H3 fails the 5% check (max ≈ 19%, pre-2008 years); H4 passes (max 4.85%, 2019).
+13. **Table 1 change reported for comparison.** Table 1 endpoint-average means are reported beside the reconstructed totals; the shift-share itself uses the reconstructed aggregate.
+14. **1–9 band "relative mean productivity".** Reported both relative to the band-weighted reconstructed mean and relative to Table 1's mean.
+15. **Bands for H1.** T = P1–P10, M = P11–P89, U = P90–P99 as written; S_band uses the 1/99 factor so S_T + S_M + S_U = 1.

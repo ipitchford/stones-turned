@@ -1,0 +1,81 @@
+{
+ "councils": 308,
+ "winners": 140,
+ "equal": {
+  "actual": 51.11980856302964,
+  "random": 59.64048888170482,
+  "random_lo": 56.81278521549964,
+  "random_hi": 62.40237200520115,
+  "best": 33.63099837355557
+ },
+ "category1": {
+  "actual": 42.549311602634376,
+  "random": 73.70245799114416,
+  "random_lo": 68.27619048111347,
+  "random_hi": 78.87844389092749,
+  "best": 18.636172448515264
+ },
+ "gdp": {
+  "actual": 48.161406212959236,
+  "random": 65.39325381964095,
+  "random_lo": 60.668210213373285,
+  "random_hi": 69.8731805720819,
+  "best": 13.331433828425753
+ },
+ "winners_equal_per_head": 46.35024295283707,
+ "nothing_under_gdp_formula_pct": 28.8961038961039,
+ "areas38": {
+  "equal": 25.951508321189138,
+  "gdp_2019": 24.270045137198185,
+  "gdp_2014": 25.188907012074946,
+  "local_growth_fund_gdp": 37.61699403388131,
+  "local_growth_fund_equal": 16.024936651758846,
+  "equal_random": 25.459773035720197,
+  "equal_random_ci": [
+   19.788505100667646,
+   31.27903194657608
+  ]
+ },
+ "taper": {
+  "constant": {
+   "5": {
+    "moved_a_year": 0.28932645598697443,
+    "largest_one_area": 1.4368802009420403
+   },
+   "10": {
+    "moved_a_year": 0.356431720789129,
+    "largest_one_area": 1.0243197557677775
+   }
+  },
+  "current": {
+   "5": {
+    "moved_a_year": 0.19120760421978847,
+    "largest_one_area": 0.6234019419025336
+   },
+   "10": {
+    "moved_a_year": 0.3613187848120782,
+    "largest_one_area": 1.3225659010108248
+   }
+  }
+ },
+ "same_years_2003": {
+  "constant": {
+   "cutoff_from_1998": 0.6070165444107907,
+   "cutoff_from_2003": 0.3078906415840998,
+   "five_year_scale_from_2003": 1.0215393668523463,
+   "largest_one_area": {
+    "cutoff": 4.535686845049767,
+    "five_year_scale": 1.140950876338298
+   }
+  },
+  "current": {
+   "cutoff_from_1998": 0.10123035505465942,
+   "cutoff_from_2003": 0.0959934169040518,
+   "five_year_scale_from_2003": 0.9830662072288752,
+   "largest_one_area": {
+    "cutoff": 0.07758754497880771,
+    "five_year_scale": 0.9184628040915771
+   }
+  }
+ }
+}

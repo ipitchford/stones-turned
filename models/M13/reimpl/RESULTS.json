@@ -1,0 +1,511 @@
+{
+  "metadata": {
+    "model": "M13 blind replication",
+    "seed": 20261223,
+    "draws": 200000,
+    "rng": "numpy.random.Generator(PCG64)",
+    "quantile_method": "numpy default linear interpolation",
+    "inputs_independent": true,
+    "units_for_modeled_amounts": "GBP billion per year",
+    "input_sha256": {
+      "SPEC.md": "45a871a2bd5a079d25bf184bb84c3f2271e472c8f187e06936b5a10b458dd96d",
+      "data/councils.csv": "0630b7956509b8f1e669ae2acafbe8dc49236d75fbbb525aa6f0ed956d3a67fc",
+      "data/gdp_local_authority.xlsx": "4b58a8d59fa3af29c976b1a9625326612887b505869d3a2da7b7cb5a074a0603"
+    },
+    "self_tests": "passed before input loading and simulation"
+  },
+  "input_derived": {
+    "councils": {
+      "number_of_councils": 285,
+      "counts": {
+        "no_plan": 4,
+        "older_plan": 196,
+        "current_plan": 85
+      },
+      "homes": {
+        "no_plan": 299462,
+        "older_plan": 16417073,
+        "no_or_older_plan_combined": 16716535
+      },
+      "cutoff": "2021-12-23"
+    },
+    "gdp": {
+      "local_authority_rows": 361,
+      "uk_gdp_2024_gbp_bn": 2858.86570914,
+      "method": "sum(Table 6 population 2024 * Table 7 GDP per head 2024) / 1e9"
+    }
+  },
+  "scenarios": {
+    "random_independent_shares": {
+      "lines_gbp_bn_per_year": {
+        "P1": {
+          "p05": -1.061654224576105,
+          "median": 1.2454436424532924,
+          "p95": 3.54832721961899,
+          "median_pct_uk_gdp": 0.04356425831655958
+        },
+        "P2": {
+          "p05": 0.9916821982831561,
+          "median": 3.7006373982532867,
+          "p95": 6.41006461617003,
+          "median_pct_uk_gdp": 0.1294442542866593
+        },
+        "P3": {
+          "p05": 0.19274150892513642,
+          "median": 1.9694526988389423,
+          "p95": 4.585275147514414,
+          "median_pct_uk_gdp": 0.06888930433291986
+        },
+        "P4": {
+          "p05": 0.08004356825283027,
+          "median": 0.7938916385140671,
+          "p95": 1.506765655603883,
+          "median_pct_uk_gdp": 0.02776946241217061
+        },
+        "P5": {
+          "p05": 0.33578789809843473,
+          "median": 3.361322437995148,
+          "p95": 6.363514636889839,
+          "median_pct_uk_gdp": 0.11757538758287099
+        }
+      },
+      "total_P1_to_P5_gbp_bn_per_year": {
+        "p05": 5.910006643203492,
+        "median": 11.18387093655962,
+        "p95": 16.533140646484387,
+        "median_pct_uk_gdp": 0.39119959013128797
+      }
+    },
+    "shares_fixed_0_1": {
+      "lines_gbp_bn_per_year": {
+        "P1": {
+          "p05": -1.061654224576105,
+          "median": 1.2454436424532924,
+          "p95": 3.54832721961899,
+          "median_pct_uk_gdp": 0.04356425831655958
+        },
+        "P2": {
+          "p05": 0.9916821982831561,
+          "median": 3.7006373982532867,
+          "p95": 6.41006461617003,
+          "median_pct_uk_gdp": 0.1294442542866593
+        },
+        "P3": {
+          "p05": 0.2580042631417786,
+          "median": 0.4201757830046583,
+          "p95": 0.5817884712168222,
+          "median_pct_uk_gdp": 0.014697289965783492
+        },
+        "P4": {
+          "p05": 0.1584,
+          "median": 0.1584,
+          "p95": 0.1584,
+          "median_pct_uk_gdp": 0.005540658992606186
+        },
+        "P5": {
+          "p05": 0.67,
+          "median": 0.67,
+          "p95": 0.67,
+          "median_pct_uk_gdp": 0.023435868213675153
+        }
+      },
+      "total_P1_to_P5_gbp_bn_per_year": {
+        "p05": 2.638869793617078,
+        "median": 6.189526998746601,
+        "p95": 9.750361674963239,
+        "median_pct_uk_gdp": 0.2165028941009099
+      }
+    },
+    "shares_fixed_0_5": {
+      "lines_gbp_bn_per_year": {
+        "P1": {
+          "p05": -1.061654224576105,
+          "median": 1.2454436424532924,
+          "p95": 3.54832721961899,
+          "median_pct_uk_gdp": 0.04356425831655958
+        },
+        "P2": {
+          "p05": 0.9916821982831561,
+          "median": 3.7006373982532867,
+          "p95": 6.41006461617003,
+          "median_pct_uk_gdp": 0.1294442542866593
+        },
+        "P3": {
+          "p05": 1.2900213157088931,
+          "median": 2.1008789150232916,
+          "p95": 2.9089423560841103,
+          "median_pct_uk_gdp": 0.07348644982891747
+        },
+        "P4": {
+          "p05": 0.792,
+          "median": 0.792,
+          "p95": 0.792,
+          "median_pct_uk_gdp": 0.027703294963030926
+        },
+        "P5": {
+          "p05": 3.35,
+          "median": 3.35,
+          "p95": 3.35,
+          "median_pct_uk_gdp": 0.11717934106837576
+        }
+      },
+      "total_P1_to_P5_gbp_bn_per_year": {
+        "p05": 7.529296758653688,
+        "median": 11.188602627702465,
+        "p95": 14.842584743250155,
+        "median_pct_uk_gdp": 0.39136509951942466
+      }
+    }
+  },
+  "actions_gbp_bn_per_year": {
+    "A1": {
+      "p05": 5.03272185582225,
+      "median": 9.207720662792724,
+      "p95": 16.208698379180383,
+      "median_pct_uk_gdp": 0.3220760119426028
+    },
+    "A2": {
+      "p05": 8.867198435362814,
+      "median": 11.432739552014176,
+      "p95": 14.008710870429294,
+      "median_pct_uk_gdp": 0.3999047424810086,
+      "public_cost_gbp_bn_per_year": 20.0,
+      "gain_per_GBP_1bn_public_cost": {
+        "p05": 0.4433599217681407,
+        "median": 0.5716369776007089,
+        "p95": 0.7004355435214646
+      }
+    },
+    "A3": {
+      "p05": 1.640465781898319,
+      "median": 3.5756656513998313,
+      "p95": 5.502646136507511,
+      "median_pct_uk_gdp": 0.12507287907816622,
+      "public_cost_gbp_bn_per_year": 10.935,
+      "gain_per_GBP_1bn_public_cost": {
+        "p05": 0.1500197331411357,
+        "median": 0.3269927436122388,
+        "p95": 0.5032140957025616
+      }
+    }
+  },
+  "comparisons_primary_random_share_model": {
+    "P1_plus_P2_gbp_bn_per_year": {
+      "p05": 1.400800308783406,
+      "median": 4.938760093950972,
+      "p95": 8.493051092753939,
+      "median_pct_uk_gdp": 0.17275243388178044
+    },
+    "P3_to_P5_share_of_mean_total": {
+      "ratio": 0.5582570457497122,
+      "percent": 55.825704574971226,
+      "mc_95ci_low": 0.5576280696305045,
+      "mc_95ci_high": 0.55888602186892,
+      "mc_95ci_low_percent": 55.76280696305045,
+      "mc_95ci_high_percent": 55.888602186892
+    },
+    "action_exceeds_total_P1_to_P5": {
+      "A1": {
+        "count": 71859,
+        "draws": 200000,
+        "probability": 0.359295,
+        "mc_95ci_low": 0.35719497050797056,
+        "mc_95ci_high": 0.3614004345128472
+      },
+      "A2": {
+        "count": 105499,
+        "draws": 200000,
+        "probability": 0.527495,
+        "mc_95ci_low": 0.5253065021570043,
+        "mc_95ci_high": 0.5296824416541797
+      },
+      "A3": {
+        "count": 2426,
+        "draws": 200000,
+        "probability": 0.01213,
+        "mc_95ci_low": 0.011659535343120099,
+        "mc_95ci_high": 0.012619205622065194
+      }
+    },
+    "rank_among_eight_lines": {
+      "tie_draws": 0,
+      "lines": {
+        "P1": {
+          "ranks_first": {
+            "count": 0,
+            "draws": 200000,
+            "probability": 0.0,
+            "mc_95ci_low": 0.0,
+            "mc_95ci_high": 1.920692519040967e-05
+          },
+          "ranks_top_three": {
+            "count": 3669,
+            "draws": 200000,
+            "probability": 0.018345,
+            "mc_95ci_low": 0.01776605663197445,
+            "mc_95ci_high": 0.018942445591130726
+          }
+        },
+        "P2": {
+          "ranks_first": {
+            "count": 15,
+            "draws": 200000,
+            "probability": 7.5e-05,
+            "mc_95ci_low": 4.5453456606938166e-05,
+            "mc_95ci_high": 0.0001237505875446929
+          },
+          "ranks_top_three": {
+            "count": 67498,
+            "draws": 200000,
+            "probability": 0.33749,
+            "mc_95ci_low": 0.3354208048002059,
+            "mc_95ci_high": 0.3395654378346195
+          }
+        },
+        "P3": {
+          "ranks_first": {
+            "count": 0,
+            "draws": 200000,
+            "probability": 0.0,
+            "mc_95ci_low": 0.0,
+            "mc_95ci_high": 1.920692519040967e-05
+          },
+          "ranks_top_three": {
+            "count": 12445,
+            "draws": 200000,
+            "probability": 0.062225,
+            "mc_95ci_low": 0.06117470469229768,
+            "mc_95ci_high": 0.06329211193105279
+          }
+        },
+        "P4": {
+          "ranks_first": {
+            "count": 0,
+            "draws": 200000,
+            "probability": 0.0,
+            "mc_95ci_low": 0.0,
+            "mc_95ci_high": 1.920692519040967e-05
+          },
+          "ranks_top_three": {
+            "count": 4,
+            "draws": 200000,
+            "probability": 2e-05,
+            "mc_95ci_low": 7.777636035442467e-06,
+            "mc_95ci_high": 5.142852087795959e-05
+          }
+        },
+        "P5": {
+          "ranks_first": {
+            "count": 0,
+            "draws": 200000,
+            "probability": 0.0,
+            "mc_95ci_low": 0.0,
+            "mc_95ci_high": 1.920692519040967e-05
+          },
+          "ranks_top_three": {
+            "count": 64954,
+            "draws": 200000,
+            "probability": 0.32477,
+            "mc_95ci_low": 0.3227210539164361,
+            "mc_95ci_high": 0.3268256773425661
+          }
+        },
+        "A1": {
+          "ranks_first": {
+            "count": 59580,
+            "draws": 200000,
+            "probability": 0.2979,
+            "mc_95ci_low": 0.2958995736499388,
+            "mc_95ci_high": 0.2999081897892232
+          },
+          "ranks_top_three": {
+            "count": 196624,
+            "draws": 200000,
+            "probability": 0.98312,
+            "mc_95ci_low": 0.9825460737030379,
+            "mc_95ci_high": 0.9836753677975661
+          }
+        },
+        "A2": {
+          "ranks_first": {
+            "count": 140405,
+            "draws": 200000,
+            "probability": 0.702025,
+            "mc_95ci_low": 0.7000166664346905,
+            "mc_95ci_high": 0.7040255730071863
+          },
+          "ranks_top_three": {
+            "count": 200000,
+            "draws": 200000,
+            "probability": 1.0,
+            "mc_95ci_low": 0.9999807930748098,
+            "mc_95ci_high": 1.0000000000000002
+          }
+        },
+        "A3": {
+          "ranks_first": {
+            "count": 0,
+            "draws": 200000,
+            "probability": 0.0,
+            "mc_95ci_low": 0.0,
+            "mc_95ci_high": 1.920692519040967e-05
+          },
+          "ranks_top_three": {
+            "count": 54806,
+            "draws": 200000,
+            "probability": 0.27403,
+            "mc_95ci_low": 0.2720796029552818,
+            "mc_95ci_high": 0.2759890774224888
+          }
+        }
+      }
+    }
+  },
+  "required_delivery_shares": {
+    "full_delivery_reference_gbp_bn_per_year": {
+      "P3": 4.19825,
+      "P4": 1.584,
+      "P5": 6.7
+    },
+    "targets": {
+      "GBP_1bn_per_year": {
+        "P3": {
+          "share": 0.2381944857976538,
+          "percent": 23.81944857976538
+        },
+        "P4": {
+          "share": 0.6313131313131313,
+          "percent": 63.13131313131313
+        },
+        "P5": {
+          "share": 0.14925373134328357,
+          "percent": 14.925373134328357
+        }
+      },
+      "full_A2_gain": {
+        "P3": {
+          "p05": 2.112117771777006,
+          "median": 2.7232155188505156,
+          "p95": 3.3367976824699084,
+          "p05_percent": 211.21177717770058,
+          "median_percent": 272.3215518850516,
+          "p95_percent": 333.6797682469908
+        },
+        "P4": {
+          "p05": 5.597978810203797,
+          "median": 7.217638606069556,
+          "p95": 8.843883125271018,
+          "p05_percent": 559.7978810203797,
+          "median_percent": 721.7638606069556,
+          "p95_percent": 884.3883125271018
+        },
+        "P5": {
+          "p05": 1.3234624530392258,
+          "median": 1.7063790376140562,
+          "p95": 2.0908523687207903,
+          "p05_percent": 132.3462453039226,
+          "median_percent": 170.63790376140562,
+          "p95_percent": 209.08523687207904
+        }
+      },
+      "full_A3_gain": {
+        "P3": {
+          "p05": 0.39074990338791615,
+          "median": 0.8517038412195156,
+          "p95": 1.310699967011853,
+          "p05_percent": 39.074990338791615,
+          "median_percent": 85.17038412195156,
+          "p95_percent": 131.06999670118532
+        },
+        "P4": {
+          "p05": 1.035647589582272,
+          "median": 2.2573646789140347,
+          "p95": 3.4738927629466607,
+          "p05_percent": 103.56475895822722,
+          "median_percent": 225.73646789140346,
+          "p95_percent": 347.38927629466605
+        },
+        "P5": {
+          "p05": 0.24484563908930132,
+          "median": 0.5336814405074375,
+          "p95": 0.8212904681354495,
+          "p05_percent": 24.48456390893013,
+          "median_percent": 53.36814405074375,
+          "p95_percent": 82.12904681354495
+        }
+      },
+      "GBP_10m_per_year": {
+        "P3": {
+          "share": 0.002381944857976538,
+          "percent": 0.2381944857976538
+        },
+        "P4": {
+          "share": 0.006313131313131313,
+          "percent": 0.6313131313131313
+        },
+        "P5": {
+          "share": 0.0014925373134328358,
+          "percent": 0.1492537313432836
+        }
+      }
+    }
+  },
+  "ambiguities_and_choices": [
+    {
+      "issue": "The second P1 formula uses the word 'homes' after first defining extra homes.",
+      "choice": "Both value terms are applied to the modeled extra homes per year, not to the entire eligible housing stock."
+    },
+    {
+      "issue": "The scale parameter in normal(mean, scale) is not named.",
+      "choice": "The second parameter is treated as the standard deviation for P1 and P2."
+    },
+    {
+      "issue": "Normal distributions permit negative gains.",
+      "choice": "Negative P1 and P2 draws are retained; no truncation or adjustment is made."
+    },
+    {
+      "issue": "'Before 23 December 2021' does not explicitly classify a plan adopted on that date.",
+      "choice": "Older means strictly before 2021-12-23; current means on or after that date. Blank dates alone mean no plan."
+    },
+    {
+      "issue": "UK GDP is not supplied as a single cell and population and GDP-per-head values are rounded.",
+      "choice": "UK GDP 2024 is reconstructed by joining all 361 local-authority rows in Tables 6 and 7 by LA code, multiplying 2024 population by 2024 GDP per head, summing, and converting pounds to GBP billions."
+    },
+    {
+      "issue": "The sensitivity instruction 'repeat with every share fixed' could apply only to P3-P5 or to every downstream statistic.",
+      "choice": "P3-P5 line summaries and the P1-P5 total are repeated at fixed shares of 0.1 and 0.5. Comparisons and ranks use the primary independent-uniform-share model."
+    },
+    {
+      "issue": "The word 'total' in exceedance comparisons could include the A-lines.",
+      "choice": "Total means Total P1 to P5, matching the explicitly requested total immediately before the comparison request."
+    },
+    {
+      "issue": "A2 and A3 costs could be subtracted from their line values.",
+      "choice": "The eight ranked lines are gross modeled annual gains; stated public costs are used only for gain-per-cost calculations and are not subtracted."
+    },
+    {
+      "issue": "'Share of the mean total' could mean mean of draw-level ratios.",
+      "choice": "It is calculated as mean(P3+P4+P5) divided by mean(P1+...+P5), with a delta-method Monte Carlo confidence interval."
+    },
+    {
+      "issue": "Ranking conventions and ties are unspecified.",
+      "choice": "Ranks are descending by gross gain; rank is one plus the number of strictly larger lines. The continuous primary model produced no ties."
+    },
+    {
+      "issue": "'At the middle of their ranges, 100% delivered' is not explicit for each P-line.",
+      "choice": "Full-delivery reference gains use P3's midpoint factor 0.175 and delivery share 1, P4 share 1, and P5 share 1: GBP 4.19825bn, GBP 1.584bn, and GBP 6.7bn."
+    },
+    {
+      "issue": "The final required-share sentence can be read as asking for one or several targets.",
+      "choice": "To avoid dropping a plausible requested quantity, required delivery shares are reported for four targets: GBP 1bn, the full stochastic A2 gain, the full stochastic A3 gain, and GBP 10m a year. Shares above 100% are retained."
+    },
+    {
+      "issue": "'To repay GBP 10m a year' does not state financing mechanics.",
+      "choice": "It is treated as an annual gain target of GBP 0.01bn, with no discounting, interest, or repayment horizon."
+    },
+    {
+      "issue": "The requested meaning of 'intervals' outside the explicitly requested line percentiles is unspecified.",
+      "choice": "Amounts and ratios receive 5th/50th/95th model percentiles; simulated probabilities receive 95% Wilson Monte Carlo confidence intervals; fixed counts and deterministic targets have no sampling interval."
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+ "schemaVersion": "1.0",
+ "note": "Drawn up when the report was published. The searches read the first results of each query and are not proof that something is new. The report does not claim to be first on any subject.",
+ "contributionMap": [
+  {
+   "claim": "The estimate for 72 districts in 12 mayoral combined authorities of how output per hour changed relative to other districts, 2006 to 2024",
+   "unit": "statement",
+   "paperLocation": "Chapter 3, Mayors; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "mayoral combined authority devolution productivity difference-in-differences England",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "combined authorities devolution deals effect economic growth causal England",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "causal effect of mayoral devolution on productivity in England",
+     "corpus": "general web search"
+    }
+   ],
+   "closestPriorWork": "Sweeney (Urban Studies 63(9), 2026) studied GDP per head in the 37 districts of the six areas created in 2017 and found that it grew no faster than expected. Alonso and Andrews (2024) and Raja and Larsson (2025) studied the earlier City Deals. All three are cited in Chapter 3. This report covers more areas and later years and uses output per hour.",
+   "verdict": "partially-known-cited"
+  },
+  {
+   "claim": "The calculation of how often a trial would recognise a good programme if £4.5 billion were shared out by lot, and of what a trial before spending is worth",
+   "unit": "statement",
+   "paperLocation": "Chapter 10; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "statistical power evaluation place-based policy local growth fund minimum detectable effect",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "value of information trial before rollout business support programme",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "The feasibility study for the government (cited in Chapter 3) found that a full evaluation of the Local Growth Fund was not possible, because of missing records and the lack of areas for comparison. No published calculation of statistical power for the fund was found in the searches made.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "The comparison of awards from the first two rounds of the Levelling Up Fund with three formulas and with awards at random",
+   "unit": "statement",
+   "paperLocation": "Chapter 9; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "Levelling Up Fund allocation need formula comparison bidding deprivation",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "competitive funding local government England allocation need Levelling Up Fund analysis",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "Camacho, Webb, Bower and Munford (Regional Studies, Regional Science, 2023, doi 10.1080/21681376.2023.2200529) compared the Community Renewal Fund, an earlier and smaller fund, with expected shares based on an index of resilience, by region. The abstract was read. No comparison with formulas and with random awards for the Levelling Up Fund was found.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "The estimate of how refusals and building changed after 322 planning authorities adopted a local plan",
+   "unit": "statement",
+   "paperLocation": "Chapter 11; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "local plan adoption housing supply planning refusals England causal effect",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "local plans England staggered difference-in-differences housing permissions",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "local plan adoption housebuilding effect England",
+     "corpus": "general web search"
+    }
+   ],
+   "closestPriorWork": "Correlations between local plans and building have been published, for example by the Competition and Markets Authority. Drayton, Levell and Sturrock (IFS, 2025, doi 10.1920/wp.ifs.2025.0425) estimate how local supply responds to prices and how that varies with past refusals, but not the effect of adopting a plan. The abstract was read.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "The comparison of six ways of spreading 1.5 million homes across England by their effect on output",
+   "unit": "statement",
+   "paperLocation": "Chapter 11; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "where to build homes productivity location housing England aggregate output spatial model",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "housing supply location agglomeration gains planning reform UK output",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "Hsieh and Moretti (American Economic Journal: Macroeconomics, 2019) estimate the cost of housing limits in productive cities in the United States. Gray (Land, 2025, doi 10.3390/land14091710) compares England's housing targets with productivity and affordability by place. The abstracts were read. No estimate for England that holds the number of homes fixed was found.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "The estimate that England's eight largest cities after London fall short of the productivity expected of their size by an amount worth £30 billion to £86 billion a year",
+   "unit": "statement",
+   "paperLocation": "Chapter 9; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "UK second cities productivity agglomeration shortfall compared with European cities functional urban areas",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "Birmingham Manchester productivity gap city size agglomeration UK compared France Germany",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "That large British cities outside London are less productive than their size would suggest is well known, and Chapter 9 cites earlier work. The range given here, and the finding that it could be no more than chance, come from this report's own calculation.",
+   "verdict": "partially-known-cited"
+  },
+  {
+   "claim": "The change over three years in the published cost and end dates of major projects, from 14 yearly lists",
+   "unit": "statement",
+   "paperLocation": "Chapter 11; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "Government Major Projects Portfolio cost overrun schedule slippage analysis",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "reference class forecasting UK government major projects cost growth GMPP",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "Zhang (Journal of Innovation and Development 17(3), 2026) follows the same lists from year to year, finds that the typical change is nil with a few very large ones, and points out that the lists give approved costs and not forecasts. It is cited in Chapter 11. The two were done separately, and this report's figures cover three-year changes.",
+   "verdict": "partially-known-cited"
+  },
+  {
+   "claim": "The timing of decisions on major infrastructure and of end dates (Chapter 6), the test for a lengthening tail of weak firms (Chapter 5) and the comparison of areas that took over the adult education budget (Chapter 7)",
+   "unit": "statement",
+   "paperLocation": "Chapters 5, 6 and 7; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "productivity dispersion UK firms bottom percentile 1997 2024 laggard firms",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "long tail unproductive firms UK trend",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "adult education budget devolution participation effect England",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "devolved adult skills budget evaluation combined authorities participation",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "The government has published average times for the first and the ONS figures for the second, and the chapters cite them. No comparison of participation in devolved and other areas was found.",
+   "verdict": "partially-known-cited"
+  },
+  {
+   "claim": "The estimate of what two of the recommendations could be worth beside decisions already taken",
+   "unit": "statement",
+   "paperLocation": "Chapter 8; Annex C",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "Heseltine \"No Stone Unturned\" review recommendations implementation assessment",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "Heseltine review No Stone Unturned growth policy evaluation local enterprise partnerships",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "Heseltine review ten years on evaluation of recommendations",
+     "corpus": "general web search"
+    }
+   ],
+   "closestPriorWork": "The parts come from the Office for Budget Responsibility, the National Infrastructure Commission and the National Energy System Operator, and are cited. No later assessment of all the main proposals of 2012 was found.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "A report in which every statement is tied to a passage, checked by program for words, numbers and limits, and read by two AI models from different companies with planted errors",
+   "unit": "method",
+   "paperLocation": "Annex B; verify/check_report.py",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "sentence-level citation verification report large language model claim source entailment",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "automated claim verification policy report provenance every sentence AI-generated",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "The parts are known. Gao and others (EMNLP 2023) measure how well language models support text with citations, and Kumar and Nalwa (2026, doi 10.66977/xsci.2611.006x) audit the citations of AI-written briefs and find that few hold up. The abstracts were read. No published policy report that applies the whole procedure to every sentence was found; no claim to be the first is made.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "Two dated tests for each recommendation, one of whether it was carried out and one of whether it worked, with what would count as failure",
+   "unit": "method",
+   "paperLocation": "Chapters 9 to 14; the full tests",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "policy recommendations with pre-specified success criteria falsifiable policy tests government strategy",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    },
+    {
+     "date": "2026-12-27",
+     "query": "pre-registered tests for policy proposals stop rules",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "Fixing success criteria before an evaluation is standard practice in trials and is recommended in official guidance. Nothing in the first results applied it to a whole set of policy recommendations.",
+   "verdict": "new-in-bounded-search"
+  },
+  {
+   "claim": "The record of evidence: every statement with its passages, exceptions and readers, as data",
+   "unit": "object",
+   "paperLocation": "evidence/",
+   "searches": [
+    {
+     "date": "2026-12-27",
+     "query": "automated claim verification policy report provenance every sentence AI-generated",
+     "corpus": "OpenAlex, title and abstract search; first results of each query read"
+    }
+   ],
+   "closestPriorWork": "As for the method above.",
+   "verdict": "new-in-bounded-search"
+  }
+ ],
+ "sourcesReadInFull": [
+  {
+   "citation": "Michael Heseltine, No Stone Unturned in Pursuit of Growth (2012)",
+   "usedFor": "the proposals and Annex A",
+   "readWhat": "the whole report",
+   "date": "2026-12-20",
+   "evidenceLocator": "evidence/statements.jsonl, passages S0001"
+  },
+  {
+   "citation": "Jose Manuel Alonso and Rhys Andrews, Can City Deals improve economic performance? Evidence from England (2024)",
+   "usedFor": "Chapter 3, City Deals",
+   "readWhat": "the whole accepted manuscript",
+   "date": "2026-12-20",
+   "evidenceLocator": "evidence/statements.jsonl, passages S0011"
+  },
+  {
+   "citation": "Sanjay I. Raja and Johan P. Larsson, Have City Deals delivered higher productivity in England? (2025)",
+   "usedFor": "Chapter 3, City Deals",
+   "readWhat": "the whole article",
+   "date": "2026-12-20",
+   "evidenceLocator": "evidence/statements.jsonl, passages S0030"
+  },
+  {
+   "citation": "Nicholas Patrick Sweeney, Devolution and economic growth in England's City Regions (2026)",
+   "usedFor": "Chapter 3, Mayors",
+   "readWhat": "the text of the article on the publisher's page, without the formulas and the figures in the tables",
+   "date": "2026-12-27",
+   "evidenceLocator": "evidence/statements.jsonl, passages S0167"
+  },
+  {
+   "citation": "Yuxin Zhang, Baseline Drift and Schedule Slippage in the UK Government Major Projects Portfolio, 2012-2026 (2026)",
+   "usedFor": "Chapter 11, major projects",
+   "readWhat": "the whole article",
+   "date": "2026-12-27",
+   "evidenceLocator": "evidence/statements.jsonl, passages S0168"
+  },
+  {
+   "citation": "The other works cited, 145 of 160 read in full in all",
+   "usedFor": "the rest of the report",
+   "readWhat": "SOURCES.md says which were read in part",
+   "date": "2026-12-27",
+   "evidenceLocator": "evidence/sources.json"
+  }
+ ],
+ "limitationTriage": [
+  {
+   "limitation": "No outside expert has reviewed the report",
+   "closingQuestion": "Would an expert in each field accept its reading of the evidence?",
+   "triedOrSearched": "review by AI models from two companies; planted errors",
+   "estimatedCost": "weeks of expert time",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "It needs people from outside the project.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The two readers of each statement are AI models and may share a blind spot",
+   "closingQuestion": "Do people find faults in a random sample that both models passed?",
+   "triedOrSearched": "planted errors, nearly all of which were caught",
+   "estimatedCost": "about two days of a careful reader's time for 150 statements",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "It needs human readers. The record is published so that anyone can do it.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The choice of sources is a judgement and not a systematic review",
+   "closingQuestion": "Has a better or contrary study been missed?",
+   "triedOrSearched": "two searches for policies that work, separate ones for each analysis, and dated searches on 27 December 2026, which added two papers",
+   "estimatedCost": "months for a systematic review of each chapter",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "The scope is too wide for a systematic review.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "15 of the 160 works were read in part",
+   "closingQuestion": "Does an unread part change what is cited?",
+   "triedOrSearched": "the parts that bear on the statement were read, and the list of sources names them",
+   "estimatedCost": "several days",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "Most are long books, laws or evaluations of which only one part bears on the subject.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "Whether mayors raise growth is not settled by the comparison made here",
+   "closingQuestion": "Can the effect of a mayor be told apart from that of the deal?",
+   "triedOrSearched": "two checks that avoid the smoothing of the official figures; three ways of averaging",
+   "estimatedCost": "needs new areas to start at different times",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "The mayor and the deal arrived together. Recommendation 9.4 asks for a design that could settle it.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The shortfall of the big cities may be chance",
+   "closingQuestion": "Does the gap survive with better figures for cities?",
+   "triedOrSearched": "a check without towns near London, a second method, and the same sum for five other countries",
+   "estimatedCost": "new data",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "The figures that would settle it do not exist.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "77% of the value given to the two recommendations rests on judgement",
+   "closingQuestion": "How much cost and delay do steady budgets and strict checks prevent?",
+   "triedOrSearched": "every share from nothing to all was given the same chance",
+   "estimatedCost": "an evaluation over several years",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "Nobody has measured it. Recommendation 11.3 sets a test.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "The corrections made after the second review of seven analyses have not been rebuilt from a written plan",
+   "closingQuestion": "Would a fresh rebuild give the same corrected figures?",
+   "triedOrSearched": "the corrections were compared with the reviewer's own figures and run again from a clean copy",
+   "estimatedCost": "about a day",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "The main results had been rebuilt and the corrections agreed with the reviewer's separate programs.",
+   "whyNotClosedNow": ""
+  },
+  {
+   "limitation": "An employment figure in the analysis of mayors differs by 0.02 of a percentage point between the original and the rebuild",
+   "closingQuestion": "What causes the difference?",
+   "triedOrSearched": "both programs were compared",
+   "estimatedCost": "unknown",
+   "cheap": false,
+   "decision": "OPEN",
+   "reasonOpen": "The difference is too small to affect what the report says.",
+   "whyNotClosedNow": ""
+  }
+ ],
+ "extensionScout": {
+  "by": "Evidence Press (AI-assisted)",
+  "date": "2026-12-27",
+  "proposals": [
+   "run the first tests when their dates come round and publish the result",
+   "have people judge a random sample of the statements",
+   "repeat the analysis of mayors when the areas that sign deals in 2027 and 2028 have results"
+  ],
+  "actions": [
+   "the statements, passages and tests are published as data so that each can be done by anyone",
+   "none of the three was started for this release"
+  ]
+ }
+}

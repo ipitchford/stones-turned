@@ -1,0 +1,3331 @@
+{
+  "metadata": {
+    "model": "M11 blind rebuild",
+    "random_seed": 20261223,
+    "bootstrap_resamples": 5000,
+    "random_reassignments": 999,
+    "self_tests": "passed before supplied data were analysed",
+    "input_scope": [
+      "SPEC.md",
+      "data/"
+    ]
+  },
+  "section_1_money_that_would_move": {
+    "metric": "100 times half the sum of absolute differences between actual and formula shares",
+    "levelling_up_fund": {
+      "all_available_universe": {
+        "councils": 315,
+        "actual_award_total_gbp": 2934766803.4500003,
+        "excluded": [
+          "E06000053 Isles of Scilly, as specified"
+        ]
+      },
+      "equal_per_head": {
+        "estimate": 51.63417960124459,
+        "interval_95_percent": [
+          46.76564623209345,
+          57.09925845656535
+        ],
+        "interval_method": "percentile bootstrap, 5000 resamples of councils"
+      },
+      "category_1_population": {
+        "estimate": 42.84602176123542,
+        "interval_95_percent": [
+          37.655491136805836,
+          48.315505266302516
+        ],
+        "interval_method": "percentile bootstrap, 5000 resamples of councils"
+      },
+      "gdp_shortfall_2019": {
+        "estimate": 47.14671488205751,
+        "interval_95_percent": [
+          41.956058518275604,
+          52.823733159039
+        ],
+        "interval_method": "percentile bootstrap, 5000 resamples of GDP-complete councils",
+        "universe": {
+          "councils": 291,
+          "actual_award_total_gbp": 2822578044.45,
+          "uk_real_gdp_per_head_gbp": 39563.092772794276,
+          "excluded_missing_gdp_count": 24,
+          "excluded_missing_gdp_codes": [
+            "E07000026",
+            "E07000027",
+            "E07000028",
+            "E07000029",
+            "E07000030",
+            "E07000031",
+            "E07000150",
+            "E07000151",
+            "E07000152",
+            "E07000153",
+            "E07000154",
+            "E07000155",
+            "E07000156",
+            "E07000163",
+            "E07000164",
+            "E07000165",
+            "E07000166",
+            "E07000167",
+            "E07000168",
+            "E07000169",
+            "E07000187",
+            "E07000188",
+            "E07000189",
+            "E07000246"
+          ]
+        }
+      }
+    },
+    "local_growth_fund": {
+      "universe": {
+        "partnerships": 38,
+        "constituent_councils": 296,
+        "actual_award_total_gbp_millions": 9081.289999999997,
+        "uk_real_gdp_per_head_gbp": 36972.35107958621
+      },
+      "equal_per_head": {
+        "estimate": 16.024936651758846,
+        "interval_95_percent": [
+          8.55757429592524,
+          25.52120344172279
+        ],
+        "interval_method": "percentile bootstrap, 5000 resamples of partnerships"
+      },
+      "gdp_shortfall_2014": {
+        "estimate": 37.61699403388131,
+        "interval_95_percent": [
+          27.21157410176554,
+          50.91945065415822
+        ],
+        "interval_method": "percentile bootstrap, 5000 resamples of partnerships"
+      }
+    }
+  },
+  "section_2_explained_share": {
+    "councils": 316,
+    "groups": 10,
+    "observed_r_squared": {
+      "estimate": 0.0355593415132599,
+      "interval_95_percent": [
+        0.033424075860058876,
+        0.3985356394349054
+      ],
+      "interval_method": "percentile bootstrap, 5000 resamples of councils"
+    },
+    "random_reassignment_r_squared": {
+      "reassignments": 999,
+      "mean": 0.028559885063480887,
+      "central_95_percent_null_interval": [
+        0.02595056393594844,
+        0.0315666172012867
+      ],
+      "monte_carlo_95_percent_interval_for_mean": [
+        0.02847064108975766,
+        0.028649129037204114
+      ],
+      "randomization": "award-per-head values permuted across fixed equal-count need groups"
+    }
+  },
+  "section_3_same_need_different_result": {
+    "need_fifths": [
+      {
+        "need_fifth": 1,
+        "need_label": "lowest need",
+        "councils": 64,
+        "mean_need_score_range": [
+          0.1526832051977079,
+          0.2473166890491265
+        ],
+        "share_with_nothing_percent": {
+          "estimate": 95.3125,
+          "interval_95_percent": [
+            89.0625,
+            100.0
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "median_award_per_head_gbp": {
+          "estimate": 0.0,
+          "interval_95_percent": [
+            0.0,
+            0.0
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "p90_award_per_head_gbp": {
+          "estimate": 0.0,
+          "interval_95_percent": [
+            0.0,
+            1.6915694895236033
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        }
+      },
+      {
+        "need_fifth": 2,
+        "need_label": "fifth 2",
+        "councils": 63,
+        "mean_need_score_range": [
+          0.24819568985456555,
+          0.2860160200343945
+        ],
+        "share_with_nothing_percent": {
+          "estimate": 74.60317460317461,
+          "interval_95_percent": [
+            63.49206349206349,
+            84.16666666666609
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "median_award_per_head_gbp": {
+          "estimate": 0.0,
+          "interval_95_percent": [
+            0.0,
+            0.0
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "p90_award_per_head_gbp": {
+          "estimate": 84.79100743491504,
+          "interval_95_percent": [
+            41.45673527324343,
+            105.08790137996938
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        }
+      },
+      {
+        "need_fifth": 3,
+        "need_label": "fifth 3",
+        "councils": 63,
+        "mean_need_score_range": [
+          0.2864200254115079,
+          0.31981328954786853
+        ],
+        "share_with_nothing_percent": {
+          "estimate": 61.904761904761905,
+          "interval_95_percent": [
+            49.2063492063492,
+            73.01587301587301
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "median_award_per_head_gbp": {
+          "estimate": 0.0,
+          "interval_95_percent": [
+            0.0,
+            0.0
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "p90_award_per_head_gbp": {
+          "estimate": 107.51935928552226,
+          "interval_95_percent": [
+            64.24647053449729,
+            218.43209914749912
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        }
+      },
+      {
+        "need_fifth": 4,
+        "need_label": "fifth 4",
+        "councils": 63,
+        "mean_need_score_range": [
+          0.32008552282330216,
+          0.37061560168380403
+        ],
+        "share_with_nothing_percent": {
+          "estimate": 26.984126984126984,
+          "interval_95_percent": [
+            15.873015873015872,
+            38.095238095238095
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "median_award_per_head_gbp": {
+          "estimate": 87.94249392916227,
+          "interval_95_percent": [
+            49.7010670387107,
+            133.69284418919736
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "p90_award_per_head_gbp": {
+          "estimate": 245.86367120469302,
+          "interval_95_percent": [
+            208.9093397451817,
+            368.5962338741651
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        }
+      },
+      {
+        "need_fifth": 5,
+        "need_label": "highest need",
+        "councils": 63,
+        "mean_need_score_range": [
+          0.37108567212226184,
+          0.5458756965304921
+        ],
+        "share_with_nothing_percent": {
+          "estimate": 17.46031746031746,
+          "interval_95_percent": [
+            7.936507936507936,
+            26.984126984126984
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "median_award_per_head_gbp": {
+          "estimate": 90.2145792050474,
+          "interval_95_percent": [
+            67.58115229243717,
+            132.09952378121676
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        },
+        "p90_award_per_head_gbp": {
+          "estimate": 215.96452175317975,
+          "interval_95_percent": [
+            199.9700044993251,
+            332.1818009187499
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of councils within the fifth"
+        }
+      }
+    ]
+  },
+  "section_4_bidding": {
+    "bids": {
+      "estimate": 834,
+      "interval_95_percent": [
+        834,
+        834
+      ],
+      "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+    },
+    "rejected_bids": {
+      "estimate": 618,
+      "interval_95_percent": [
+        618,
+        618
+      ],
+      "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+    },
+    "all_bids_cost_gbp": {
+      "at_20000_per_bid": {
+        "estimate": 16680000,
+        "interval_95_percent": [
+          16680000,
+          16680000
+        ],
+        "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+      },
+      "at_30000_per_bid": {
+        "estimate": 25020000,
+        "interval_95_percent": [
+          25020000,
+          25020000
+        ],
+        "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+      }
+    },
+    "rejected_bids_cost_gbp": {
+      "at_20000_per_bid": {
+        "estimate": 12360000,
+        "interval_95_percent": [
+          12360000,
+          12360000
+        ],
+        "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+      },
+      "at_30000_per_bid": {
+        "estimate": 18540000,
+        "interval_95_percent": [
+          18540000,
+          18540000
+        ],
+        "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+      }
+    }
+  },
+  "section_5_cutoff_or_sliding_scale": {
+    "mayoral_areas": 13,
+    "councils": 83,
+    "schemes": {
+      "cutoff": {
+        "transitions": 22,
+        "mean_yearly_money_moved_percent": {
+          "estimate": 0.2990163199153162,
+          "interval_95_percent": [
+            0.09132533662931681,
+            0.7073115483615672
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of year-to-year transitions"
+        },
+        "largest_one_year_change_in_any_area_share_pp": {
+          "estimate": 4.535686845049767,
+          "interval_95_percent": [
+            4.535686845049767,
+            4.535686845049767
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed",
+          "area": "York and North Yorkshire",
+          "from_year": 2005,
+          "to_year": 2006,
+          "signed_change_pp": 4.535686845049767
+        }
+      },
+      "sliding": {
+        "transitions": 22,
+        "mean_yearly_money_moved_percent": {
+          "estimate": 2.441418588790462,
+          "interval_95_percent": [
+            2.0850075236956642,
+            2.812403280006553
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of year-to-year transitions"
+        },
+        "largest_one_year_change_in_any_area_share_pp": {
+          "estimate": 2.7806063723762175,
+          "interval_95_percent": [
+            2.7806063723762175,
+            2.7806063723762175
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed",
+          "area": "Greater Manchester",
+          "from_year": 2019,
+          "to_year": 2020,
+          "signed_change_pp": -2.7806063723762175
+        }
+      },
+      "sliding_five_year": {
+        "transitions": 22,
+        "mean_yearly_money_moved_percent": {
+          "estimate": 1.0223815815061925,
+          "interval_95_percent": [
+            0.8835161440258688,
+            1.1618539960929957
+          ],
+          "interval_method": "percentile bootstrap, 5000 resamples of year-to-year transitions"
+        },
+        "largest_one_year_change_in_any_area_share_pp": {
+          "estimate": 1.140950876338298,
+          "interval_95_percent": [
+            1.140950876338298,
+            1.140950876338298
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed",
+          "area": "West Midlands",
+          "from_year": 2005,
+          "to_year": 2006,
+          "signed_change_pp": 1.140950876338298
+        }
+      }
+    },
+    "line_crossings": [
+      {
+        "mayoral_area": "Cambridgeshire and Peterborough",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "East Midlands",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Greater Lincolnshire",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Greater Manchester",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Hull and East Yorkshire",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Liverpool City Region",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "North East",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "South Yorkshire",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Tees Valley",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "West Midlands",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "West Yorkshire",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "West of England",
+        "crossings_1998_to_2024": {
+          "estimate": 0,
+          "interval_95_percent": [
+            0,
+            0
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "York and North Yorkshire",
+        "crossings_1998_to_2024": {
+          "estimate": 3,
+          "interval_95_percent": [
+            3,
+            3
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      }
+    ],
+    "areas_below_uk_average_in_2023": [
+      {
+        "mayoral_area": "East Midlands",
+        "ratio_to_uk_average": {
+          "estimate": 0.7586456660743569,
+          "interval_95_percent": [
+            0.7586456660743569,
+            0.7586456660743569
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Greater Lincolnshire",
+        "ratio_to_uk_average": {
+          "estimate": 0.7712053619095597,
+          "interval_95_percent": [
+            0.7712053619095597,
+            0.7712053619095597
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Greater Manchester",
+        "ratio_to_uk_average": {
+          "estimate": 0.9207775398449657,
+          "interval_95_percent": [
+            0.9207775398449657,
+            0.9207775398449657
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Hull and East Yorkshire",
+        "ratio_to_uk_average": {
+          "estimate": 0.776871298306483,
+          "interval_95_percent": [
+            0.776871298306483,
+            0.776871298306483
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Liverpool City Region",
+        "ratio_to_uk_average": {
+          "estimate": 0.7869954043664219,
+          "interval_95_percent": [
+            0.7869954043664219,
+            0.7869954043664219
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "North East",
+        "ratio_to_uk_average": {
+          "estimate": 0.7435130381689518,
+          "interval_95_percent": [
+            0.7435130381689518,
+            0.7435130381689518
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "South Yorkshire",
+        "ratio_to_uk_average": {
+          "estimate": 0.7197675142048352,
+          "interval_95_percent": [
+            0.7197675142048352,
+            0.7197675142048352
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "Tees Valley",
+        "ratio_to_uk_average": {
+          "estimate": 0.6728876390576036,
+          "interval_95_percent": [
+            0.6728876390576036,
+            0.6728876390576036
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "West Midlands",
+        "ratio_to_uk_average": {
+          "estimate": 0.7950357246910342,
+          "interval_95_percent": [
+            0.7950357246910342,
+            0.7950357246910342
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "West Yorkshire",
+        "ratio_to_uk_average": {
+          "estimate": 0.863192657352422,
+          "interval_95_percent": [
+            0.863192657352422,
+            0.863192657352422
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      },
+      {
+        "mayoral_area": "York and North Yorkshire",
+        "ratio_to_uk_average": {
+          "estimate": 0.9245046706479215,
+          "interval_95_percent": [
+            0.9245046706479215,
+            0.9245046706479215
+          ],
+          "interval_method": "exact finite-data quantity; no sampling uncertainty imposed"
+        }
+      }
+    ],
+    "supporting_annual_series": {
+      "interval_note": "These are exact finite-data ratios and allocation shares; an uncertainty interval would be degenerate at each reported value.",
+      "uk_real_gdp_per_head_gbp": {
+        "1998": 29700.748685979906,
+        "1999": 30414.472588426226,
+        "2000": 31670.346891866524,
+        "2001": 32336.416284748524,
+        "2002": 32803.441068312924,
+        "2003": 33760.64630941283,
+        "2004": 34384.87465370519,
+        "2005": 35160.7823011452,
+        "2006": 35765.601132717995,
+        "2007": 36587.6855472298,
+        "2008": 36335.4445602575,
+        "2009": 34455.098554306176,
+        "2010": 35035.020044692545,
+        "2011": 35223.926717873524,
+        "2012": 35648.40876245553,
+        "2013": 36105.40382888076,
+        "2014": 36972.35107958621,
+        "2015": 37465.08915520372,
+        "2016": 37938.66093319343,
+        "2017": 38891.826667919064,
+        "2018": 39272.479773560095,
+        "2019": 39563.092772794276,
+        "2020": 35518.646189046194,
+        "2021": 38479.51345126999,
+        "2022": 40047.10002592697,
+        "2023": 39758.27987618981,
+        "2024": 39806.60935059704
+      },
+      "areas": [
+        {
+          "mayoral_area": "Cambridgeshire and Peterborough",
+          "councils": 6,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 1.0467375840387265,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 1.060536323666,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 1.0567210873639348,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 1.0680348792451289,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 1.0683043075288703,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 1.0444066300209338,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 1.0307291472994482,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 1.0437246277153491,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 1.0559800196370361,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 1.0561363735280584,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 1.0492648435667469,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 1.0489011185957067,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 1.0384089192534893,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 1.0338813532767421,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 1.037535485165466,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 1.019087764723749,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 1.013519844579307,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 1.0476625341587231,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 1.0573623983224427,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 1.0611387769649137,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 1.0750912241369337,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 1.0877176641822572,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 1.1098536920521012,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 1.1159027610908951,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 1.0756636226350476,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 1.1022121295686658,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 1.1154477192366876,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            }
+          ]
+        },
+        {
+          "mayoral_area": "East Midlands",
+          "councils": 17,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.8744788275227164,
+              "cutoff_share_percent": 12.341735621512349,
+              "sliding_share_percent": 8.756056900175281,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.8772135165815542,
+              "cutoff_share_percent": 12.382701156775768,
+              "sliding_share_percent": 8.653087479249628,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.8520588285341704,
+              "cutoff_share_percent": 11.84800931867516,
+              "sliding_share_percent": 9.781928757114047,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.8543599642146146,
+              "cutoff_share_percent": 11.863479444426334,
+              "sliding_share_percent": 10.184665119224473,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.8536797697774114,
+              "cutoff_share_percent": 12.451064634069764,
+              "sliding_share_percent": 10.525319267089062,
+              "sliding_five_year_share_percent": 9.633087925243697
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.8409376330433395,
+              "cutoff_share_percent": 12.476814715345906,
+              "sliding_share_percent": 11.454380783712383,
+              "sliding_five_year_share_percent": 10.16649170395749
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.851477473006978,
+              "cutoff_share_percent": 12.502847165986203,
+              "sliding_share_percent": 11.066263265450015,
+              "sliding_five_year_share_percent": 10.646400011454794
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.8544017798432509,
+              "cutoff_share_percent": 12.5141580300915,
+              "sliding_share_percent": 10.425715833859687,
+              "sliding_five_year_share_percent": 10.77478404866375
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.8442055062237062,
+              "cutoff_share_percent": 11.948950764978951,
+              "sliding_share_percent": 10.947484227433428,
+              "sliding_five_year_share_percent": 10.922302336633019
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.8238594796510479,
+              "cutoff_share_percent": 11.949460877786896,
+              "sliding_share_percent": 11.875523021272063,
+              "sliding_five_year_share_percent": 11.201425087704605
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.819150045163018,
+              "cutoff_share_percent": 11.953639473747126,
+              "sliding_share_percent": 11.681744287727216,
+              "sliding_five_year_share_percent": 11.257549464691067
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.8156129855729347,
+              "cutoff_share_percent": 11.965616479019376,
+              "sliding_share_percent": 12.24670894323376,
+              "sliding_five_year_share_percent": 11.481447187618983
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.8186403876485588,
+              "cutoff_share_percent": 11.972738152464935,
+              "sliding_share_percent": 11.702289488257602,
+              "sliding_five_year_share_percent": 11.720275808065816
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.8272486935034603,
+              "cutoff_share_percent": 11.962378406469615,
+              "sliding_share_percent": 10.95888429484785,
+              "sliding_five_year_share_percent": 11.694688269542173
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.826816949717121,
+              "cutoff_share_percent": 11.97202548264152,
+              "sliding_share_percent": 10.88332013205077,
+              "sliding_five_year_share_percent": 11.499334736287908
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.8220962879673912,
+              "cutoff_share_percent": 11.974699596612119,
+              "sliding_share_percent": 10.882637051700627,
+              "sliding_five_year_share_percent": 11.33362175028506
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.8053896124857965,
+              "cutoff_share_percent": 11.967510281229382,
+              "sliding_share_percent": 11.46189337977209,
+              "sliding_five_year_share_percent": 11.182332083410447
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.8024157809343401,
+              "cutoff_share_percent": 11.958193412016207,
+              "sliding_share_percent": 12.030944967625523,
+              "sliding_five_year_share_percent": 11.250152528044797
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.7982049401217044,
+              "cutoff_share_percent": 11.95088344547877,
+              "sliding_share_percent": 12.043886442027654,
+              "sliding_five_year_share_percent": 11.462786093714548
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.7873092544344046,
+              "cutoff_share_percent": 11.954212452904859,
+              "sliding_share_percent": 12.715085741787343,
+              "sliding_five_year_share_percent": 11.83177696130102
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.7926929786808447,
+              "cutoff_share_percent": 11.954731751998231,
+              "sliding_share_percent": 12.544784969168193,
+              "sliding_five_year_share_percent": 12.162433615349318
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.7817772547309881,
+              "cutoff_share_percent": 11.946816123107798,
+              "sliding_share_percent": 12.965479947829802,
+              "sliding_five_year_share_percent": 12.465195876702984
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.8063326095245622,
+              "cutoff_share_percent": 11.950182253747828,
+              "sliding_share_percent": 11.661931002173299,
+              "sliding_five_year_share_percent": 12.394388949951948
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.7948596972894983,
+              "cutoff_share_percent": 11.950418623585128,
+              "sliding_share_percent": 12.875513501666353,
+              "sliding_five_year_share_percent": 12.558094202092724
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.7800057548182301,
+              "cutoff_share_percent": 11.943871041690993,
+              "sliding_share_percent": 13.875460012693067,
+              "sliding_five_year_share_percent": 12.775892706149596
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.7586456660743569,
+              "cutoff_share_percent": 11.92771207836123,
+              "sliding_share_percent": 14.874087047363812,
+              "sliding_five_year_share_percent": 13.225019398397253
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.7548338672168566,
+              "cutoff_share_percent": 11.923191718893545,
+              "sliding_share_percent": 15.044810336884082,
+              "sliding_five_year_share_percent": 13.644706928698321
+            }
+          ]
+        },
+        {
+          "mayoral_area": "Greater Lincolnshire",
+          "councils": 9,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.847479076435004,
+              "cutoff_share_percent": 5.850231293911547,
+              "sliding_share_percent": 5.0433349430784125,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.834442281479345,
+              "cutoff_share_percent": 5.901347490171767,
+              "sliding_share_percent": 5.5603965091476955,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.8294896709462821,
+              "cutoff_share_percent": 5.689552923327193,
+              "sliding_share_percent": 5.414007949148501,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.8372883365360275,
+              "cutoff_share_percent": 5.733596559202044,
+              "sliding_share_percent": 5.499202476891762,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.8420089205724024,
+              "cutoff_share_percent": 6.04110751754832,
+              "sliding_share_percent": 5.514086141621439,
+              "sliding_five_year_share_percent": 5.49617166872496
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.8373032170602582,
+              "cutoff_share_percent": 6.07830091097491,
+              "sliding_share_percent": 5.707706224952167,
+              "sliding_five_year_share_percent": 5.62334059313229
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.8062572673241177,
+              "cutoff_share_percent": 6.120783448499818,
+              "sliding_share_percent": 7.06695264563926,
+              "sliding_five_year_share_percent": 5.910381417896591
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.7997854379646853,
+              "cutoff_share_percent": 6.123710479208536,
+              "sliding_share_percent": 7.015497813113732,
+              "sliding_five_year_share_percent": 6.2080899153457745
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.8052554632936215,
+              "cutoff_share_percent": 5.87318615120787,
+              "sliding_share_percent": 6.726226707988343,
+              "sliding_five_year_share_percent": 6.463830726873884
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.7898839549695501,
+              "cutoff_share_percent": 5.899909908490949,
+              "sliding_share_percent": 6.994388587982391,
+              "sliding_five_year_share_percent": 6.773158703177922
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.7978933156091972,
+              "cutoff_share_percent": 5.913461244167571,
+              "sliding_share_percent": 6.458201182067085,
+              "sliding_five_year_share_percent": 6.90818595934708
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.8014586186339261,
+              "cutoff_share_percent": 5.915346886335461,
+              "sliding_share_percent": 6.519063960808204,
+              "sliding_five_year_share_percent": 6.773467811576903
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.7846417413725484,
+              "cutoff_share_percent": 5.918496889678812,
+              "sliding_share_percent": 6.8692564260923366,
+              "sliding_five_year_share_percent": 6.732362794680704
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.7677339805242134,
+              "cutoff_share_percent": 5.90668246741549,
+              "sliding_share_percent": 7.275398169271558,
+              "sliding_five_year_share_percent": 6.824955692878754
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.7675132409978047,
+              "cutoff_share_percent": 5.9096498055528714,
+              "sliding_share_percent": 7.21187775021946,
+              "sliding_five_year_share_percent": 6.873413199658987
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.7721753060238575,
+              "cutoff_share_percent": 5.919145692026748,
+              "sliding_share_percent": 6.8888120084420175,
+              "sliding_five_year_share_percent": 6.96816216268445
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.7707943900402419,
+              "cutoff_share_percent": 5.930891024976464,
+              "sliding_share_percent": 6.69008637561089,
+              "sliding_five_year_share_percent": 7.003466989607706
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.7777445800884297,
+              "cutoff_share_percent": 5.931034720503208,
+              "sliding_share_percent": 6.712197688234564,
+              "sliding_five_year_share_percent": 6.96871941869484
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.7697116943272599,
+              "cutoff_share_percent": 5.935411073885708,
+              "sliding_share_percent": 6.8261966955187106,
+              "sliding_five_year_share_percent": 6.879601288451809
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.7745011806984644,
+              "cutoff_share_percent": 5.944141068578567,
+              "sliding_share_percent": 6.703214386874745,
+              "sliding_five_year_share_percent": 6.78248776036591
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.7764586126738001,
+              "cutoff_share_percent": 5.938700418515372,
+              "sliding_share_percent": 6.719836924001246,
+              "sliding_five_year_share_percent": 6.7378490248011635
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.7856286919943145,
+              "cutoff_share_percent": 5.930006736621504,
+              "sliding_share_percent": 6.32205468440559,
+              "sliding_five_year_share_percent": 6.654554939421003
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.7852078721609094,
+              "cutoff_share_percent": 5.931977921732541,
+              "sliding_share_percent": 6.420329604632611,
+              "sliding_five_year_share_percent": 6.597741601071378
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.8203072253180982,
+              "cutoff_share_percent": 5.94548074236082,
+              "sliding_share_percent": 5.611100394322554,
+              "sliding_five_year_share_percent": 6.373532020656064
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.7745034088247339,
+              "cutoff_share_percent": 5.913186882639841,
+              "sliding_share_percent": 7.041295167822588,
+              "sliding_five_year_share_percent": 6.40724784429586
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.7712053619095597,
+              "cutoff_share_percent": 5.881424872982243,
+              "sliding_share_percent": 6.952587545223605,
+              "sliding_five_year_share_percent": 6.429005437372501
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.7697509157070995,
+              "cutoff_share_percent": 5.849081506808243,
+              "sliding_share_percent": 6.931373446402686,
+              "sliding_five_year_share_percent": 6.534343767320376
+            }
+          ]
+        },
+        {
+          "mayoral_area": "Greater Manchester",
+          "councils": 10,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.8527328186312236,
+              "cutoff_share_percent": 15.761766802362844,
+              "sliding_share_percent": 13.119769992892902,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.8626700774128151,
+              "cutoff_share_percent": 15.747761168521379,
+              "sliding_share_percent": 12.30804671420824,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.848524099710253,
+              "cutoff_share_percent": 15.066143494066111,
+              "sliding_share_percent": 12.73607761112581,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.8581062674432083,
+              "cutoff_share_percent": 15.050027769112912,
+              "sliding_share_percent": 12.587932599312346,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.8638972957707519,
+              "cutoff_share_percent": 15.74978799200181,
+              "sliding_share_percent": 12.384140808608231,
+              "sliding_five_year_share_percent": 12.643106310980784
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.8562186691311826,
+              "cutoff_share_percent": 15.780975375560116,
+              "sliding_share_percent": 13.095943459314318,
+              "sliding_five_year_share_percent": 12.659875519084782
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.863329399652291,
+              "cutoff_share_percent": 15.777380424133522,
+              "sliding_share_percent": 12.85019579989965,
+              "sliding_five_year_share_percent": 12.759613562939101
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.8678521947659539,
+              "cutoff_share_percent": 15.768895193031677,
+              "sliding_share_percent": 11.923655057493267,
+              "sliding_five_year_share_percent": 12.583241342665735
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.8659691505996613,
+              "cutoff_share_percent": 15.08783308062881,
+              "sliding_share_percent": 11.892251706597733,
+              "sliding_five_year_share_percent": 12.46648821982727
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.872022209240522,
+              "cutoff_share_percent": 15.103122841030887,
+              "sliding_share_percent": 10.905523620384088,
+              "sliding_five_year_share_percent": 12.16489727837558
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.8623516927423017,
+              "cutoff_share_percent": 15.130081975951088,
+              "sliding_share_percent": 11.253854438956115,
+              "sliding_five_year_share_percent": 11.804500067311675
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.8818057348550619,
+              "cutoff_share_percent": 15.16276767424271,
+              "sliding_share_percent": 9.947841819209238,
+              "sliding_five_year_share_percent": 11.221310049263353
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.8757227690923642,
+              "cutoff_share_percent": 15.187673399871338,
+              "sliding_share_percent": 10.172310107945126,
+              "sliding_five_year_share_percent": 10.866761096049329
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.8596162158844921,
+              "cutoff_share_percent": 15.222104783543308,
+              "sliding_share_percent": 11.33232749290418,
+              "sliding_five_year_share_percent": 10.77663965886135
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.8725578256149454,
+              "cutoff_share_percent": 15.237558905245061,
+              "sliding_share_percent": 10.193350484580039,
+              "sliding_five_year_share_percent": 10.625169214939454
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.8725881374489894,
+              "cutoff_share_percent": 15.251732474743948,
+              "sliding_share_percent": 9.9268978127958,
+              "sliding_five_year_share_percent": 10.348054930415755
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.8577764203980459,
+              "cutoff_share_percent": 15.279093077785252,
+              "sliding_share_percent": 10.69438264917402,
+              "sliding_five_year_share_percent": 10.499358344960422
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.8676566460738305,
+              "cutoff_share_percent": 15.329137862280282,
+              "sliding_share_percent": 10.330034659400555,
+              "sliding_five_year_share_percent": 10.545030198309478
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.8644755533122945,
+              "cutoff_share_percent": 15.371713956545094,
+              "sliding_share_percent": 10.403897102628878,
+              "sliding_five_year_share_percent": 10.37364871468964
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.881759068749106,
+              "cutoff_share_percent": 15.400854946769988,
+              "sliding_share_percent": 9.106728760434969,
+              "sliding_five_year_share_percent": 10.15208971148791
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.8887435988201408,
+              "cutoff_share_percent": 15.440364102139577,
+              "sliding_share_percent": 8.695447139202505,
+              "sliding_five_year_share_percent": 9.90846552483633
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.8882257547573461,
+              "cutoff_share_percent": 15.501027583789895,
+              "sliding_share_percent": 8.616653687715676,
+              "sliding_five_year_share_percent": 9.494983559913432
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.9254216889626762,
+              "cutoff_share_percent": 15.529834321645609,
+              "sliding_share_percent": 5.836047315339459,
+              "sliding_five_year_share_percent": 8.591650529936189
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.9043283123194872,
+              "cutoff_share_percent": 15.55846280686493,
+              "sliding_share_percent": 7.817728229090642,
+              "sliding_five_year_share_percent": 8.064560277595744
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.9341699247313954,
+              "cutoff_share_percent": 15.636050351843739,
+              "sliding_share_percent": 5.435535996773499,
+              "sliding_five_year_share_percent": 7.352790320193925
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.9207775398449657,
+              "cutoff_share_percent": 15.66943501390197,
+              "sliding_share_percent": 6.413863783210422,
+              "sliding_five_year_share_percent": 6.880611517990822
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.9230209271157197,
+              "cutoff_share_percent": 15.707147670090738,
+              "sliding_share_percent": 6.223056103071578,
+              "sliding_five_year_share_percent": 6.379372823527787
+            }
+          ]
+        },
+        {
+          "mayoral_area": "Hull and East Yorkshire",
+          "councils": 2,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.8056937199356554,
+              "cutoff_share_percent": 3.541260877595006,
+              "sliding_share_percent": 3.889198484468612,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.7985700508472662,
+              "cutoff_share_percent": 3.537181264388173,
+              "sliding_share_percent": 4.054959305719399,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.8018962716695127,
+              "cutoff_share_percent": 3.3756367896074377,
+              "sliding_share_percent": 3.7319723341044964,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.817349320090964,
+              "cutoff_share_percent": 3.378153708395304,
+              "sliding_share_percent": 3.6370945747911096,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.8406633398928314,
+              "cutoff_share_percent": 3.546029611085013,
+              "sliding_share_percent": 3.264243006522848,
+              "sliding_five_year_share_percent": 3.7305829158176254
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.8493772333487282,
+              "cutoff_share_percent": 3.558789278220494,
+              "sliding_share_percent": 3.0938078991482465,
+              "sliding_five_year_share_percent": 3.5844088963234495
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.8512879674919972,
+              "cutoff_share_percent": 3.5775812433129115,
+              "sliding_share_percent": 3.170555500460244,
+              "sliding_five_year_share_percent": 3.421073893350282
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.8387337124721453,
+              "cutoff_share_percent": 3.5819162695776257,
+              "sliding_share_percent": 3.305271967841003,
+              "sliding_five_year_share_percent": 3.3218147922654992
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.8567090383323468,
+              "cutoff_share_percent": 3.412732217927706,
+              "sliding_share_percent": 2.875765451379035,
+              "sliding_five_year_share_percent": 3.1522676920751045
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.8326613886878935,
+              "cutoff_share_percent": 3.409458847080924,
+              "sliding_share_percent": 3.219042959491389,
+              "sliding_five_year_share_percent": 3.1394943141274765
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.8413058676376346,
+              "cutoff_share_percent": 3.4025846499838135,
+              "sliding_share_percent": 2.9178230123285402,
+              "sliding_five_year_share_percent": 3.0948219047119436
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.8268540625877111,
+              "cutoff_share_percent": 3.3821256879966697,
+              "sliding_share_percent": 3.2505438897019157,
+              "sliding_five_year_share_percent": 3.0949633294319354
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.7858486823679341,
+              "cutoff_share_percent": 3.3650694027413044,
+              "sliding_share_percent": 3.8837525436516604,
+              "sliding_five_year_share_percent": 3.211956720632853
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.7607588995849034,
+              "cutoff_share_percent": 3.3489258593357727,
+              "sliding_share_percent": 4.24882446375828,
+              "sliding_five_year_share_percent": 3.4826840654512727
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.7588939340771749,
+              "cutoff_share_percent": 3.3468258210616892,
+              "sliding_share_percent": 4.235743320526131,
+              "sliding_five_year_share_percent": 3.696626379961588
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.7607657677294523,
+              "cutoff_share_percent": 3.3350184464552823,
+              "sliding_share_percent": 4.0757362474637695,
+              "sliding_five_year_share_percent": 3.927489537951852
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.7503658925564524,
+              "cutoff_share_percent": 3.3338148984703277,
+              "sliding_share_percent": 4.095735885268892,
+              "sliding_five_year_share_percent": 4.0967509723793984
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.7648936958712911,
+              "cutoff_share_percent": 3.3218927570521126,
+              "sliding_share_percent": 3.976782089352287,
+              "sliding_five_year_share_percent": 4.108752968672601
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.7546767452718494,
+              "cutoff_share_percent": 3.321365265110928,
+              "sliding_share_percent": 4.069222793075271,
+              "sliding_five_year_share_percent": 4.080094507135278
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.7568995107761558,
+              "cutoff_share_percent": 3.318554800888524,
+              "sliding_share_percent": 4.034452030766779,
+              "sliding_five_year_share_percent": 4.044552895174055
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.7712961383875961,
+              "cutoff_share_percent": 3.310280413281605,
+              "sliding_share_percent": 3.8321954976762704,
+              "sliding_five_year_share_percent": 3.9918079360276018
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.76704135802868,
+              "cutoff_share_percent": 3.307584819681755,
+              "sliding_share_percent": 3.8320063446557215,
+              "sliding_five_year_share_percent": 3.9420030490434854
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.748731414376798,
+              "cutoff_share_percent": 3.3094292206395077,
+              "sliding_share_percent": 4.190161192744321,
+              "sliding_five_year_share_percent": 3.9892167218340777
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.7941743052467871,
+              "cutoff_share_percent": 3.305553413884039,
+              "sliding_share_percent": 3.573338980135188,
+              "sliding_five_year_share_percent": 3.891768595856362
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.7694018579499441,
+              "cutoff_share_percent": 3.2959868710706144,
+              "sliding_share_percent": 4.0135829321034215,
+              "sliding_five_year_share_percent": 3.8801393398312034
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.776871298306483,
+              "cutoff_share_percent": 3.2986521149054844,
+              "sliding_share_percent": 3.802857258700112,
+              "sliding_five_year_share_percent": 3.879240158284237
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.7577270330335274,
+              "cutoff_share_percent": 3.2946158497803184,
+              "sliding_share_percent": 4.10812315506624,
+              "sliding_five_year_share_percent": 3.9332562503428115
+            }
+          ]
+        },
+        {
+          "mayoral_area": "Liverpool City Region",
+          "councils": 6,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.7367295409902309,
+              "cutoff_share_percent": 9.417191842229522,
+              "sliding_share_percent": 14.013250879211522,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.7487010453779466,
+              "cutoff_share_percent": 9.376545320995744,
+              "sliding_share_percent": 13.41030576203018,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.7428970277978576,
+              "cutoff_share_percent": 8.940066561110099,
+              "sliding_share_percent": 12.827378347553124,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.7546219450693931,
+              "cutoff_share_percent": 8.89071590477811,
+              "sliding_share_percent": 12.859567044667013,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.764291876267853,
+              "cutoff_share_percent": 9.271106952027205,
+              "sliding_share_percent": 12.62497587472767,
+              "sliding_five_year_share_percent": 13.056825551304035
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.7798756504912804,
+              "cutoff_share_percent": 9.232861041591434,
+              "sliding_share_percent": 11.730184279908354,
+              "sliding_five_year_share_percent": 12.608486808019185
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.7842877736856032,
+              "cutoff_share_percent": 9.201198925276442,
+              "sliding_share_percent": 11.828207284222241,
+              "sliding_five_year_share_percent": 12.3058788597543
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.7720376626302724,
+              "cutoff_share_percent": 9.156199548997131,
+              "sliding_share_percent": 11.943360266501205,
+              "sliding_five_year_share_percent": 12.112791493513388
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.7866516086898061,
+              "cutoff_share_percent": 8.703079489449221,
+              "sliding_share_percent": 10.91929941492895,
+              "sliding_five_year_share_percent": 11.721356616851079
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.7627895111590663,
+              "cutoff_share_percent": 8.657148308780526,
+              "sliding_share_percent": 11.586543736568862,
+              "sliding_five_year_share_percent": 11.518328865388893
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.7738366842926133,
+              "cutoff_share_percent": 8.614589448632412,
+              "sliding_share_percent": 10.528000208661814,
+              "sliding_five_year_share_percent": 11.264900175229329
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.803252078045667,
+              "cutoff_share_percent": 8.589475868077415,
+              "sliding_share_percent": 9.380604013137177,
+              "sliding_five_year_share_percent": 10.771518072644565
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.8047122611884067,
+              "cutoff_share_percent": 8.562570875525816,
+              "sliding_share_percent": 9.01189100088214,
+              "sliding_five_year_share_percent": 10.196954040632603
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.7886787276644385,
+              "cutoff_share_percent": 8.539546672087264,
+              "sliding_share_percent": 9.569858096215892,
+              "sliding_five_year_share_percent": 9.944908022483554
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.7676091416162886,
+              "cutoff_share_percent": 8.506508809488766,
+              "sliding_share_percent": 10.376688580246483,
+              "sliding_five_year_share_percent": 9.72123235661914
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.7685144029478426,
+              "cutoff_share_percent": 8.473151002183531,
+              "sliding_share_percent": 10.01967024266584,
+              "sliding_five_year_share_percent": 9.621020372078126
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.7748184646049432,
+              "cutoff_share_percent": 8.452932410330384,
+              "sliding_share_percent": 9.367564885940693,
+              "sliding_five_year_share_percent": 9.617554845123713
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.776715812063776,
+              "cutoff_share_percent": 8.441834210837099,
+              "sliding_share_percent": 9.59791059243532,
+              "sliding_five_year_share_percent": 9.742152991519406
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.7585896776532581,
+              "cutoff_share_percent": 8.430173663956738,
+              "sliding_share_percent": 10.163621150604301,
+              "sliding_five_year_share_percent": 9.871256172596391
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.7568097711814576,
+              "cutoff_share_percent": 8.422044527374647,
+              "sliding_share_percent": 10.24267479533591,
+              "sliding_five_year_share_percent": 9.859446766729585
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.7536734393912667,
+              "cutoff_share_percent": 8.425767187961856,
+              "sliding_share_percent": 10.505822822029293,
+              "sliding_five_year_share_percent": 9.970478805168218
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.7674379120752003,
+              "cutoff_share_percent": 8.415290481627888,
+              "sliding_share_percent": 9.732948670849892,
+              "sliding_five_year_share_percent": 10.042780325106705
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.7580720751650069,
+              "cutoff_share_percent": 8.407515432586287,
+              "sliding_share_percent": 10.249274185067007,
+              "sliding_five_year_share_percent": 10.168766237826125
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.7852342391292063,
+              "cutoff_share_percent": 8.416432899154165,
+              "sliding_share_percent": 9.493438863389054,
+              "sliding_five_year_share_percent": 10.0532882067997
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.7933178302511297,
+              "cutoff_share_percent": 8.405316059478677,
+              "sliding_share_percent": 9.17377374748605,
+              "sliding_five_year_share_percent": 9.833959538156096
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.7869954043664219,
+              "cutoff_share_percent": 8.398478840906105,
+              "sliding_share_percent": 9.242887686860563,
+              "sliding_five_year_share_percent": 9.575851824130375
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.7919950188893747,
+              "cutoff_share_percent": 8.387217213031123,
+              "sliding_share_percent": 8.978945573023426,
+              "sliding_five_year_share_percent": 9.41638651156093
+            }
+          ]
+        },
+        {
+          "mayoral_area": "North East",
+          "councils": 7,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.7252774479802104,
+              "cutoff_share_percent": 11.925447205207682,
+              "sliding_share_percent": 18.51758450255207,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.7132509471830413,
+              "cutoff_share_percent": 11.888680482818456,
+              "sliding_share_percent": 19.401744820652812,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.7030499521962307,
+              "cutoff_share_percent": 11.32539353949495,
+              "sliding_share_percent": 18.7683786448789,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.7220020151662854,
+              "cutoff_share_percent": 11.292216304192761,
+              "sliding_share_percent": 18.5043881998034,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.7426542777145734,
+              "cutoff_share_percent": 11.78844991162016,
+              "sliding_share_percent": 17.52661597904336,
+              "sliding_five_year_share_percent": 18.470769940223754
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.7433757798785676,
+              "cutoff_share_percent": 11.737421946164572,
+              "sliding_share_percent": 17.38484447329417,
+              "sliding_five_year_share_percent": 18.22915192870404
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.7708072055278834,
+              "cutoff_share_percent": 11.682962366916454,
+              "sliding_share_percent": 15.957089584371245,
+              "sliding_five_year_share_percent": 17.542661680549074
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.7629012638313725,
+              "cutoff_share_percent": 11.644003056049655,
+              "sliding_share_percent": 15.797186020785304,
+              "sliding_five_year_share_percent": 16.92932359683567
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.7677349874267427,
+              "cutoff_share_percent": 11.08521547077538,
+              "sliding_share_percent": 15.14120312606605,
+              "sliding_five_year_share_percent": 16.266778524111686
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.747290268182115,
+              "cutoff_share_percent": 11.074013885634987,
+              "sliding_share_percent": 15.789638599381037,
+              "sliding_five_year_share_percent": 15.97064989818691
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.746224247451157,
+              "cutoff_share_percent": 11.034552972527656,
+              "sliding_share_percent": 15.131918923486218,
+              "sliding_five_year_share_percent": 15.51950468569467
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.75040702442942,
+              "cutoff_share_percent": 11.00770547079696,
+              "sliding_share_percent": 15.250467067121388,
+              "sliding_five_year_share_percent": 15.3582600493558
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.7462998819262114,
+              "cutoff_share_percent": 10.98983956990413,
+              "sliding_share_percent": 15.026187233581725,
+              "sliding_five_year_share_percent": 15.209507553284265
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.7502234405534525,
+              "cutoff_share_percent": 10.959547445270369,
+              "sliding_share_percent": 14.516829127283607,
+              "sliding_five_year_share_percent": 15.070267101785722
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.7512823420733424,
+              "cutoff_share_percent": 10.918807827365985,
+              "sliding_share_percent": 14.25509870491029,
+              "sliding_five_year_share_percent": 14.753516873466
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.7385290683744681,
+              "cutoff_share_percent": 10.886444966151023,
+              "sliding_share_percent": 14.540990936025953,
+              "sliding_five_year_share_percent": 14.631707358468665
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.7308170337398888,
+              "cutoff_share_percent": 10.859247266186387,
+              "sliding_share_percent": 14.38579390809959,
+              "sliding_five_year_share_percent": 14.466174368193697
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.7400787555500994,
+              "cutoff_share_percent": 10.80298767180047,
+              "sliding_share_percent": 14.297745756639053,
+              "sliding_five_year_share_percent": 14.302173356778741
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.7298919481534549,
+              "cutoff_share_percent": 10.749897735948423,
+              "sliding_share_percent": 14.501000732389837,
+              "sliding_five_year_share_percent": 14.285656320610862
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.7307872850999529,
+              "cutoff_share_percent": 10.715238755888077,
+              "sliding_share_percent": 14.426040584947364,
+              "sliding_five_year_share_percent": 14.325034549465245
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.7308764516158872,
+              "cutoff_share_percent": 10.694182613377029,
+              "sliding_share_percent": 14.568293099976412,
+              "sliding_five_year_share_percent": 14.35176179241131
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.7399286339570458,
+              "cutoff_share_percent": 10.679153446652483,
+              "sliding_share_percent": 13.812292577732096,
+              "sliding_five_year_share_percent": 14.265756867712525
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.7229732145950853,
+              "cutoff_share_percent": 10.673517002800862,
+              "sliding_share_percent": 14.8993988702486,
+              "sliding_five_year_share_percent": 14.410139629982979
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.7368148859648207,
+              "cutoff_share_percent": 10.67651987378994,
+              "sliding_share_percent": 14.75779529851528,
+              "sliding_five_year_share_percent": 14.482279282557586
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.735663477796436,
+              "cutoff_share_percent": 10.678176261447375,
+              "sliding_share_percent": 14.905454440071066,
+              "sliding_five_year_share_percent": 14.587371222388922
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.7435130381689518,
+              "cutoff_share_percent": 10.685860484471862,
+              "sliding_share_percent": 14.16096543718195,
+              "sliding_five_year_share_percent": 14.514936912872498
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.7482070365534421,
+              "cutoff_share_percent": 10.687376113003051,
+              "sliding_share_percent": 13.849956073922748,
+              "sliding_five_year_share_percent": 14.526525487577135
+            }
+          ]
+        },
+        {
+          "mayoral_area": "South Yorkshire",
+          "councils": 4,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.7435221856932243,
+              "cutoff_share_percent": 7.959923013486389,
+              "sliding_share_percent": 11.539155350081801,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.7257787498745827,
+              "cutoff_share_percent": 7.9501312883119875,
+              "sliding_share_percent": 12.407393270769576,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.7206437178006564,
+              "cutoff_share_percent": 7.581973237248715,
+              "sliding_share_percent": 11.820361112646976,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.7374211249294841,
+              "cutoff_share_percent": 7.575419983532932,
+              "sliding_share_percent": 11.725203613449688,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.7466964819747958,
+              "cutoff_share_percent": 7.935453442444369,
+              "sliding_share_percent": 11.612811709623685,
+              "sliding_five_year_share_percent": 11.828604471429971
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.7509556822455301,
+              "cutoff_share_percent": 7.935392712735341,
+              "sliding_share_percent": 11.406318953682403,
+              "sliding_five_year_share_percent": 11.812188672411638
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.7564619917034392,
+              "cutoff_share_percent": 7.941676427420982,
+              "sliding_share_percent": 11.52600182321817,
+              "sliding_five_year_share_percent": 11.650868303394459
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.73564381258151,
+              "cutoff_share_percent": 7.953084484102817,
+              "sliding_share_percent": 12.030211376398107,
+              "sliding_five_year_share_percent": 11.696878754901222
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.7345519294073491,
+              "cutoff_share_percent": 7.593849785420264,
+              "sliding_share_percent": 11.854248503224074,
+              "sliding_five_year_share_percent": 11.723934100927668
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.7405199302402864,
+              "cutoff_share_percent": 7.592126138109277,
+              "sliding_share_percent": 11.115079676131293,
+              "sliding_five_year_share_percent": 11.6197350857391
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.7120953360332135,
+              "cutoff_share_percent": 7.596482022796468,
+              "sliding_share_percent": 11.818173249657681,
+              "sliding_five_year_share_percent": 11.709719433092282
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.7124562972266174,
+              "cutoff_share_percent": 7.604005934990806,
+              "sliding_share_percent": 12.136690959697873,
+              "sliding_five_year_share_percent": 11.815236640066882
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.7075675391596358,
+              "cutoff_share_percent": 7.604965673066087,
+              "sliding_share_percent": 11.98559534563876,
+              "sliding_five_year_share_percent": 11.802547983521736
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.7095684898746601,
+              "cutoff_share_percent": 7.61735576138753,
+              "sliding_share_percent": 11.732091382395197,
+              "sliding_five_year_share_percent": 11.790386193948143
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.7123422566796814,
+              "cutoff_share_percent": 7.609696487310598,
+              "sliding_share_percent": 11.490311203260056,
+              "sliding_five_year_share_percent": 11.841547093205989
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.7044037661757255,
+              "cutoff_share_percent": 7.597952045451876,
+              "sliding_share_percent": 11.473078170471096,
+              "sliding_five_year_share_percent": 11.751049778291415
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.7010348480192491,
+              "cutoff_share_percent": 7.579984289985299,
+              "sliding_share_percent": 11.152581665913894,
+              "sliding_five_year_share_percent": 11.532122770656857
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.7132765720213368,
+              "cutoff_share_percent": 7.56008804617687,
+              "sliding_share_percent": 11.037531238300815,
+              "sliding_five_year_share_percent": 11.331185511316399
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.7036336053260274,
+              "cutoff_share_percent": 7.541152655249526,
+              "sliding_share_percent": 11.161506083849694,
+              "sliding_five_year_share_percent": 11.21476508432594
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.7065731507321563,
+              "cutoff_share_percent": 7.513952595746004,
+              "sliding_share_percent": 11.026001080440585,
+              "sliding_five_year_share_percent": 11.111695819010171
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.6955737821838035,
+              "cutoff_share_percent": 7.504658281341056,
+              "sliding_share_percent": 11.564379845797985,
+              "sliding_five_year_share_percent": 11.143297529007858
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.7012909880282387,
+              "cutoff_share_percent": 7.480583567661844,
+              "sliding_share_percent": 11.112715801547548,
+              "sliding_five_year_share_percent": 11.13043372141284
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.7138692540622498,
+              "cutoff_share_percent": 7.4656422445683965,
+              "sliding_share_percent": 10.763936811597082,
+              "sliding_five_year_share_percent": 11.079393092750598
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.7139994896104873,
+              "cutoff_share_percent": 7.454057892796924,
+              "sliding_share_percent": 11.196699360854682,
+              "sliding_five_year_share_percent": 11.093636579980656
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.7182907753101634,
+              "cutoff_share_percent": 7.46014776472907,
+              "sliding_share_percent": 11.09786563407859,
+              "sliding_five_year_share_percent": 11.132877456886819
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.7197675142048352,
+              "cutoff_share_percent": 7.464857777838365,
+              "sliding_share_percent": 10.80831732866355,
+              "sliding_five_year_share_percent": 10.996877564175673
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.719512921369278,
+              "cutoff_share_percent": 7.466284183625886,
+              "sliding_share_percent": 10.778320378728893,
+              "sliding_five_year_share_percent": 10.93474386835642
+            }
+          ]
+        },
+        {
+          "mayoral_area": "Tees Valley",
+          "councils": 5,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.7003579796910756,
+              "cutoff_share_percent": 4.079866476710768,
+              "sliding_share_percent": 6.909776744316908,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.7068983954504879,
+              "cutoff_share_percent": 4.077102608468975,
+              "sliding_share_percent": 6.801034508265008,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.6981114126500867,
+              "cutoff_share_percent": 3.9028987342492147,
+              "sliding_share_percent": 6.5754281011857,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.6888947507995217,
+              "cutoff_share_percent": 3.9013315715822534,
+              "sliding_share_percent": 7.1544144631014674,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.7017382640742854,
+              "cutoff_share_percent": 4.0698607082796165,
+              "sliding_share_percent": 7.012962259924693,
+              "sliding_five_year_share_percent": 6.881225343540525
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.715726183451897,
+              "cutoff_share_percent": 4.055402114598668,
+              "sliding_share_percent": 6.653822840357898,
+              "sliding_five_year_share_percent": 6.81555770601933
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.7287924775473503,
+              "cutoff_share_percent": 4.037180816527294,
+              "sliding_share_percent": 6.524987407970204,
+              "sliding_five_year_share_percent": 6.745606822366046
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.7097226510505913,
+              "cutoff_share_percent": 4.020785221245953,
+              "sliding_share_percent": 6.678396588357574,
+              "sliding_five_year_share_percent": 6.760494600270249
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.7147410810782612,
+              "cutoff_share_percent": 3.8291308425139574,
+              "sliding_share_percent": 6.423502399110312,
+              "sliding_five_year_share_percent": 6.6234384395184005
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.7068197318364401,
+              "cutoff_share_percent": 3.816541582191953,
+              "sliding_share_percent": 6.31320505262736,
+              "sliding_five_year_share_percent": 6.4897847674275315
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.7043211944170825,
+              "cutoff_share_percent": 3.802774249038867,
+              "sliding_share_percent": 6.07588964171385,
+              "sliding_five_year_share_percent": 6.37170674132959
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.7311624197277937,
+              "cutoff_share_percent": 3.7852051192741993,
+              "sliding_share_percent": 5.6485032367144905,
+              "sliding_five_year_share_percent": 6.176729399507764
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.7260102566687193,
+              "cutoff_share_percent": 3.770060180899305,
+              "sliding_share_percent": 5.566976172387352,
+              "sliding_five_year_share_percent": 5.9523482881319705
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.7188338924369726,
+              "cutoff_share_percent": 3.758372796470657,
+              "sliding_share_percent": 5.603898870374337,
+              "sliding_five_year_share_percent": 5.797060420400294
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.719514319127299,
+              "cutoff_share_percent": 3.748090291729383,
+              "sliding_share_percent": 5.518348529783159,
+              "sliding_five_year_share_percent": 5.647664238241878
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.7083898348559439,
+              "cutoff_share_percent": 3.7380243257380026,
+              "sliding_share_percent": 5.568385451591508,
+              "sliding_five_year_share_percent": 5.552289457367569
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.7096942236524445,
+              "cutoff_share_percent": 3.7301197197011464,
+              "sliding_share_percent": 5.329236402177905,
+              "sliding_five_year_share_percent": 5.490882366618206
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.7280752478130981,
+              "cutoff_share_percent": 3.719049115523799,
+              "sliding_share_percent": 5.149470414635104,
+              "sliding_five_year_share_percent": 5.4065640547493095
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.7202505974036723,
+              "cutoff_share_percent": 3.703714130987415,
+              "sliding_share_percent": 5.174432635849125,
+              "sliding_five_year_share_percent": 5.315368609121766
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.7006277964769485,
+              "cutoff_share_percent": 3.6943493627935213,
+              "sliding_share_percent": 5.530942790972722,
+              "sliding_five_year_share_percent": 5.321681798818482
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.7054018285065496,
+              "cutoff_share_percent": 3.682778886948797,
+              "sliding_share_percent": 5.491804466832639,
+              "sliding_five_year_share_percent": 5.305949715278015
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.7008521832347714,
+              "cutoff_share_percent": 3.6718914263659834,
+              "sliding_share_percent": 5.462759390453406,
+              "sliding_five_year_share_percent": 5.334728426910837
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.7067460464996859,
+              "cutoff_share_percent": 3.66724326749702,
+              "sliding_share_percent": 5.419048447126443,
+              "sliding_five_year_share_percent": 5.394769957955275
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.7002430801681198,
+              "cutoff_share_percent": 3.678063286989731,
+              "sliding_share_percent": 5.790537291668941,
+              "sliding_five_year_share_percent": 5.538928700239971
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.6869982960127545,
+              "cutoff_share_percent": 3.7007973125115825,
+              "sliding_share_percent": 6.116922331446974,
+              "sliding_five_year_share_percent": 5.684919748006957
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.6728876390576036,
+              "cutoff_share_percent": 3.711220075309781,
+              "sliding_share_percent": 6.272370942365908,
+              "sliding_five_year_share_percent": 5.846830850631722
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.6640056972050424,
+              "cutoff_share_percent": 3.72033751070071,
+              "sliding_share_percent": 6.433509814260368,
+              "sliding_five_year_share_percent": 6.04395191355594
+            }
+          ]
+        },
+        {
+          "mayoral_area": "West Midlands",
+          "councils": 7,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.9073523438181842,
+              "cutoff_share_percent": 16.166174120894077,
+              "sliding_share_percent": 8.465586233635532,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.9051858600601654,
+              "cutoff_share_percent": 16.16542471297839,
+              "sliding_share_percent": 8.722989912071078,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.8960914382545182,
+              "cutoff_share_percent": 15.395811685405503,
+              "sliding_share_percent": 8.927790262581848,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.9105103357927044,
+              "cutoff_share_percent": 15.360581258226432,
+              "sliding_share_percent": 8.1027870081541,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.8978738530816848,
+              "cutoff_share_percent": 16.081547894956888,
+              "sliding_share_percent": 9.488317534331694,
+              "sliding_five_year_share_percent": 8.731747586287668
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.8891412301232249,
+              "cutoff_share_percent": 16.072685529367366,
+              "sliding_share_percent": 10.283926233820937,
+              "sliding_five_year_share_percent": 9.09447376429954
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.8849340574373603,
+              "cutoff_share_percent": 16.051129129875754,
+              "sliding_share_percent": 11.006573385812594,
+              "sliding_five_year_share_percent": 9.534723433227386
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.8700479978244015,
+              "cutoff_share_percent": 16.062913590214443,
+              "sliding_share_percent": 11.944156375882008,
+              "sliding_five_year_share_percent": 10.161775825619097
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.8493203966394576,
+              "cutoff_share_percent": 15.343564214702438,
+              "sliding_share_percent": 13.596063230960706,
+              "sliding_five_year_share_percent": 11.302726701957395
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.8432666898783288,
+              "cutoff_share_percent": 15.353845865929582,
+              "sliding_share_percent": 13.577619738384584,
+              "sliding_five_year_share_percent": 12.159349579968643
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.8307966764638022,
+              "cutoff_share_percent": 15.39604154224325,
+              "sliding_share_percent": 14.07690245022911,
+              "sliding_five_year_share_percent": 12.967226274677337
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.8230489023066508,
+              "cutoff_share_percent": 15.43435346923096,
+              "sliding_share_percent": 15.159877377307456,
+              "sliding_five_year_share_percent": 13.768624066888984
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.8287736904292469,
+              "cutoff_share_percent": 15.4735119883946,
+              "sliding_share_percent": 14.278946496309278,
+              "sliding_five_year_share_percent": 14.220706188781355
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.8273711975104433,
+              "cutoff_share_percent": 15.530170636523561,
+              "sliding_share_percent": 14.21729419021411,
+              "sliding_five_year_share_percent": 14.356180405391065
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.8193093007643811,
+              "cutoff_share_percent": 15.569049046545413,
+              "sliding_share_percent": 14.766795896915022,
+              "sliding_five_year_share_percent": 14.588564218790712
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.81103658034885,
+              "cutoff_share_percent": 15.62730166388021,
+              "sliding_share_percent": 15.085032265298324,
+              "sliding_five_year_share_percent": 14.80523672401675
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.8109106709430512,
+              "cutoff_share_percent": 15.678829399914884,
+              "sliding_share_percent": 14.590399821306994,
+              "sliding_five_year_share_percent": 14.695587869242619
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.813912832930782,
+              "cutoff_share_percent": 15.744481489908207,
+              "sliding_share_percent": 14.918552915548952,
+              "sliding_five_year_share_percent": 14.835326106869488
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.8265333746535254,
+              "cutoff_share_percent": 15.82042818965855,
+              "sliding_share_percent": 13.705354537143036,
+              "sliding_five_year_share_percent": 14.744320367198652
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.8155921477649843,
+              "cutoff_share_percent": 15.868853096437462,
+              "sliding_share_percent": 14.634391832679276,
+              "sliding_five_year_share_percent": 14.708196255058647
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.8136256124469129,
+              "cutoff_share_percent": 15.895530051122716,
+              "sliding_share_percent": 14.99583378746063,
+              "sliding_five_year_share_percent": 14.663564981184923
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.7943963668218879,
+              "cutoff_share_percent": 15.899074447967967,
+              "sliding_share_percent": 16.25694854546536,
+              "sliding_five_year_share_percent": 14.963622675779531
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.7705596535430053,
+              "cutoff_share_percent": 15.885255909143527,
+              "sliding_share_percent": 18.36552904777994,
+              "sliding_five_year_share_percent": 15.608818501259375
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.780455837314549,
+              "cutoff_share_percent": 15.82262036709009,
+              "sliding_share_percent": 18.244448935525828,
+              "sliding_five_year_share_percent": 16.440280603757053
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.781604758721001,
+              "cutoff_share_percent": 15.800483336564861,
+              "sliding_share_percent": 18.22235518579372,
+              "sliding_five_year_share_percent": 17.144337843557423
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.7950357246910342,
+              "cutoff_share_percent": 15.82057026663822,
+              "sliding_share_percent": 16.753994757167412,
+              "sliding_five_year_share_percent": 17.53426432406297
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.7958345196261559,
+              "cutoff_share_percent": 15.847750164382433,
+              "sliding_share_percent": 16.652661117522598,
+              "sliding_five_year_share_percent": 17.663151609869658
+            }
+          ]
+        },
+        {
+          "mayoral_area": "West Yorkshire",
+          "councils": 5,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 0.8669118581169828,
+              "cutoff_share_percent": 12.956402746089815,
+              "sliding_share_percent": 9.746285969586953,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 0.8824366141636607,
+              "cutoff_share_percent": 12.973124506569361,
+              "sliding_share_percent": 8.680041717886382,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.8671951652062962,
+              "cutoff_share_percent": 12.415649794080869,
+              "sliding_share_percent": 9.201812825398582,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.8678745905368368,
+              "cutoff_share_percent": 12.460068254894436,
+              "sliding_share_percent": 9.704220634750524,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 0.8669047707335384,
+              "cutoff_share_percent": 13.065591335966856,
+              "sliding_share_percent": 10.04652741850732,
+              "sliding_five_year_share_percent": 9.527878286446988
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 0.878199180250885,
+              "cutoff_share_percent": 13.071356375441196,
+              "sliding_share_percent": 9.189064851809112,
+              "sliding_five_year_share_percent": 9.40602440804827
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 0.8847385846102122,
+              "cutoff_share_percent": 13.107260052050618,
+              "sliding_share_percent": 9.003173302956354,
+              "sliding_five_year_share_percent": 9.482792015067972
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 0.8814523443126487,
+              "cutoff_share_percent": 13.174334127480664,
+              "sliding_share_percent": 8.936548699768105,
+              "sliding_five_year_share_percent": 9.45080562991962
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.8744477335660812,
+              "cutoff_share_percent": 12.58677113734564,
+              "sliding_share_percent": 9.293329692777037,
+              "sliding_five_year_share_percent": 9.356876641224506
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.8856026950507782,
+              "cutoff_share_percent": 12.605116205027839,
+              "sliding_share_percent": 8.135941291747477,
+              "sliding_five_year_share_percent": 8.963176419903352
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.8668443052091849,
+              "cutoff_share_percent": 12.618240985989004,
+              "sliding_share_percent": 9.079202444431333,
+              "sliding_five_year_share_percent": 8.938139594028751
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.8669589054922734,
+              "cutoff_share_percent": 12.622694079621514,
+              "sliding_share_percent": 9.321629800917188,
+              "sliding_five_year_share_percent": 8.977838405070194
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.8545209176635614,
+              "cutoff_share_percent": 12.624186759061013,
+              "sliding_share_percent": 9.897847034641764,
+              "sliding_five_year_share_percent": 9.166180522639765
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.8581835129235232,
+              "cutoff_share_percent": 12.62584773802561,
+              "sliding_share_percent": 9.495432167009124,
+              "sliding_five_year_share_percent": 9.206115408019123
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.8559136375783285,
+              "cutoff_share_percent": 12.649503520996408,
+              "sliding_share_percent": 9.567197613510302,
+              "sliding_five_year_share_percent": 9.4961706176712
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.8449284772052159,
+              "cutoff_share_percent": 12.672515070939067,
+              "sliding_share_percent": 10.038743923748045,
+              "sliding_five_year_share_percent": 9.700790125658958
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.8326476642396899,
+              "cutoff_share_percent": 12.683715935437483,
+              "sliding_share_percent": 10.44635601957436,
+              "sliding_five_year_share_percent": 9.928523524021625
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.8465621162789478,
+              "cutoff_share_percent": 12.704683230147964,
+              "sliding_share_percent": 9.926093300306778,
+              "sliding_five_year_share_percent": 9.93954478343133
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.8373800387654003,
+              "cutoff_share_percent": 12.711181476875074,
+              "sliding_share_percent": 10.32323665531581,
+              "sliding_five_year_share_percent": 10.09558028182348
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.8380315589283239,
+              "cutoff_share_percent": 12.71475887325667,
+              "sliding_share_percent": 10.298838792499057,
+              "sliding_five_year_share_percent": 10.23101193996094
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.8537831517576647,
+              "cutoff_share_percent": 12.715125988206857,
+              "sliding_share_percent": 9.410819861137707,
+              "sliding_five_year_share_percent": 10.098852813096574
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.8399467319882993,
+              "cutoff_share_percent": 12.735164668948421,
+              "sliding_share_percent": 10.136908222165165,
+              "sliding_five_year_share_percent": 10.043887509493782
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.8353582361226063,
+              "cutoff_share_percent": 12.758420274309604,
+              "sliding_share_percent": 10.584646354762297,
+              "sliding_five_year_share_percent": 10.18357991884344
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.8544865858382074,
+              "cutoff_share_percent": 12.743796770446103,
+              "sliding_share_percent": 9.739402522977308,
+              "sliding_five_year_share_percent": 10.051901356492191
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.8683434989861386,
+              "cutoff_share_percent": 12.726813074511172,
+              "sliding_share_percent": 8.848159413245616,
+              "sliding_five_year_share_percent": 9.751612579420522
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.863192657352422,
+              "cutoff_share_percent": 12.726762320846552,
+              "sliding_share_percent": 8.99591639488519,
+              "sliding_five_year_share_percent": 9.66579282627208
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.8616483936108957,
+              "cutoff_share_percent": 12.709263048473545,
+              "sliding_share_percent": 9.049785548607487,
+              "sliding_five_year_share_percent": 9.434186218444854
+            }
+          ]
+        },
+        {
+          "mayoral_area": "West of England",
+          "councils": 3,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 1.0938368449914633,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 1.0936038246672364,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 1.100190104970692,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 1.1324462234406059,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 1.136641368910597,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 1.1307168764902435,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 1.1288812907017711,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 1.0982778174680428,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 1.0865385781300936,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 1.1034342744931853,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 1.122648185619794,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 1.1495350943542308,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 1.177609179737944,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 1.157382537878027,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 1.1657676781316764,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 1.139740013926192,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 1.148323309537845,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 1.131157594337975,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 1.1358799201383252,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 1.1384279844995158,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 1.1101460157735183,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 1.1194681872364773,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 1.1421381119973,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 1.1878413027768828,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 1.1681030846618925,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 1.2114685632530515,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 1.228507047031032,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            }
+          ]
+        },
+        {
+          "mayoral_area": "York and North Yorkshire",
+          "councils": 2,
+          "observations": [
+            {
+              "year": 1998,
+              "ratio_to_uk_average": 1.0136878551109523,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 1999,
+              "ratio_to_uk_average": 1.0063091941339521,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2000,
+              "ratio_to_uk_average": 0.99136525547858,
+              "cutoff_share_percent": 4.458863922734747,
+              "sliding_share_percent": 0.2148640542620017,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2001,
+              "ratio_to_uk_average": 0.9984703620619159,
+              "cutoff_share_percent": 4.494409241656481,
+              "sliding_share_percent": 0.040524265854124386,
+              "sliding_five_year_share_percent": null
+            },
+            {
+              "year": 2002,
+              "ratio_to_uk_average": 1.0320209590112688,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2003,
+              "ratio_to_uk_average": 1.0348434729397296,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2004,
+              "ratio_to_uk_average": 1.0325050217217704,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2005,
+              "ratio_to_uk_average": 1.0079041867619065,
+              "cutoff_share_percent": 0.0,
+              "sliding_share_percent": 0.0,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2006,
+              "ratio_to_uk_average": 0.9876045903592049,
+              "cutoff_share_percent": 4.535686845049767,
+              "sliding_share_percent": 0.33062553953433566,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2007,
+              "ratio_to_uk_average": 0.9809655982995449,
+              "cutoff_share_percent": 4.539255539936181,
+              "sliding_share_percent": 0.4874937160294566,
+              "sliding_five_year_share_percent": 0.0
+            },
+            {
+              "year": 2008,
+              "ratio_to_uk_average": 0.9601014615428832,
+              "cutoff_share_percent": 4.5375514349227455,
+              "sliding_share_percent": 0.9782901607410269,
+              "sliding_five_year_share_percent": 0.1637456998862466
+            },
+            {
+              "year": 2009,
+              "ratio_to_uk_average": 0.9547468352356622,
+              "cutoff_share_percent": 4.530703330413933,
+              "sliding_share_percent": 1.1380689321513107,
+              "sliding_five_year_share_percent": 0.5606049885746397
+            },
+            {
+              "year": 2010,
+              "ratio_to_uk_average": 0.9342734266215267,
+              "cutoff_share_percent": 4.530887108392661,
+              "sliding_share_percent": 1.604948150612244,
+              "sliding_five_year_share_percent": 0.920399003579624
+            },
+            {
+              "year": 2011,
+              "ratio_to_uk_average": 0.956317629768936,
+              "cutoff_share_percent": 4.529067433470824,
+              "sliding_share_percent": 1.0491617457258564,
+              "sliding_five_year_share_percent": 1.056114761238549
+            },
+            {
+              "year": 2012,
+              "ratio_to_uk_average": 0.936896614124562,
+              "cutoff_share_percent": 4.532284002062304,
+              "sliding_share_percent": 1.5012677839982775,
+              "sliding_five_year_share_percent": 1.2567610711571409
+            },
+            {
+              "year": 2013,
+              "ratio_to_uk_average": 0.9350936267848747,
+              "cutoff_share_percent": 4.52401471581819,
+              "sliding_share_percent": 1.5000158897970213,
+              "sliding_five_year_share_percent": 1.3605778027813986
+            },
+            {
+              "year": 2014,
+              "ratio_to_uk_average": 0.9194246251291966,
+              "cutoff_share_percent": 4.503861695982992,
+              "sliding_share_percent": 1.7859690071606729,
+              "sliding_five_year_share_percent": 1.4872458657853072
+            },
+            {
+              "year": 2015,
+              "ratio_to_uk_average": 0.9114602424089129,
+              "cutoff_share_percent": 4.486617483753781,
+              "sliding_share_percent": 2.0227363775210385,
+              "sliding_five_year_share_percent": 1.57039808161362
+            },
+            {
+              "year": 2016,
+              "ratio_to_uk_average": 0.9269917717398684,
+              "cutoff_share_percent": 4.464078406303772,
+              "sliding_share_percent": 1.6276451715976759,
+              "sliding_five_year_share_percent": 1.676922560331631
+            },
+            {
+              "year": 2017,
+              "ratio_to_uk_average": 0.9424485704460656,
+              "cutoff_share_percent": 4.453039519361682,
+              "sliding_share_percent": 1.2816292032612604,
+              "sliding_five_year_share_percent": 1.6320255426280235
+            },
+            {
+              "year": 2018,
+              "ratio_to_uk_average": 0.9256236740167085,
+              "cutoff_share_percent": 4.437880305106902,
+              "sliding_share_percent": 1.6707815867171214,
+              "sliding_five_year_share_percent": 1.6655382628386912
+            },
+            {
+              "year": 2019,
+              "ratio_to_uk_average": 0.9206634211941389,
+              "cutoff_share_percent": 4.433406697574462,
+              "sliding_share_percent": 1.749232127179729,
+              "sliding_five_year_share_percent": 1.6620530485028797
+            },
+            {
+              "year": 2020,
+              "ratio_to_uk_average": 0.927741992701643,
+              "cutoff_share_percent": 4.420982151328818,
+              "sliding_share_percent": 1.6096971685289427,
+              "sliding_five_year_share_percent": 1.5815348585886142
+            },
+            {
+              "year": 2021,
+              "ratio_to_uk_average": 0.9614798716110539,
+              "cutoff_share_percent": 4.4485933230381285,
+              "sliding_share_percent": 0.8999966218541698,
+              "sliding_five_year_share_percent": 1.4517301739719422
+            },
+            {
+              "year": 2022,
+              "ratio_to_uk_average": 0.9458407791830018,
+              "cutoff_share_percent": 4.439171043512075,
+              "sliding_share_percent": 1.2695951384854025,
+              "sliding_five_year_share_percent": 1.4488514011126854
+            },
+            {
+              "year": 2023,
+              "ratio_to_uk_average": 0.9245046706479215,
+              "cutoff_share_percent": 4.415026153838188,
+              "sliding_share_percent": 1.722151818377477,
+              "sliding_five_year_share_percent": 1.4515691858098607
+            },
+            {
+              "year": 2024,
+              "ratio_to_uk_average": 0.9140660465533366,
+              "cutoff_share_percent": 4.407735021210409,
+              "sliding_share_percent": 1.9494584525098988,
+              "sliding_five_year_share_percent": 1.4893746207457572
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ambiguities_and_choices": [
+    {
+      "issue": "The confidence level and interval construction were not specified.",
+      "choice": "Used two-sided 95% percentile bootstrap intervals with 5,000 resamples for geography-based estimates; resampled year-to-year transitions for the mean stability statistic. Fixed arithmetic, maxima, ratios, lists and crossing counts receive exact degenerate intervals rather than invented uncertainty."
+    },
+    {
+      "issue": "LUF population varies between rounds for most councils.",
+      "choice": "Used the arithmetic mean of each council's available round populations for combined-round per-head outcomes and formula weights."
+    },
+    {
+      "issue": "Twenty-four historical LUF district codes have no GDP row and no supplied crosswalk.",
+      "choice": "Used all non-Scilly councils for population/category formulas, but complete cases only for the 2019 GDP-shortfall formula, renormalizing actual and formula shares within that labelled universe. No external successor mapping was invented."
+    },
+    {
+      "issue": "How to construct the UK GDP-per-head average from local-authority rows was not explicit beyond 'sum over all UK local authorities'.",
+      "choice": "Used the population-weighted mean across all 361 UK local authorities: sum(population times real GDP per head) divided by sum(population)."
+    },
+    {
+      "issue": "The Barnsley and Sheffield code-change direction could be applied to one file or all files.",
+      "choice": "Canonicalized the old codes to the stated new codes in every input before joining."
+    },
+    {
+      "issue": "LGF GDP shortfall could be calculated council by council then summed, or after aggregating each partnership.",
+      "choice": "Aggregated population and GDP proxy to partnership first, then applied the shortfall, because the requested unit is the partnership."
+    },
+    {
+      "issue": "'R-squared ... on ten equal groups' could mean a numeric group trend or categorical indicators.",
+      "choice": "Used an intercept plus categorical group indicators (a one-way grouped model)."
+    },
+    {
+      "issue": "Equal groups and ties at group boundaries were not defined.",
+      "choice": "Sorted by mean need score, broke ties by council code, and assigned near-equal counts; lower group numbers mean lower need score."
+    },
+    {
+      "issue": "The object randomly reassigned and random seed were unspecified.",
+      "choice": "Permuted award per head across the fixed observed ten groups, preserving group sizes and outcomes, for exactly 999 reassignments with seed 20261223."
+    },
+    {
+      "issue": "The percentile interpolation rule and definition of 'nothing' were unspecified.",
+      "choice": "Used NumPy's default linear quantile interpolation and defined nothing as an exactly zero combined-round attributed award."
+    },
+    {
+      "issue": "The bidding total could refer to all bids or rejected bids.",
+      "choice": "Treated all 834 bids as the main total and also reported the 618-rejected-bid reading separately."
+    },
+    {
+      "issue": "Mayoral-area membership may not have existed in its supplied form throughout 1998-2024.",
+      "choice": "Applied the supplied fixed 83-council, 13-area mapping to every year because no time-varying membership was supplied."
+    },
+    {
+      "issue": "A five-year average could pool GDP/population or average annual ratios, and could be trailing or centered.",
+      "choice": "Used the trailing inclusive arithmetic mean of five annual area-to-UK ratios; the first available value is 2002."
+    },
+    {
+      "issue": "'For 2003 onwards' could omit or include the 2002-to-2003 change.",
+      "choice": "Included changes ending in each year 2003 through 2024, so the first comparison is 2002 to 2003 (22 transitions)."
+    },
+    {
+      "issue": "Equality to the UK average and the meaning of a crossing were unspecified.",
+      "choice": "Defined below as ratio strictly less than 1; counted each adjacent-year change in that Boolean state, with equality on the not-below side."
+    },
+    {
+      "issue": "The units of the largest one-year share change were not stated.",
+      "choice": "Reported the largest absolute change for one area in percentage points, with area and years."
+    }
+  ]
+}

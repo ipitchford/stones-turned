@@ -1,0 +1,217 @@
+round,applicant,recipient,bid,value,country,large_star,applicant_clean,kind,primary,place,place_rule
+1,Aberdeen City,,Aberdeen City Centre Master Plan,20000000.0,Scotland,False,Aberdeen City,dropped_non_england,,,
+1,Antrim and Newtownabbey,,Glengormley Integrated Economic and Physical Regeneration,3871661.0,non-England (NI or Wales),False,Antrim and Newtownabbey,dropped_non_england,,,
+1,Antrim and Newtownabbey,,Antrim Integrated Economic and Physical Regeneration,1232889.0,non-England (NI or Wales),False,Antrim and Newtownabbey,dropped_non_england,,,
+1,Ards and North Down,,Newtownards to Bangor greenway & Comber to Newtownards greenway (Cycling Development Project),3216000.0,non-England (NI or Wales),False,Ards and North Down,dropped_non_england,,,
+1,Arun,,Alexandra Theatre & Littlehampton seafront and riverside (Transformation),19424597.0,England,False,Arun,single,Arun,Arun,primary_rule
+1,Ashford,,Ashford International Studios,14773745.0,England,False,Ashford,single,Ashford,Ashford,primary_rule
+1,Barrow-in-Furness,,Barrow-in-Furness Town Centre,15992485.0,England,False,Barrow-in-Furness,single,Barrow-in-Furness,Barrow-in-Furness,primary_rule
+1,Belfast,Ulster University,Flexible Virtual Production Studio,2928506.0,non-England (NI or Wales),False,Belfast,dropped_non_england,,,
+1,Birmingham,,Dudley Road (A457 Dudley Road Improvement Scheme),19941000.0,England,False,Birmingham,single,Birmingham,Birmingham,primary_rule
+1,Birmingham,,Wheels Site Remediation,17145000.0,England,False,Birmingham,single,Birmingham,Birmingham,primary_rule
+1,Birmingham,,Moseley Road Baths,15539000.0,England,False,Birmingham,single,Birmingham,Birmingham,primary_rule
+1,Bolton,,Bolton College of Medical Science (Development),20000000.0,England,False,Bolton,single,Bolton,Bolton,primary_rule
+1,Bradford,,Squire Lane Wellbeing and Enterprise Centre,20000000.0,England,False,Bradford,single,Bradford,Bradford,primary_rule
+1,Brent,,Carlton and Granville Centres,7750000.0,England,False,Brent,single,Brent,Brent,primary_rule
+1,Brighton and Hove,,Kingsway to the Sea,9500000.0,England,False,Brighton and Hove,single,Brighton and Hove,Brighton and Hove,primary_rule
+1,Bromsgrove,,Bromsgrove (Town Centre Regeneration),14500000.0,England,False,Bromsgrove,single,Bromsgrove,Bromsgrove,primary_rule
+1,Burnley,,Burnley Campus Expansion; Turf Public Realm Transformation; Railway Station Accessibility Improvements (package),19900000.0,England,False,Burnley,single,Burnley,Burnley,primary_rule
+1,Bury,,Radcliffe (Civic and Enterprise Hub Development),20000000.0,England,False,Bury,single,Bury,Bury,primary_rule
+1,Bury,,BuryMarket FlexiHall,20000000.0,England,False,Bury,single,Bury,Bury,primary_rule
+1,Calderdale,,Halifax Swimming Pool,12228568.0,England,False,Calderdale,single,Calderdale,Calderdale,primary_rule
+1,Cannock Chase,,Cannock Town Centre Regeneration,20000000.0,England,False,Cannock Chase,single,Cannock Chase,Cannock Chase,primary_rule
+1,Carmarthenshire,,Tywi Valley Path (Walking and Cycling Route Project),16774912.0,Wales,False,Carmarthenshire,dropped_non_england,,,
+1,Carmarthenshire,,Carmarthen and Pembroke HWB (Public Health and Wellbeing Facilities Development),19992025.0,Wales,False,Carmarthenshire,dropped_non_england,,,
+1,Causeway Coast and Glens,,Portrush Recreation Grounds,1659500.0,non-England (NI or Wales),False,Causeway Coast and Glens,dropped_non_england,,,
+1,Central Bedfordshire,,Clophill (Transport Infrastructure Improvement Project),6757975.0,England,False,Central Bedfordshire,single,Central Bedfordshire,Central Bedfordshire,primary_rule
+1,Central Bedfordshire,,Houghton Regis (Community Wellbeing Hub),19941935.0,England,False,Central Bedfordshire,single,Central Bedfordshire,Central Bedfordshire,primary_rule
+1,Ceredigion,,Aberystwyth (Town Regeneration),10852123.0,Wales,False,Ceredigion,dropped_non_england,,,
+1,Chesterfield,,Connecting Chesterfield,19982028.0,England,False,Chesterfield,single,Chesterfield,Chesterfield,primary_rule
+1,City of Edinburgh,,Granton Gas Holder (Waterfront Cultural Regeneration),16482845.0,Scotland,False,City of Edinburgh,dropped_non_england,,,
+1,County Durham,,Bishop Auckland (Transport Infrastructure Improvement Project),20000000.0,England,False,County Durham,single,County Durham,County Durham,primary_rule
+1,Derbyshire,,South Derby Growth Zone & Infinity Garden Village,49597972.0,England,False,Derbyshire,county,Amber Valley|Bolsover|Chesterfield|Derbyshire Dales|Erewash|High Peak|North East Derbyshire|South Derbyshire,Derby|South Derbyshire,place_specific
+1,Derry City and Strabane,,Daisy Field Sports Hub (Redevelopment),4216993.0,non-England (NI or Wales),False,Derry City and Strabane,dropped_non_england,,,
+1,Derry City and Strabane,,Derg Active (Community Infrastructure Development),6470100.0,non-England (NI or Wales),False,Derry City and Strabane,dropped_non_england,,,
+1,Derry City and Strabane,,Acorn Farm (Sustainability and Community Development),5600430.0,non-England (NI or Wales),False,Derry City and Strabane,dropped_non_england,,,
+1,Doncaster,,Doncaster Town Centre,18610000.0,England,False,Doncaster,single,Doncaster,Doncaster,primary_rule
+1,Ealing,,Northolt (Multi-Modal) Travel Scheme,7231500.0,England,False,Ealing,single,Ealing,Ealing,primary_rule
+1,East Sussex,,"Exceat Bridge, Seaford",7957517.0,England,False,East Sussex,county,Eastbourne|Hastings|Lewes|Rother|Wealden,Lewes|Wealden,place_specific
+1,Eastbourne,,Eastbourne Borough Council (Eastbourne Town Centre Regeneration),19847287.0,England,False,Eastbourne,single,Eastbourne,Eastbourne,primary_rule
+1,Falkirk,,Westfield Roundabout (Transport Infrastructure Improvement Project),20000000.0,Scotland,False,Falkirk,dropped_non_england,,,
+1,Fermanagh and Omagh,Omagh Enterprise Company Ltd,Omagh Health Centre (Enterprise and Innovation Hub Development),4125000.0,non-England (NI or Wales),False,Fermanagh and Omagh,dropped_non_england,,,
+1,Forest of Dean,,Levelling up the Future of the Forest (of Dean),20000000.0,England,False,Forest of Dean,single,Forest of Dean,Forest of Dean,primary_rule
+1,Glasgow City,,Pollok Stables and Sawmill (Heritage and Community Centre Development),13050500.0,Scotland,False,Glasgow City,dropped_non_england,,,
+1,Gloucester,,Gloucester City Centre,20000000.0,England,False,Gloucester,single,Gloucester,Gloucester,primary_rule
+1,Gloucestershire,,Transport Project (Gloucester Docks Sustainable Travel Improvements),12822000.0,England,False,Gloucestershire,county,Cheltenham|Cotswold|Forest of Dean|Gloucester|Stroud|Tewkesbury,Gloucester,place_specific
+1,Highland,,Inverness Zero Carbon Cultural Regeneration,19856253.0,Scotland,False,Highland,dropped_non_england,,,
+1,Hinckley and Bosworth,,Twycross Zoo (National Science and Conservation Centre),19900000.0,England,False,Hinckley and Bosworth,single,Hinckley and Bosworth,Hinckley and Bosworth,primary_rule
+1,Isle of Wight,,East Cowes Marine Hub,5841254.0,England,False,Isle of Wight,single,Isle of Wight,Isle of Wight,primary_rule
+1,Isles of Scilly,,Scilly Sea Links,48443497.0,England,False,Isles of Scilly,single,Isles of Scilly,Isles of Scilly,primary_rule
+1,"Kingston upon Hull, City of",,MatrixAlbionCitycentre,19500000.0,England,False,"Kingston upon Hull, City of",single,"Kingston upon Hull, City of","Kingston upon Hull, City of",primary_rule
+1,Leeds,,Connecting West Leeds,20000000.0,England,False,Leeds,single,Leeds,Leeds,primary_rule
+1,Leicester,,"Pilot House, Leicester (Heritage Buildings Refurbishment)",8567318.0,England,False,Leicester,single,Leicester,Leicester,primary_rule
+1,Leicester,,Pioneer Park Workspace; Ian Marlow Centre Redevelopment; Abbey Court Redevelopment,19433000.0,England,False,Leicester,single,Leicester,Leicester,primary_rule
+1,Leicester,,Leicester Station Gateway,17643661.0,England,False,Leicester,single,Leicester,Leicester,primary_rule
+1,Lewes,,Lewes District Council (Seafo)od and Aquaculture Industries Improvement Project),12686307.0,England,False,Lewes,single,Lewes,Lewes,primary_rule
+1,Lincolnshire,,A16 Corridor Improvements,19558800.0,England,False,Lincolnshire,county,Boston|East Lindsey|Lincoln|North Kesteven|South Holland|South Kesteven|West Lindsey,Boston|East Lindsey|Lincoln|North Kesteven|South Holland|South Kesteven|West Lindsey,primary_rule
+1,Lisburn and Castlereagh,,Dundonald International Ice Bowl (DIIB),12200000.0,non-England (NI or Wales),False,Lisburn and Castlereagh,dropped_non_england,,,
+1,Liverpool,,Liverpool City Council Docks Cultural Regeneration,20000000.0,England,False,Liverpool,single,Liverpool,Liverpool,primary_rule
+1,Liverpool City Region,,Levelling Up for Recovery (Transport Infrastructure Improvements),37520000.0,England,False,Liverpool City Region,combined_authority,Halton|Knowsley|Liverpool|St. Helens|Sefton|Wirral,Halton|Knowsley|Liverpool|St. Helens|Sefton|Wirral,primary_rule
+1,Luton,,The Stage (Transforming Luton Town Centre),20000000.0,England,False,Luton,single,Luton,Luton,primary_rule
+1,Manchester,,The Culture in the City project,19823516.0,England,False,Manchester,single,Manchester,Manchester,primary_rule
+1,Medway,,Chatham Package (Town Regeneration),14400000.0,England,False,Medway,single,Medway,Medway,primary_rule
+1,Newark and Sherwood,,Southern Link Road,20000000.0,England,False,Newark and Sherwood,single,Newark and Sherwood,Newark and Sherwood,primary_rule
+1,Newcastle upon Tyne,,NCC west Denton Community Site (Sport and Well-being Hub),19800000.0,England,False,Newcastle upon Tyne,single,Newcastle upon Tyne,Newcastle upon Tyne,primary_rule
+1,Newcastle upon Tyne,,Grainger Market and Old Eldon Square and Blacket Street (Regeneration),20000000.0,England,False,Newcastle upon Tyne,single,Newcastle upon Tyne,Newcastle upon Tyne,primary_rule
+1,Newham,,Connecting to Opportunity,19818092.0,England,False,Newham,single,Newham,Newham,primary_rule
+1,Newham,,Newham 15 Minute Neighbourhoods,19959000.0,England,False,Newham,single,Newham,Newham,primary_rule
+1,North Ayrshire,,Infrastructure Improvements on B714 (Transport Infrastructure Improvement Project),23693443.33,Scotland,False,North Ayrshire,dropped_non_england,,,
+1,Northern Ireland,ESB Innovation UK Limited trading as ESB ecars,Upgrade EV Charging Network,3270000.0,non-England (NI or Wales),False,Northern Ireland,dropped_non_england,,,
+1,Nottingham,,Transport (Renewing Nottingham Local Streets Programme),18000000.0,England,False,Nottingham,single,Nottingham,Nottingham,primary_rule
+1,Nuneaton and Bedworth,,Bedworth (Physical Activity Environment),14950000.0,England,False,Nuneaton and Bedworth,single,Nuneaton and Bedworth,Nuneaton and Bedworth,primary_rule
+1,Pembrokeshire,,Heart of Pembrokeshire Rediscovering Haverfordwest (Cultural Regeneration),17700266.0,Wales,False,Pembrokeshire,dropped_non_england,,,
+1,Pendle,,Colne Town Centre (Investment),6531565.0,England,False,Pendle,single,Pendle,Pendle,primary_rule
+1,Peterborough,,Living Lab,20000000.0,England,False,Peterborough,single,Peterborough,Peterborough,primary_rule
+1,Plymouth,,WTTG (Woolwell to George Transport Scheme),19923910.0,England,False,Plymouth,single,Plymouth,Plymouth,primary_rule
+1,Portsmouth,,Transforming the visitor economy,20000000.0,England,False,Portsmouth,single,Portsmouth,Portsmouth,primary_rule
+1,Powys,,Montgomery Canal Restoration,15486183.0,Wales,False,Powys,dropped_non_england,,,
+1,Powys,,Brecon & Radnorshire Strategic Town Centre Investment,6900000.0,Wales,False,Powys,dropped_non_england,,,
+1,Renfrewshire,,AMIDS South (Travel Links Improvement Project),38725218.0,Scotland,False,Renfrewshire,dropped_non_england,,,
+1,Rhondda Cynon Taf,,Muni Arts Centre,5383142.0,non-England (NI or Wales),False,Rhondda Cynon Taf,dropped_non_england,,,
+1,Rhondda Cynon Taf,,Porth Transport Hub,3586091.0,non-England (NI or Wales),False,Rhondda Cynon Taf,dropped_non_england,,,
+1,Rhondda Cynon Taf,,A4119 Coed-ely Dualling Scheme,11416950.0,non-England (NI or Wales),False,Rhondda Cynon Taf,dropped_non_england,,,
+1,Rotherham,,Rotherham - Leisure Economy,19990000.0,England,False,Rotherham,single,Rotherham,Rotherham,primary_rule
+1,Rotherham,,Rotherham Town Centre,19549059.0,England,False,Rotherham,single,Rotherham,Rotherham,primary_rule
+1,Salford,,Salford Rise (Innovation Zone),13170933.0,England,False,Salford,single,Salford,Salford,primary_rule
+1,Sheffield,,Gateway to Sheffield,20000000.0,England,False,Sheffield,single,Sheffield,Sheffield,primary_rule
+1,Sheffield,,Attercliffe Regeneration,17041850.0,England,False,Sheffield,single,Sheffield,Sheffield,primary_rule
+1,Somerset,,Bridgwater Northern Corridor (Transport Infrastructure Improvement),10058181.0,England,False,Somerset,county,Mendip|Sedgemoor|South Somerset|Somerset West and Taunton,Sedgemoor,place_specific
+1,Southend-on-Sea,,Infrastructure Upgrades to Coastal Attractions,19900000.0,England,False,Southend-on-Sea,single,Southend-on-Sea,Southend-on-Sea,primary_rule
+1,Stockton-on-Tees,,Stockton South (Town Centre Regeneration),20000000.0,England,False,Stockton-on-Tees,single,Stockton-on-Tees,Stockton-on-Tees,primary_rule
+1,Stoke-on-Trent,,"The Goods Yard, Station Masterplan",16000000.0,England,False,Stoke-on-Trent,single,Stoke-on-Trent,Stoke-on-Trent,primary_rule
+1,Stoke-on-Trent,,The Town Centres Heritage,20000000.0,England,False,Stoke-on-Trent,single,Stoke-on-Trent,Stoke-on-Trent,primary_rule
+1,Stoke-on-Trent,,City Centre Regeneration Area,20000000.0,England,False,Stoke-on-Trent,single,Stoke-on-Trent,Stoke-on-Trent,primary_rule
+1,Sunderland,,Sunderland's Housing Eco-system,20000000.0,England,False,Sunderland,single,Sunderland,Sunderland,primary_rule
+1,Tameside,,Ashton (Town Centre Regeneration),19870000.0,England,False,Tameside,single,Tameside,Tameside,primary_rule
+1,Thanet,,Margate Digital,6306078.0,England,False,Thanet,single,Thanet,Thanet,primary_rule
+1,Thanet,,Ramsgate Future,19840000.0,England,False,Thanet,single,Thanet,Thanet,primary_rule
+1,Tower Hamlets,,Whitechapel Road (Improvement Programme),9337562.0,England,False,Tower Hamlets,single,Tower Hamlets,Tower Hamlets,primary_rule
+1,Wakefield,,Connect Wakefield and Tileyard North Phase 2,20000000.0,England,False,Wakefield,single,Wakefield,Wakefield,primary_rule
+1,Wandsworth,,Nine Elms (Music Education Centre),800000.0,England,False,Wandsworth,single,Wandsworth,Wandsworth,primary_rule
+1,West Dunbartonshire,,"Artizan Shopping Centre, Glencairn House & Connecting Dumbarton",19900000.0,Scotland,False,West Dunbartonshire,dropped_non_england,,,
+1,West Lindsey,,Thriving Gainsborough,10274858.0,England,False,West Lindsey,single,West Lindsey,West Lindsey,primary_rule
+1,Wirral,,Woodside (Woodside WaterFront Visitor and Gyratory Reconfiguration),19648873.0,England,False,Wirral,single,Wirral,Wirral,primary_rule
+1,Wolverhampton,,Wolverhampton City Learning Quarter,20000000.0,England,False,Wolverhampton,single,Wolverhampton,Wolverhampton,primary_rule
+1,Wrexham,,Maximise the potential of the post-COVID-19 visitor economy (Connectivity Improvement Project),13302704.0,Wales,False,Wrexham,dropped_non_england,,,
+1,Wyre Forest,,"Kidderminster Town Hall, Piano Building and Towpath (Regeneration)",17900000.0,England,False,Wyre Forest,single,Wyre Forest,Wyre Forest,primary_rule
+2,Aberdeenshire Council,,Cultural Tides: North Sea Connections in Aberdeenshire,20000000.0,Scotland,False,Aberdeenshire Council,dropped_non_england,,,
+2,Allerdale Borough Council,,Workington Gateway,9586777.0,England,False,Allerdale Borough Council,single,Allerdale,Allerdale,primary_rule
+2,"Armagh City, Banbridge and Craigavon Borough Council",,F.E. McWilliam Gallery & Studio Extension and Alterations,3573604.0,Northern Ireland,False,"Armagh City, Banbridge and Craigavon Borough Council",dropped_non_england,,,
+2,Ashfield District Council,,Science Discovery Centre and Planetarium,3100000.0,England,False,Ashfield District Council,single,Ashfield,Ashfield,primary_rule
+2,Bangor Marine Limited,,Marine Gardens Public Realm project,9829424.0,Northern Ireland,False,Bangor Marine Limited,dropped_non_england,,,
+2,Barnsley Metropolitan Borough Council,,Barnsley Futures (Barnsley Central),10243422.0,England,False,Barnsley Metropolitan Borough Council,single,Barnsley,Barnsley,primary_rule
+2,Bassetlaw District Council,,Levelling Up Worksop Town Centre,17968564.95,England,False,Bassetlaw District Council,single,Bassetlaw,Bassetlaw,primary_rule
+2,BCP Council,,BCP Coastal Communities Infrastructure,19993864.0,England,False,BCP Council,single,"Bournemouth, Christchurch and Poole","Bournemouth, Christchurch and Poole",primary_rule
+2,Belfast City Council,,Northern Ireland's Last Picturehouse - An Arts Centre for Belfast,4094000.0,Northern Ireland,False,Belfast City Council,dropped_non_england,,,
+2,Belfast International Airport Limited,,Belfast International Airport Decarbonisation Project,2327928.0,Northern Ireland,False,Belfast International Airport Limited,dropped_non_england,,,
+2,Blackburn with Darwen Borough Council,,Blackburn Growth Axis Transport Package (Southeast),20000000.0,England,False,Blackburn with Darwen Borough Council,single,Blackburn with Darwen,Blackburn with Darwen,primary_rule
+2,Blackpool Borough Council,,Multiversity,40000000.0,England,False,Blackpool Borough Council,single,Blackpool,Blackpool,primary_rule
+2,Blaenau Gwent County Borough Council,,HiVE,9360000.0,Wales,False,Blaenau Gwent County Borough Council,dropped_non_england,,,
+2,Borough of Broxbourne Council,,Waltham Cross Renaissance,14316988.0,England,False,Borough of Broxbourne Council,single,Broxbourne,Broxbourne,primary_rule
+2,Borough of Telford and Wrekin,,Broadening Aspirations through Education and Culture,20000000.0,England,False,Borough of Telford and Wrekin,single,Telford and Wrekin,Telford and Wrekin,primary_rule
+2,Boston Borough Council,,The Rosegarth Square Masterplan,14846596.0,England,False,Boston Borough Council,single,Boston,Boston,primary_rule
+2,Bridgend County Borough Council,,Grand Pavilion Porthcawl - A Landmark Legacy,17998316.0,Wales,False,Bridgend County Borough Council,dropped_non_england,,,
+2,Bristol City Council,,Transforming Filwood Broadway,14536470.0,England,False,Bristol City Council,single,"Bristol, City of","Bristol, City of",primary_rule
+2,Broxtowe Borough Council,,Kimberley Means Business,16539214.0,England,False,Broxtowe Borough Council,single,Broxtowe,Broxtowe,primary_rule
+2,Caerphilly County Borough Council,,Caerphilly Leisure & Wellbeing Hub,20000000.0,Wales,False,Caerphilly County Borough Council,dropped_non_england,,,
+2,Cambridgeshire and Peterborough Combined Authority*,,Peterborough Station Enhancements and Connectivity,47850000.0,England,True,Cambridgeshire and Peterborough Combined Authority,combined_authority,Cambridge|East Cambridgeshire|Fenland|Huntingdonshire|South Cambridgeshire|Peterborough,Peterborough,place_specific
+2,Canterbury City Council,,Connected Canterbury: Unlocking the Tales of England,19905911.0,England,False,Canterbury City Council,single,Canterbury,Canterbury,primary_rule
+2,Cardiff Council*,,Cardiff Crossrail Phase 1,50000000.0,Wales,True,Cardiff Council,dropped_non_england,,,
+2,Causeway Coast and Glens Borough Council,,Ballycastle Leisure Centre,8142850.0,Northern Ireland,False,Causeway Coast and Glens Borough Council,dropped_non_england,,,
+2,Cheshire West and Chester Council,,Transforming Ellesmere Port Town Centre,13378478.0,England,False,Cheshire West and Chester Council,single,Cheshire West and Chester,Cheshire West and Chester,primary_rule
+2,City and County of Swansea,,Lower Swansea Valley: Regenerating through the Vivian Legacy,20000000.0,Wales,False,City and County of Swansea,dropped_non_england,,,
+2,City of Lincoln Council,,Lincoln Western Growth Corridor (WGC) - Eastern Transport Access Scheme,20000000.0,England,False,City of Lincoln Council,single,Lincoln,Lincoln,primary_rule
+2,Colchester Borough Council,,Co-Creation: A Contemporary Colchester City Centre,19663063.0,England,False,Colchester Borough Council,single,Colchester,Colchester,primary_rule
+2,Conwy County Borough Council,,Conwy Coast to Valley Transport Connectivity,18620484.0,Wales,False,Conwy County Borough Council,dropped_non_england,,,
+2,Copeland Borough Council,,Industrial Solutions Hub (iSH) Enterprise Campus,20000000.0,England,False,Copeland Borough Council,single,Copeland,Copeland,primary_rule
+2,Cornwall Council*,,Mid Cornwall Metro,49995000.0,England,True,Cornwall Council,single,Cornwall,Cornwall,primary_rule
+2,Cumbria County Council,,Energy Coast Resilient Routes,17826697.0,England,False,Cumbria County Council,county,Allerdale|Barrow-in-Furness|Carlisle|Copeland|Eden|South Lakeland,Allerdale|Copeland,place_specific
+2,Denbighshire County Council,,"Protecting Ruthin's Unique Heritage, Wellbeing & Rural Communities.",10955908.0,Wales,False,Denbighshire County Council,dropped_non_england,,,
+2,Derby City Council,,Assemble (Learning Theatre),20000000.0,England,False,Derby City Council,single,Derby,Derby,primary_rule
+2,Derbyshire Dales District Council,,Ashbourne Reborn,13373509.0,England,False,Derbyshire Dales District Council,single,Derbyshire Dales,Derbyshire Dales,primary_rule
+2,Devon County Council,,Destination Exmouth,15765899.0,England,False,Devon County Council,county,East Devon|Exeter|Mid Devon|North Devon|South Hams|Teignbridge|Torridge|West Devon,East Devon,place_specific
+2,Dorset Council,,Weymouth Waterside Regeneration,19468083.0,England,False,Dorset Council,single,Dorset,Dorset,primary_rule
+2,Dover District Council,,Dover Beacon,18121647.0,England,False,Dover District Council,single,Dover,Dover,primary_rule
+2,Dumfries and Galloway Council,,Reactivating Galloway,17698660.0,Scotland,False,Dumfries and Galloway Council,dropped_non_england,,,
+2,Dundee City Council,,Green Transport Hub & Spokes,14400000.0,Scotland,False,Dundee City Council,dropped_non_england,,,
+2,East Ayrshire Council,,Cultural Kilmarnock,20000000.0,Scotland,False,East Ayrshire Council,dropped_non_england,,,
+2,East Lindsey District Council,,Lincolnshire Wolds Culture and Heritage Programme,8091774.0,England,False,East Lindsey District Council,single,East Lindsey,East Lindsey,primary_rule
+2,East Lothian Council,,Former Cockenzie Power Station Site Remediation and Preparation Works,11267841.0,Scotland,False,East Lothian Council,dropped_non_england,,,
+2,Fermanagh & Omagh District Council,,Lakeland,20000000.0,Northern Ireland,False,Fermanagh & Omagh District Council,dropped_non_england,,,
+2,Fife Council,,"River Leven Regeneration, Glenrothes and Central Fife",19410000.0,Scotland,False,Fife Council,dropped_non_england,,,
+2,Great Yarmouth Borough Council,,Great Yarmouth Riverside Gateway,20000000.0,England,False,Great Yarmouth Borough Council,single,Great Yarmouth,Great Yarmouth,primary_rule
+2,Greater London Authority*,,Transforming Colindale and Leyton for all,43166006.0,England,True,Greater London Authority,gla,Barking and Dagenham|Barnet|Bexley|Brent|Bromley|Camden|City of London|Croydon|Ealing|Enfield|Greenwich|Hackney|Hammersmith and Fulham|Haringey|Harrow|Havering|Hillingdon|Hounslow|Islington|Kensington and Chelsea|Kingston upon Thames|Lambeth|Lewisham|Merton|Newham|Redbridge|Richmond upon Thames|Southwark|Sutton|Tower Hamlets|Waltham Forest|Wandsworth|Westminster,Barnet|Waltham Forest,place_specific
+2,Gwynedd Council,,Llewyrch o'r Llechi: future prosperity from our industrial past,18830189.0,Wales,False,Gwynedd Council,dropped_non_england,,,
+2,Harlow District Council,,The Harlow Arts and Cultural Quarter,19999265.0,England,False,Harlow District Council,single,Harlow,Harlow,primary_rule
+2,Hartlepool Borough Council,,Catalysing Hartlepool's Screen Industries Production Village,16453891.0,England,False,Hartlepool Borough Council,single,Hartlepool,Hartlepool,primary_rule
+2,Herefordshire Council,,Hereford City Transport Package,19990449.0,England,False,Herefordshire Council,single,"Herefordshire, County of","Herefordshire, County of",primary_rule
+2,Hyndburn Borough Council,,The Accrington Acre: Our Heritage-Led Town Centre,20000000.0,England,False,Hyndburn Borough Council,single,Hyndburn,Hyndburn,primary_rule
+2,Inverclyde Council,,Greenock Central,19390000.0,Scotland,False,Inverclyde Council,dropped_non_england,,,
+2,Isle of Anglesey County Council,,Holyhead: A culture and heritage driven transformation,17047505.0,Wales,False,Isle of Anglesey County Council,dropped_non_england,,,
+2,Kent County Council*,,Dover Access Improvements,45000000.0,England,True,Kent County Council,county,Ashford|Canterbury|Dartford|Dover|Gravesham|Maidstone|Sevenoaks|Folkestone and Hythe|Swale|Thanet|Tonbridge and Malling|Tunbridge Wells,Dover,place_specific
+2,Kirklees Council,,Batley Town Centre,12003148.0,England,False,Kirklees Council,single,Kirklees,Kirklees,primary_rule
+2,Knowsley Metropolitan Borough Council,,Halewood Leisure and Connectivity Improvements,15356140.0,England,False,Knowsley Metropolitan Borough Council,single,Knowsley,Knowsley,primary_rule
+2,Lancashire County Council*,,"Levelling Up East Lancashire: Creating opportunities through greener, safer and healthier travel",49602741.0,England,True,Lancashire County Council,county,Burnley|Chorley|Fylde|Hyndburn|Lancaster|Pendle|Preston|Ribble Valley|Rossendale|South Ribble|West Lancashire|Wyre,Burnley|Hyndburn|Pendle|Rossendale|Ribble Valley,place_specific
+2,Lancaster City Council*,,Eden Project North,50000000.0,England,True,Lancaster City Council,single,Lancaster,Lancaster,primary_rule
+2,London Borough of Barking and Dagenham,,'Up the Heathway' - Dagenham Heathway LUF Application,10883067.5,England,False,London Borough of Barking and Dagenham,single,Barking and Dagenham,Barking and Dagenham,primary_rule
+2,London Borough of Camden,,"A Healthy & Connected Neighbourhood: improving the physical and community infrastructure across Gospel Oak, Haverstock, and Kentish Town South",7744517.0,England,False,London Borough of Camden,single,Camden,Camden,primary_rule
+2,London Borough of Hackney,,Releasing the potential of Hackney Central,19045400.0,England,False,London Borough of Hackney,single,Hackney,Hackney,primary_rule
+2,London Borough of Haringey,,Selby Centre Urban Village - Phase 1,20000000.0,England,False,London Borough of Haringey,single,Haringey,Haringey,primary_rule
+2,London Borough of Lewisham,,Lewisham 2025: Unlocking the economic and civic potential of our town centre,19061696.0,England,False,London Borough of Lewisham,single,Lewisham,Lewisham,primary_rule
+2,London Borough of Sutton,,Belmont Rail Frequency Improvement,14121979.0,England,False,London Borough of Sutton,single,Sutton,Sutton,primary_rule
+2,London Borough of Waltham Forest,,Walthamstow Culture for All,17244008.0,England,False,London Borough of Waltham Forest,single,Waltham Forest,Waltham Forest,primary_rule
+2,Malvern Hills District Council,,Malvern Theatres,19941040.0,England,False,Malvern Hills District Council,single,Malvern Hills,Malvern Hills,primary_rule
+2,Mansfield District Council,,Mansfield Connect,20000000.0,England,False,Mansfield District Council,single,Mansfield,Mansfield,primary_rule
+2,Mid and East Antrim Council,,Carnfunnock Country Park,6100018.0,Northern Ireland,False,Mid and East Antrim Council,dropped_non_england,,,
+2,Mid Ulster District Council,,Maghera Regeneration Project,9058971.0,Northern Ireland,False,Mid Ulster District Council,dropped_non_england,,,
+2,Neath Port Talbot County Borough Council,,Vale of Neath Heritage Corridor Visitor Attractor,17755359.0,Wales,False,Neath Port Talbot County Borough Council,dropped_non_england,,,
+2,Newry Mourne and Down District Council,,Camlough Lake Recreation Centre,2820555.0,Northern Ireland,False,Newry Mourne and Down District Council,dropped_non_england,,,
+2,Norfolk County Council*,,King's Lynn Sustainable Transport and Regeneration Scheme (King's Lynn STARS project),24115860.0,England,True,Norfolk County Council,county,Breckland|Broadland|Great Yarmouth|King's Lynn and West Norfolk|North Norfolk|Norwich|South Norfolk,King's Lynn and West Norfolk,place_specific
+2,North East Combined Authority,,Transport Decarbonisation in the North East,19597261.0,England,False,North East Combined Authority,combined_authority,County Durham|Gateshead|South Tyneside|Sunderland,County Durham|Gateshead|South Tyneside|Sunderland,primary_rule
+2,North East Lincolnshire Council,,Cleethorpes Masterplan,18412039.0,England,False,North East Lincolnshire Council,single,North East Lincolnshire,North East Lincolnshire,primary_rule
+2,North Lanarkshire Council,,Delivering on Cumbernauld's Town Vision,9225000.0,Scotland,False,North Lanarkshire Council,dropped_non_england,,,
+2,North Lincolnshire Borough Council,,Barton Principal Town Regeneration Project,19703042.0,England,False,North Lincolnshire Borough Council,single,North Lincolnshire,North Lincolnshire,primary_rule
+2,North Somerset Council,,"""If not now, when""? - a Levelling Up bid for the future of Weston-super-Mare, North Somerset",19979570.0,England,False,North Somerset Council,single,North Somerset,North Somerset,primary_rule
+2,Northumberland County Council,,Northumberland Sustainable Transport Access to Jobs,14712547.0,England,False,Northumberland County Council,single,Northumberland,Northumberland,primary_rule
+2,Oldham Metropolitan Borough Council,,Green Technology and Innovation Network,20000000.0,England,False,Oldham Metropolitan Borough Council,single,Oldham,Oldham,primary_rule
+2,Preston City Council,,Active Preston: Transforming Our Community Infrastructure,20000000.0,England,False,Preston City Council,single,Preston,Preston,primary_rule
+2,Reading Borough Council,,Culture and Community at Minster Quarter,19164000.0,England,False,Reading Borough Council,single,Reading,Reading,primary_rule
+2,Redcar and Cleveland Borough Council,,Connecting People and Place,19999859.0,England,False,Redcar and Cleveland Borough Council,single,Redcar and Cleveland,Redcar and Cleveland,primary_rule
+2,Richmondshire District Council,,Catterick Garrison Town Centre Regeneration project,19008679.0,England,False,Richmondshire District Council,single,Richmondshire,Richmondshire,primary_rule
+2,Rother District Council,,"Bexhill; Culture, Community and Skills",19192000.0,England,False,Rother District Council,single,Rother,Rother,primary_rule
+2,Rushmoor Borough Council,,Farnborough Leisure and Cultural Hub,20000000.0,England,False,Rushmoor Borough Council,single,Rushmoor,Rushmoor,primary_rule
+2,Rutland County Council,,Rural Innovation in Place - Levelling Up Proposition for Rutland and Melton,22950690.0,England,False,Rutland County Council,single,Rutland,Rutland|Melton,place_specific
+2,Sandwell Metropolitan Borough Council,,Haden Hill Leisure Centre,20000000.0,England,False,Sandwell Metropolitan Borough Council,single,Sandwell,Sandwell,primary_rule
+2,Sedgemoor District Council,,Somerset Training Academy for Health & Social Care,19715940.0,England,False,Sedgemoor District Council,single,Sedgemoor,Sedgemoor,primary_rule
+2,Shetland Islands Council*,,Fair Isle Ferry Infrastructure Project,26762313.0,Scotland,True,Shetland Islands Council,dropped_non_england,,,
+2,Shropshire Council,,Smithfield Riverside Redevelopment Programme and Transforming Movement and Public Spaces in Shrewsbury,18701269.0,England,False,Shropshire Council,single,Shropshire,Shropshire,primary_rule
+2,Slough Borough Council,,Destination Farnham Road,9292149.0,England,False,Slough Borough Council,single,Slough,Slough,primary_rule
+2,South Holland District Council,,The South Holland Health and Wellbeing Hub,20000000.0,England,False,South Holland District Council,single,South Holland,South Holland,primary_rule
+2,Southampton City Council,,Southampton City of Opportunity - Inclusive Access to Sport,20000000.0,England,False,Southampton City Council,single,Southampton,Southampton,primary_rule
+2,St Helens Borough Council,,"Earlestown: Regeneration through Culture, Community and Heritage",20000000.0,England,False,St Helens Borough Council,single,St. Helens,St. Helens,primary_rule
+2,Staffordshire County Council,,Investing in Mid-Staffordshire's Major Road Network,19836184.0,England,False,Staffordshire County Council,county,Cannock Chase|East Staffordshire|Lichfield|Newcastle-under-Lyme|South Staffordshire|Stafford|Staffordshire Moorlands|Tamworth,Cannock Chase|East Staffordshire|Lichfield|Newcastle-under-Lyme|South Staffordshire|Stafford|Staffordshire Moorlands|Tamworth,primary_rule
+2,Staffordshire Moorlands District Council,,Regeneration of Leek Town Centre,17110892.0,England,False,Staffordshire Moorlands District Council,single,Staffordshire Moorlands,Staffordshire Moorlands,primary_rule
+2,Stirling Council,,Stirling Forthside Redevelopment,19052300.0,Scotland,False,Stirling Council,dropped_non_england,,,
+2,Swale Borough Council,,Sheerness Revival,20000000.0,England,False,Swale Borough Council,single,Swale,Swale,primary_rule
+2,Tees Valley Combined Authority,,Tees Valley: Connecting our most deprived communities to opportunity through active travel,17784924.0,England,False,Tees Valley Combined Authority,combined_authority,Darlington|Hartlepool|Middlesbrough|Redcar and Cleveland|Stockton-on-Tees,Darlington|Hartlepool|Middlesbrough|Redcar and Cleveland|Stockton-on-Tees,primary_rule
+2,Tendring District Council,,Clacton Civic Quarter,19958224.0,England,False,Tendring District Council,single,Tendring,Tendring,primary_rule
+2,The Borough Council of Gateshead,,"Transforming the visitor economy; Gateshead Quays and The Sage, an Arena Conference and Exhibition Centre",20000000.0,England,False,The Borough Council of Gateshead,single,Gateshead,Gateshead,primary_rule
+2,The District Council of Folkestone and Hythe,,Folkestone - A Brighter Future,19791819.0,England,False,The District Council of Folkestone and Hythe,single,Folkestone and Hythe,Folkestone and Hythe,primary_rule
+2,The Ulster Branch of the Irish Rugby Football Union,,Club Capital Improvement Project,5125022.69,Northern Ireland,False,The Ulster Branch of the Irish Rugby Football Union,dropped_non_england,,,
+2,Torfaen County Borough Council,,Pontypool Cultural Hub & Cafe Quarter,7607805.0,Wales,False,Torfaen County Borough Council,dropped_non_england,,,
+2,Torridge District Council,,Appledore Clean Maritime Innovation Centre,15587980.0,England,False,Torridge District Council,single,Torridge,Torridge,primary_rule
+2,Trafford Borough Council,,The Redevelopment of Partington Sports Village,18276313.0,England,False,Trafford Borough Council,single,Trafford,Trafford,primary_rule
+2,Walsall Metropolitan Borough Council,,Willenhall Garden City,20000000.0,England,False,Walsall Metropolitan Borough Council,single,Walsall,Walsall,primary_rule
+2,West Devon Borough Council,,West Devon Transport Hub,13455000.0,England,False,West Devon Borough Council,single,West Devon,West Devon,primary_rule
+2,West Yorkshire Combined Authority*,,West Yorkshire Levelling Up - Bus Enhancement Package,41248832.0,England,True,West Yorkshire Combined Authority,combined_authority,Bradford|Calderdale|Kirklees|Leeds|Wakefield,Bradford|Calderdale|Kirklees|Leeds|Wakefield,primary_rule
+2,Wigan Council,,Haigh Hall,20000000.0,England,False,Wigan Council,single,Wigan,Wigan,primary_rule

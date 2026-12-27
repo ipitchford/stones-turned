@@ -1,0 +1,57 @@
+{
+ "inclusion_flow": {
+  "ids_in_kept_vintages": 374,
+  "ge2_parseable": 248,
+  "one_parseable": 109,
+  "none_parseable": 17
+ },
+ "direction": {
+  "later": 110,
+  "unchanged": 110,
+  "earlier": 28
+ },
+ "all": {
+  "n": 248,
+  "share_slip_gt0": 0.4435483870967742,
+  "share_slip_ge1y": 0.2903225806451613,
+  "median_slip_years": 0.0,
+  "median_slip_per_portfolio_year": 0.0
+ },
+ "infrastructure": {
+  "n": 77,
+  "share_slip_gt0": 0.4675324675324675,
+  "share_slip_ge1y": 0.33766233766233766,
+  "median_slip_years": 0.0,
+  "median_slip_per_portfolio_year": 0.0
+ },
+ "other": {
+  "n": 171,
+  "share_slip_gt0": 0.4327485380116959,
+  "share_slip_ge1y": 0.26900584795321636,
+  "median_slip_years": 0.0,
+  "median_slip_per_portfolio_year": 0.0
+ },
+ "diff_median_infra_minus_other": 0.0,
+ "diff_ci95": [
+  -0.0027378507871321013,
+  0.785763175906913
+ ],
+ "first_category_values": [
+  [
+   "Government Transformation and Service Delivery",
+   97
+  ],
+  [
+   "Infrastructure and Construction",
+   77
+  ],
+  [
+   "Military Capability",
+   40
+  ],
+  [
+   "ICT",
+   34
+  ]
+ ]
+}

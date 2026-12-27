@@ -1,0 +1,27 @@
+{
+ "n_rows": 293,
+ "n_non_project_rows": 3,
+ "withdrawal_quarantined": [
+  "TR0510002"
+ ],
+ "n_with_application": 213,
+ "no_application_by_stage": {
+  "Pre-application": 69,
+  "Withdrawn": 8
+ },
+ "n_projects": 290,
+ "n_complete": 187,
+ "share_ordered": 1.0,
+ "n_s1": 212,
+ "share_s1_le28": 1.0,
+ "pass": true,
+ "unparsed_dates": {
+  "app": 0,
+  "acc": 0,
+  "exs": 0,
+  "exc": 0,
+  "rec": 0,
+  "dec": 0,
+  "wd": 0
+ }
+}

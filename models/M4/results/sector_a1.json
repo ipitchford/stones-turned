@@ -1,0 +1,96 @@
+{
+ "note": "post-results; not pre-registered; snapshot 2026-12-21",
+ "cells": {
+  "business|2023-2026": {
+   "n": 2,
+   "decided": 0,
+   "withdrawn": 0,
+   "censored": 2,
+   "median_days": null
+  },
+  "energy|2011-2014": {
+   "n": 33,
+   "decided": 33,
+   "withdrawn": 0,
+   "censored": 0,
+   "median_days": 506
+  },
+  "energy|2015-2018": {
+   "n": 25,
+   "decided": 24,
+   "withdrawn": 1,
+   "censored": 0,
+   "median_days": 498
+  },
+  "energy|2019-2022": {
+   "n": 27,
+   "decided": 26,
+   "withdrawn": 0,
+   "censored": 1,
+   "median_days": 593
+  },
+  "energy|2023-2026": {
+   "n": 53,
+   "decided": 35,
+   "withdrawn": 2,
+   "censored": 16,
+   "median_days": 532
+  },
+  "transport|2011-2014": {
+   "n": 17,
+   "decided": 17,
+   "withdrawn": 0,
+   "censored": 0,
+   "median_days": 491
+  },
+  "transport|2015-2018": {
+   "n": 15,
+   "decided": 15,
+   "withdrawn": 0,
+   "censored": 0,
+   "median_days": 528
+  },
+  "transport|2019-2022": {
+   "n": 22,
+   "decided": 22,
+   "withdrawn": 0,
+   "censored": 0,
+   "median_days": 539
+  },
+  "transport|2023-2026": {
+   "n": 11,
+   "decided": 9,
+   "withdrawn": 0,
+   "censored": 2,
+   "median_days": 533
+  },
+  "waste|2011-2014": {
+   "n": 2,
+   "decided": 2,
+   "withdrawn": 0,
+   "censored": 0,
+   "median_days": 484
+  },
+  "waste|2019-2022": {
+   "n": 1,
+   "decided": 1,
+   "withdrawn": 0,
+   "censored": 0,
+   "median_days": 502
+  },
+  "water|2011-2014": {
+   "n": 1,
+   "decided": 1,
+   "withdrawn": 0,
+   "censored": 0,
+   "median_days": 561
+  },
+  "water|2023-2026": {
+   "n": 3,
+   "decided": 1,
+   "withdrawn": 0,
+   "censored": 2,
+   "median_days": 711
+  }
+ }
+}

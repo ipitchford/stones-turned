@@ -1,0 +1,294 @@
+{
+  "title": "M8 blind replication",
+  "inputs_scope": "SPEC.md and data/ only",
+  "tests_passed": [
+    "uncapped proportional allocation",
+    "binding-cap spillover allocation",
+    "recursive predecessor reconstruction",
+    "exact national-population normalization",
+    "paired self-comparison equals zero"
+  ],
+  "step1": {
+    "regression_2004_2024": {
+      "n_areas": 97,
+      "homes_coefficient": 0.9189426338520539,
+      "homes_coefficient_95_interval_hc3": [
+        0.6212404185656968,
+        1.216644849138411
+      ],
+      "output_per_job_coefficient": 0.011918398396284018,
+      "intercept": -0.00600696240225216,
+      "r_squared": 0.49691884186689816
+    },
+    "out_of_period_2014_2024": {
+      "training_homes_coefficient_2004_2014": 1.1181227886568816,
+      "training_intercept_2004_2014": -0.00539965110238121,
+      "model_weighted_rmse_percent": 1.9850458608682855,
+      "equal_growth_weighted_rmse_percent": 2.606585061306,
+      "difference_model_minus_equal_percentage_points": -0.6215392004377145,
+      "ratio_model_to_equal": 0.7615503864944659
+    }
+  },
+  "step2": {
+    "past": {
+      "comparison": "scenario less past",
+      "central_percent": 0.0,
+      "p5_percent": 0.0,
+      "p95_percent": 0.0,
+      "central_gbp_billion": 0.0,
+      "p5_gbp_billion": 0.0,
+      "p95_gbp_billion": 0.0
+    },
+    "method": {
+      "comparison": "scenario less past",
+      "central_percent": 0.04505552625241497,
+      "p5_percent": 0.0018872190940070418,
+      "p95_percent": 0.08465271427698262,
+      "central_gbp_billion": 0.9744555286037929,
+      "p5_gbp_billion": 0.040816548663511226,
+      "p95_gbp_billion": 1.8308587713832658
+    },
+    "stock": {
+      "comparison": "scenario less past",
+      "central_percent": -0.0237168021805087,
+      "p5_percent": -0.04367449931154661,
+      "p95_percent": -0.0020525480229483966,
+      "central_gbp_billion": -0.5129441586393734,
+      "p5_gbp_billion": -0.9445868432367496,
+      "p95_gbp_billion": -0.04439226294864648
+    },
+    "unaffordable": {
+      "comparison": "scenario less past",
+      "central_percent": 0.11916351020766183,
+      "p5_percent": 0.009295028476833713,
+      "p95_percent": 0.22196077466353886,
+      "central_gbp_billion": 2.577254134801424,
+      "p5_gbp_billion": 0.20103176327442895,
+      "p95_gbp_billion": 4.800541065536284
+    },
+    "productive": {
+      "comparison": "scenario less past",
+      "central_percent": 0.17299228873672756,
+      "p5_percent": 0.016316420385586717,
+      "p95_percent": 0.3228221353295758,
+      "central_gbp_billion": 3.7414565134791284,
+      "p5_gbp_billion": 0.35288958701056994,
+      "p95_gbp_billion": 6.981958500833753
+    },
+    "cities": {
+      "comparison": "scenario less past",
+      "central_percent": -0.09532582139584393,
+      "p5_percent": -0.1818415873860624,
+      "p95_percent": -0.00046041258329372186,
+      "central_gbp_billion": -2.0616954545703243,
+      "p5_gbp_billion": -3.932848085398638,
+      "p95_gbp_billion": -0.009957748239712856
+    }
+  },
+  "national_2024": {
+    "output_2024_gbp_billion": 2162.788029918,
+    "jobs_2024": 31287442.0,
+    "output_per_job_2024_gbp": 69126.3935836621
+  },
+  "scenario_details": {
+    "productive_selected_areas": [
+      "London",
+      "TLJ12",
+      "TLJ15",
+      "TLJ16",
+      "TLJ25",
+      "TLJ26",
+      "TLJ37",
+      "TLK71"
+    ],
+    "productive_selected_home_share": 0.2005884222668545,
+    "city_selected_areas": [
+      "Greater Manchester",
+      "Merseyside",
+      "North East cities",
+      "South Yorkshire",
+      "TLF14",
+      "TLF16",
+      "West Midlands",
+      "West Yorkshire",
+      "West of England"
+    ],
+    "allocation_checks": {
+      "past": {
+        "total": 1499999.9999999998,
+        "maximum_growth_rate": 0.10211029692178274,
+        "areas_at_cap": 0
+      },
+      "method": {
+        "total": 1499999.9999999998,
+        "maximum_growth_rate": 0.09244350474483022,
+        "areas_at_cap": 0
+      },
+      "stock": {
+        "total": 1499999.9999999998,
+        "maximum_growth_rate": 0.058080214274172925,
+        "areas_at_cap": 0
+      },
+      "unaffordable": {
+        "total": 1500000.0000000002,
+        "maximum_growth_rate": 0.1281140901143934,
+        "areas_at_cap": 0
+      },
+      "productive": {
+        "total": 1500000.0,
+        "maximum_growth_rate": 0.15,
+        "areas_at_cap": 8
+      },
+      "cities": {
+        "total": 1500000.0,
+        "maximum_growth_rate": 0.15,
+        "areas_at_cap": 9
+      }
+    }
+  },
+  "reconciliation": {
+    "housing": {
+      "stock": {
+        "2004": {
+          "pre_reconciliation_rebuilt": 21684360.2,
+          "reconciliation_factor": 1.0000000027669713,
+          "rebuilt": 21684360.26,
+          "published_england": 21684360.26,
+          "difference": 0.0
+        },
+        "2014": {
+          "pre_reconciliation_rebuilt": 23389956.229999997,
+          "reconciliation_factor": 1.0000000000000002,
+          "rebuilt": 23389956.230000004,
+          "published_england": 23389956.23,
+          "difference": 3.725290298461914e-09
+        },
+        "2024": {
+          "pre_reconciliation_rebuilt": 25617751.0,
+          "reconciliation_factor": 1.0,
+          "rebuilt": 25617751.0,
+          "published_england": 25617751.0,
+          "difference": 0.0
+        },
+        "2025": {
+          "pre_reconciliation_rebuilt": 25826351.0,
+          "reconciliation_factor": 1.0,
+          "rebuilt": 25826351.0,
+          "published_england": 25826351.0,
+          "difference": 0.0
+        }
+      },
+      "net_additions": {
+        "2015-16 [note 12]": {
+          "rebuilt": 195534.10963238435,
+          "published_england": 195534.109632384,
+          "difference": 3.4924596548080444e-10
+        },
+        "2016-17 [note 13]": {
+          "rebuilt": 223234.10963238424,
+          "published_england": 223234.109632384,
+          "difference": 2.3283064365386963e-10
+        },
+        "2017-18 [note 14]": {
+          "rebuilt": 228170.10963238435,
+          "published_england": 228170.109632384,
+          "difference": 3.4924596548080444e-10
+        },
+        "2018-19": {
+          "rebuilt": 247766.10963238424,
+          "published_england": 247766.109632384,
+          "difference": 2.3283064365386963e-10
+        },
+        "2019-20": {
+          "rebuilt": 248591.10963238435,
+          "published_england": 248591.109632384,
+          "difference": 3.4924596548080444e-10
+        },
+        "2020-21": {
+          "rebuilt": 217754.10963238435,
+          "published_england": 217754.109632384,
+          "difference": 3.4924596548080444e-10
+        },
+        "2021-22 [note 15]": {
+          "rebuilt": 234462.0,
+          "published_england": 234462.0,
+          "difference": 0.0
+        },
+        "2022-23 [note 16]": {
+          "rebuilt": 234292.0,
+          "published_england": 234292.0,
+          "difference": 0.0
+        },
+        "2023-24 [note 17]": {
+          "rebuilt": 221409.0,
+          "published_england": 221409.0,
+          "difference": 0.0
+        },
+        "2024-25 [r] [note 18]": {
+          "rebuilt": 208824.0,
+          "published_england": 208824.0,
+          "difference": 0.0
+        }
+      }
+    },
+    "local_housing_need": {
+      "rebuilt": 370408.19713104004,
+      "published_england": 370408.19713104004,
+      "difference": 0.0
+    }
+  },
+  "monte_carlo": {
+    "draws": 4000,
+    "seed": 0,
+    "k": "Uniform(0.6, 1.2)",
+    "q": "Uniform(0.1, 0.5)",
+    "e": "Uniform(0.02, 0.06) - Uniform(0, 0.13)",
+    "paired_across_scenarios": true
+  },
+  "ambiguities": [
+    {
+      "issue": "Meaning of H_new in log(H_new / H_now)",
+      "choice": "Used post-programme stock, H_now plus allocated new homes, divided by current stock."
+    },
+    {
+      "issue": "How to remove the constant from l",
+      "choice": "Subtracted log(sum(s * exp(raw_l))) so the post-shift national population is exactly unchanged."
+    },
+    {
+      "issue": "How to aggregate output per job to multi-LAD areas",
+      "choice": "Used total GVA divided by total jobs, equivalently a jobs-weighted mean."
+    },
+    {
+      "issue": "Meaning of average in W, output per job relative to the average of all areas",
+      "choice": "Used England aggregate output per job (total GVA divided by total jobs), not the unweighted mean of area rates."
+    },
+    {
+      "issue": "How to aggregate LAD affordability ratios to areas",
+      "choice": "Used a 2025-dwelling-stock-weighted mean of each LAD's 2021-2025 mean ratio."
+    },
+    {
+      "issue": "How to redistribute homes when the 15% cap binds",
+      "choice": "Used proportional water-filling among uncapped positive-weight areas in the scenario; if their capacity was exhausted, used current housing stock weights among all uncapped areas."
+    },
+    {
+      "issue": "Whether negative past net additions can imply negative new-home allocations",
+      "choice": "Floored scenario allocation weights at zero because the programme adds homes; no grouped area ultimately had a negative past weight."
+    },
+    {
+      "issue": "Which weights and error scale to use for the 2014-2024 prediction comparison",
+      "choice": "Fit weighted log changes using 2004 population shares; evaluated 2024 percentage level errors using 2014 population shares after scaling predictions to the national 2024 total. Reported both model and equal-growth WRMSE."
+    },
+    {
+      "issue": "Whether the prediction fit's intercept should be retained before national scaling",
+      "choice": "Retained the fitted intercept; national scaling then removed its common level effect while preserving relative predictions."
+    },
+    {
+      "issue": "Suppressed or absent Isles of Scilly inputs",
+      "choice": "Included its population and housing in the Cornwall and Isles of Scilly ITL3 area. Area productivity, output, and affordability use observed Cornwall values because the Scilly entries are suppressed or absent; its absent local-housing-need entry contributes zero, consistent with the supplied England total. No suppressed authority value was imputed."
+    },
+    {
+      "issue": "Random seed and pairing for the 4,000 draws",
+      "choice": "Used NumPy Generator seed 0 and the same k, q and e draw for every scenario before differencing against past."
+    }
+  ]
+}

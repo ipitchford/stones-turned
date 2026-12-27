@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this report, please cite it as below."
+type: dataset
+title: "Stones Turned: England's growth policy since No Stone Unturned, and a strategy that can be tested"
+abstract: "In 2012 the Prime Minister asked Michael Heseltine, a former minister, how the UK might create wealth more effectively. His report, No Stone Unturned in Pursuit of Growth, made 89 recommendations. This report looks at what became of them and at which policies for growth have since been shown to work, and says what the government, mayors and councils should do in the decisions due in 2027 and 2028. Each of its 35 recommendations has two dated tests: one of whether it was carried out and one of whether it worked. Most of the main proposals of 2012 were carried out only in part, and there is no consistent evidence that any of them made the economy grow faster. Three policies passed every test set for them, and none is large: a bonus for long-term unemployed people who stay in work, grants for research in any field, and more English classes. Two decisions already taken, more public investment and the changes to the planning rules, might add about £11 billion and £9 billion a year by the middle of the 2030s. The two recommendations that could be valued in the same way might add £1.7 billion, in a range from a loss of £1.1 billion to a gain of £4.6 billion. Whether mayors raise growth is not known, and what the £12 billion Local Growth Fund did for growth probably never will be. The report cites 160 works, 145 of them read in full, and contains eleven analyses of its own, made with public figures. Written with artificial intelligence. No outside expert has reviewed it. Each of its 780 statements was compared with the passages it rests on by two AI models made by different companies, working separately. That shows that the statements say what their sources say, and not that the sources are right or the judgements sound. None of the analyses is a randomised trial, and none can prove what a policy did. Author: Anonymous. Everything made for the package, programs included, is under CC0 1.0. The official data, quotations and fonts keep their own terms, listed in the package."
+authors:
+  - name: "Anonymous"
+version: "0.1.0-candidate"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25679974"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25679974"
+    description: "This version"
+  - type: doi
+    value: "10.5281/zenodo.25679973"
+    description: "All versions (concept DOI)"
+repository-code: "https://github.com/ipitchford/stones-turned"
+url: "https://evidencepress.org/releases/stones-turned/"
+license: CC0-1.0
+keywords:
+  - "economic growth"
+  - "England"
+  - "industrial strategy"
+  - "devolution"
+  - "local growth funding"
+  - "policy evaluation"
+  - "productivity"
+  - "Heseltine review"
+  - "planning reform"
+  - "adult skills"
+  - "infrastructure"
+  - "evidence-based policy"
+preferred-citation:
+  type: report
+  title: "Stones Turned: England's growth policy since No Stone Unturned, and a strategy that can be tested"
+  authors:
+    - name: "Anonymous"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25679974"
+  institution:
+    name: "Evidence Press"
+  notes: "Policy Identification Observatory. Version 0.1.0-candidate. Written with artificial intelligence; not reviewed by an outside expert."

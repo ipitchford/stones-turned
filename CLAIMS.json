@@ -1,0 +1,165 @@
+{
+ "schemaVersion": "1.0",
+ "release": "stones-turned",
+ "version": "0.1.0-candidate",
+ "doi": "10.5281/zenodo.25679974",
+ "conceptDoi": "10.5281/zenodo.25679973",
+ "authors": [
+  "Anonymous"
+ ],
+ "status": "unrefereed policy report; written and checked with artificial intelligence; no outside expert has reviewed it",
+ "howToTrace": "evidence/statements.jsonl holds every statement in the report with the passages or result files it rests on",
+ "claims": [
+  {
+   "id": "proposals-of-2012",
+   "statement": "Most of the main proposals of 2012 were carried out only in part, and there is no consistent evidence that any of them made the economy grow faster. In most cases no evaluation was done that could have shown it.",
+   "where": "Summary, What became of the proposals of 2012; Part I; Annex A",
+   "basis": "sources",
+   "limits": [
+    "The summary of Part I covers the main proposals. Annex A gives the government's reply to each of the 89 recommendations, but not what later happened to each."
+   ]
+  },
+  {
+   "id": "three-policies",
+   "statement": "Of the policies searched, three passed five tests: an effect properly measured, not already in place in full, worth more than its cost on cautious figures, a named body able to act, and the best argument against it answered. They are a bonus for long-term unemployed people who stay in work (Recommendation 12.6), grants for research in any field (13.3) and more English classes (12.7).",
+   "where": "Summary, What to do now; Chapters 12 and 13; Annex B",
+   "basis": "sources",
+   "limits": [
+    "None is large.",
+    "The trial of the bonus is old and its effect was clear in only two of six districts. No study of the effect of English classes on earnings in England was found."
+   ]
+  },
+  {
+   "id": "mayors",
+   "statement": "Across 72 districts in 12 mayoral combined authorities, output per hour fell by 1.9%, 0.9% or 2.0% relative to other districts outside London, depending on how the results are averaged. All three estimates rule out a gain of 2% or more.",
+   "where": "Chapter 3; Annex C",
+   "basis": "analysis M1",
+   "limits": [
+    "It does not show that mayors lowered productivity. Areas chose to sign deals, and the mayor and the deal arrived together.",
+    "Only the last of the three estimates is statistically distinguishable from no change."
+   ]
+  },
+  {
+   "id": "local-growth-fund",
+   "statement": "What the £12 billion Local Growth Fund did for growth is not known and probably never will be. The comparison made here could reliably detect only an effect of £8.79 or more a year for each £1, over 40 times what a clear success would have brought.",
+   "where": "Chapters 3 and 10; Annex C",
+   "basis": "analysis M10",
+   "limits": [
+    "It is not an estimate of what the fund did."
+   ]
+  },
+  {
+   "id": "what-can-be-tested",
+   "statement": "If £4.5 billion had been shared out by lot among councils, the best design tried would have recognised a good programme 21% of the time. With 300 projects of £15 million in small neighbourhoods it would do so 66% of the time, and with 150 of £30 million 93%.",
+   "where": "Chapter 10; Annex C",
+   "basis": "analysis M10",
+   "limits": [
+    "A good programme is taken to be one in which each £1 adds 20p of output a year, all of it as extra jobs in the neighbourhood."
+   ]
+  },
+  {
+   "id": "big-cities",
+   "statement": "If England's eight largest cities after London produced as much for each worker as their size would lead one to expect, the country might be between £30 billion and £86 billion a year better off.",
+   "where": "Chapters 8 and 9; Annex C",
+   "basis": "analysis M9",
+   "limits": [
+    "The gap could be an accident of the figures. On the lowest measure the range includes no shortfall at all.",
+    "No policy reviewed has been shown to close it."
+   ]
+  },
+  {
+   "id": "levelling-up-fund",
+   "statement": "Between 43% and 51% of the money awarded in the first two rounds of the Levelling Up Fund would have gone to other councils under three simple formulas. If the same awards had been handed out at random, between 60% and 74% would have been out of place.",
+   "where": "Chapter 9; Annex C",
+   "basis": "analysis M11",
+   "limits": [
+    "It does not show whether the projects chosen were better or worse than those that a formula would have paid for."
+   ]
+  },
+  {
+   "id": "local-plans",
+   "statement": "After councils adopted a local plan, the share of large housing schemes that they refused fell by 3.6 percentage points relative to others, but much of that was in London and it is smaller when later adopters are used for comparison. There was no clear rise in the number of homes built.",
+   "where": "Chapter 11; Annex C",
+   "basis": "analysis M7",
+   "limits": [
+    "Councils choose when to adopt.",
+    "A rise in building of up to 15% cannot be ruled out."
+   ]
+  },
+  {
+   "id": "where-homes-go",
+   "statement": "Building 1.5 million homes where output per job is highest, and not where the government's formula would put them, might add £1.6 billion a year, in a range from a loss of £0.2 billion to a gain of £3.2 billion. That is less than the 0.1% of output fixed beforehand as the least that would matter.",
+   "where": "Chapters 8 and 11; Annex C",
+   "basis": "analysis M8",
+   "limits": [
+    "It depends on the assumption that people who move gain 30% of the difference in pay between places."
+   ]
+  },
+  {
+   "id": "major-projects",
+   "statement": "The published cost of 57 infrastructure and construction projects rose by 14% over three years in total, or by between 5% and 14% if inflation is taken out. In 54% of the comparisons it stayed within a tenth either way, and in 5% it more than doubled.",
+   "where": "Chapter 11; Annex C",
+   "basis": "analysis M12",
+   "limits": [
+    "The lists give the cost last approved, not a forecast of the final bill.",
+    "A handful of projects make up much of the total."
+   ]
+  },
+  {
+   "id": "planning-decisions",
+   "statement": "The typical application for a major infrastructure project took 502 days to decide if it was made in 2011 to 2014 and 562 days in 2019 to 2022. The slow cases became much slower.",
+   "where": "Chapter 6; Annex C",
+   "basis": "analysis M4",
+   "limits": [
+    "The work done before an application is left out.",
+    "It cannot be said whether legal deadlines were missed."
+   ]
+  },
+  {
+   "id": "adult-skills",
+   "statement": "Adult participation in education and training fell by 6.5% in the seven areas that took over the budget in August 2019, relative to 71 other areas. A gap that size could easily be chance.",
+   "where": "Chapter 7; Annex C",
+   "basis": "analysis M5",
+   "limits": [
+    "It shows how residents fared, not what the devolved money did.",
+    "The pandemic fell in the middle of the period."
+   ]
+  },
+  {
+   "id": "weak-firms",
+   "statement": "Between 2010 and 2019 the gap between the job at the 10th percentile of output per job in UK firms and the job in the middle did not significantly widen.",
+   "where": "Chapter 5; Annex C",
+   "basis": "analysis M3",
+   "limits": [
+    "It describes what happened and not why."
+   ]
+  },
+  {
+   "id": "value-of-recommendations",
+   "statement": "The two recommendations that could be valued might together add £1.7 billion a year by the middle of the 2030s, in a range from a loss of £1.1 billion to a gain of £4.6 billion. Two decisions already taken might add about £11 billion (more public investment, if it is sustained) and about £9 billion (changes to the planning rules).",
+   "where": "Summary; Chapter 8; Annex C",
+   "basis": "analysis M13",
+   "limits": [
+    "77% of the £1.7 billion rests on judgement.",
+    "It is a comparison of sizes and not a forecast."
+   ]
+  },
+  {
+   "id": "grades",
+   "statement": "Of the 35 recommendations none has strong evidence that the action works, four have moderate evidence, eight limited, and for 23 no study of the effect was found.",
+   "where": "Summary; Chapter 8",
+   "basis": "the report's own grading",
+   "limits": [
+    "The grades describe evidence that the action works, not that the problem is real."
+   ]
+  }
+ ],
+ "notClaimed": [
+  "that any policy studied here caused the changes that followed it, except where a cited trial or evaluation supports that",
+  "that the search for policies was a systematic review",
+  "that the report's own analyses are the first on their subjects",
+  "that an outside expert has reviewed the report",
+  "that the statements in the sources are true",
+  "that the recommendations would raise growth by much"
+ ]
+}

@@ -1,0 +1,6621 @@
+{
+  "model": "M7: local plans, planning permission and housebuilding",
+  "replication": "blind; inputs restricted to SPEC.md and data/",
+  "generated_at": "2026-12-23T17:59:37+00:00",
+  "bootstrap": {
+    "type": "authority cluster bootstrap via multinomial multiplicities",
+    "draws": 299,
+    "seed": 20261223,
+    "interval": "95% percentile"
+  },
+  "tests_before_real_data": {
+    "synthetic_known_att": "passed (expected and obtained ATT = 2)",
+    "hand_weighted_mean": "passed (expected and obtained 2.5)",
+    "numeric_parser": "passed"
+  },
+  "diagnostics": {
+    "units_input": 326,
+    "units_analysis": 322,
+    "never_treated_analysis": 5,
+    "dropped_small_cohort_years": [
+      2024,
+      2025
+    ],
+    "dropped_small_cohort_codes": [
+      "E06000014",
+      "E07000032",
+      "E07000077",
+      "E08000015"
+    ],
+    "panel_rows": 7781,
+    "outcome_nonmissing": {
+      "Y1": 7604,
+      "Y2": 7756,
+      "Y3": 7763,
+      "P1": 7775
+    },
+    "stock_fallback_rows": 0
+  },
+  "estimates": {
+    "baseline": {
+      "Y1": {
+        "label": "Refusal share, major dwellings",
+        "config": "Pre-registered baseline",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.009081990355276544,
+            "interval_95_percentile": [
+              -0.040024700231775956,
+              0.018289802284461823
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.019363178240824362,
+            "interval_95_percentile": [
+              -0.04618133430810685,
+              0.005137202637394783
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.00555867304047703,
+            "interval_95_percentile": [
+              -0.03202727542834061,
+              0.016889718383338095
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": 0.0004502926848787579,
+            "interval_95_percentile": [
+              -0.027138411602395978,
+              0.028690152104278808
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.007288678450372734,
+            "interval_95_percentile": [
+              -0.01409649652473682,
+              0.02809463008348066
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.01582630535643569,
+            "interval_95_percentile": [
+              -0.040189327465535836,
+              0.006848271824988648
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": -0.009304137485060237,
+            "interval_95_percentile": [
+              -0.036149458829018995,
+              0.013159807751703416
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": -0.04352838994059722,
+            "interval_95_percentile": [
+              -0.0705314305088835,
+              -0.018384062049043536
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": -0.04734513310922435,
+            "interval_95_percentile": [
+              -0.07651735362767705,
+              -0.018830581514803952
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": -0.03250919769693363,
+            "interval_95_percentile": [
+              -0.06397794800625821,
+              -0.0015106823416497495
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.02574373390928521,
+            "interval_95_percentile": [
+              -0.06013189576074444,
+              0.007658777522670059
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.035714441795086704,
+            "interval_95_percentile": [
+              -0.07218605660747807,
+              0.001727381482192662
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.0326138562355652,
+            "interval_95_percentile": [
+              -0.07074225506517044,
+              0.012365963683438288
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.017491154879155396,
+            "interval_95_percentile": [
+              -0.06093813843700836,
+              0.029356473472054934
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.026490337699695523,
+            "interval_95_percentile": [
+              -0.07703596582350836,
+              0.029921771283663537
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.03624245878111539,
+            "interval_95_percentile": [
+              -0.0621071135593477,
+              -0.009012297072237765
+            ],
+            "bootstrap_sd": 0.014046522130280818,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.01,
+            "mde_80pct_power_two_sided_5pct": 0.03933026196478629,
+            "holm_adjusted_p_value": 0.02
+          },
+          "longer_run": {
+            "estimate": -0.027610704903757603,
+            "interval_95_percentile": [
+              -0.05999278937596197,
+              0.010184858660668658
+            ],
+            "bootstrap_sd": 0.018465274156709836,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.00525297410026529,
+            "interval_95_percentile": [
+              -0.025767749668655016,
+              0.013768697561092067
+            ],
+            "bootstrap_sd": 0.010461937855366029,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 4.582313119600794,
+          "df": 5,
+          "p_value": 0.4689463281441417,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y2": {
+        "label": "Net additional dwellings per 1,000 stock",
+        "config": "Pre-registered baseline",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.41165535547115534,
+            "interval_95_percentile": [
+              -1.1456127204604145,
+              0.3022055692648764
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.39031601753167855,
+            "interval_95_percentile": [
+              -1.0993385782089036,
+              0.35190094722628085
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.7309842125412264,
+            "interval_95_percentile": [
+              -1.288375936087883,
+              -0.16103441010325265
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.08891254628567799,
+            "interval_95_percentile": [
+              -0.6223941426639031,
+              0.5350333704746328
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.21917836466993204,
+            "interval_95_percentile": [
+              -0.6794911167396926,
+              0.19005545912634514
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.10256797571700957,
+            "interval_95_percentile": [
+              -0.5707019002777847,
+              0.3399919612751781
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.39555444041129445,
+            "interval_95_percentile": [
+              -0.17642436601799608,
+              0.8690626517294261
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.33163197802249667,
+            "interval_95_percentile": [
+              -0.42616544482867574,
+              0.9720116699329826
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.1855463050139473,
+            "interval_95_percentile": [
+              -0.7184083819655032,
+              1.0498920192440555
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": 0.8149543560230724,
+            "interval_95_percentile": [
+              -0.2851830097819834,
+              1.8374084487118887
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": 1.0859406504895146,
+            "interval_95_percentile": [
+              0.0199312951879898,
+              2.0581737132923528
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": 0.2882283099670757,
+            "interval_95_percentile": [
+              -0.9489266075154366,
+              1.4175708856063767
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.1915046533212366,
+            "interval_95_percentile": [
+              -1.7672570831330758,
+              1.0874574982437242
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.24130348147822628,
+            "interval_95_percentile": [
+              -1.6076335018863206,
+              1.0314737251216186
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.03441159348068599,
+            "interval_95_percentile": [
+              -1.704683272098347,
+              1.5548967485078276
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.4191328243658117,
+            "interval_95_percentile": [
+              -0.5750238947629458,
+              1.3071046260992076
+            ],
+            "bootstrap_sd": 0.5011425280041567,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.4166666666666667,
+            "mde_80pct_power_two_sided_5pct": 1.4031990784116386,
+            "holm_adjusted_p_value": 0.4166666666666667
+          },
+          "longer_run": {
+            "estimate": 0.1813898464352883,
+            "interval_95_percentile": [
+              -1.037156476562382,
+              1.3706910043519416
+            ],
+            "bootstrap_sd": 0.6295844512327401,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.36820929929993407,
+            "interval_95_percentile": [
+              -0.8364297432466499,
+              0.11310014378159139
+            ],
+            "bootstrap_sd": 0.2422908626982559,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 9.193573252263283,
+          "df": 5,
+          "p_value": 0.10158783766255104,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y3": {
+        "label": "Major dwelling permissions per 1,000 stock",
+        "config": "Pre-registered baseline",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": 0.005928073527747443,
+            "interval_95_percentile": [
+              -0.021651447182692827,
+              0.040531294444995966
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.0194497636336477,
+            "interval_95_percentile": [
+              -0.042181154826248554,
+              0.003844191922652678
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.009924360215892965,
+            "interval_95_percentile": [
+              -0.03232072044187138,
+              0.011549221951691804
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": 0.0011003325361786207,
+            "interval_95_percentile": [
+              -0.017186854781845354,
+              0.019896581429272916
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.00331123670544376,
+            "interval_95_percentile": [
+              -0.016806260477521266,
+              0.02475131085777789
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": 0.014502067436341895,
+            "interval_95_percentile": [
+              0.0007777496846213222,
+              0.029829803243108632
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.022236672152700938,
+            "interval_95_percentile": [
+              0.005601805627637442,
+              0.04398901881352322
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.035844234639282206,
+            "interval_95_percentile": [
+              0.016594120035678648,
+              0.06004437542021561
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.015400915478505793,
+            "interval_95_percentile": [
+              -0.008312873345938932,
+              0.04102920725427839
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": -0.00099204146909245,
+            "interval_95_percentile": [
+              -0.030663730395362437,
+              0.028368686144381365
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.023346129783491158,
+            "interval_95_percentile": [
+              -0.05333109276883648,
+              0.0075697959537353665
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.01341777886491267,
+            "interval_95_percentile": [
+              -0.04764147489026591,
+              0.024253719444983654
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.007586229681781428,
+            "interval_95_percentile": [
+              -0.04634863422236809,
+              0.032907913974763996
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.01918446334630082,
+            "interval_95_percentile": [
+              -0.06769273446660135,
+              0.03000316913625988
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.01666234570690183,
+            "interval_95_percentile": [
+              -0.06834334907928484,
+              0.036218786017638276
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.0009838283864183818,
+            "interval_95_percentile": [
+              -0.02412690763618326,
+              0.029947517436443902
+            ],
+            "bootstrap_sd": 0.013175009710806629,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.94,
+            "mde_80pct_power_two_sided_5pct": 0.03689002719025856
+          },
+          "longer_run": {
+            "estimate": -0.016039389476677584,
+            "interval_95_percentile": [
+              -0.05140918912592256,
+              0.023527830773226045
+            ],
+            "bootstrap_sd": 0.019241702008151906,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.0038068962160341677,
+            "interval_95_percentile": [
+              -0.022899822444527183,
+              0.015767086861464177
+            ],
+            "bootstrap_sd": 0.00974557888465012,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 6.489501820181504,
+          "df": 5,
+          "p_value": 0.26145677245937354,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "P1": {
+        "label": "Refusal share, householder developments",
+        "config": "Pre-registered baseline",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.0033896967428658623,
+            "interval_95_percentile": [
+              -0.009996370080495911,
+              0.0034577127827074275
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.004540932877677877,
+            "interval_95_percentile": [
+              -0.010722796691776568,
+              0.00187036301425245
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.004739885897200873,
+            "interval_95_percentile": [
+              -0.010324302428797037,
+              0.00047806402559387993
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.0021377522162395616,
+            "interval_95_percentile": [
+              -0.007382888457177779,
+              0.0027103248522346965
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.0031234062470924164,
+            "interval_95_percentile": [
+              -0.007332468294816221,
+              0.0007370629315665308
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.0014915656572287261,
+            "interval_95_percentile": [
+              -0.005750581274852499,
+              0.002474018712069598
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.00048773762400321685,
+            "interval_95_percentile": [
+              -0.004924486623831459,
+              0.0056095296632560476
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": -0.0008767009756920525,
+            "interval_95_percentile": [
+              -0.006808524752788235,
+              0.005153627066305092
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.0014997650941494663,
+            "interval_95_percentile": [
+              -0.0058103803460788925,
+              0.009241431956778186
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": 0.0008484007489566132,
+            "interval_95_percentile": [
+              -0.008150133483025037,
+              0.00993237295259377
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.0004274347658461741,
+            "interval_95_percentile": [
+              -0.009964635661458467,
+              0.009293350937067351
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.0015836228298570921,
+            "interval_95_percentile": [
+              -0.01341230818261299,
+              0.010529197295099485
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.00269093830273601,
+            "interval_95_percentile": [
+              -0.01793829026327251,
+              0.012598706454453224
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.007918504275382873,
+            "interval_95_percentile": [
+              -0.0256462975210208,
+              0.008067723373650063
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.009055959906980666,
+            "interval_95_percentile": [
+              -0.029189302767132042,
+              0.007155804851115169
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.0005384218385042082,
+            "interval_95_percentile": [
+              -0.009017874643032001,
+              0.008013636375338095
+            ],
+            "bootstrap_sd": 0.004530575128867797,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.9133333333333333,
+            "mde_80pct_power_two_sided_5pct": 0.012685610360829831
+          },
+          "longer_run": {
+            "estimate": -0.0043352920161605635,
+            "interval_95_percentile": [
+              -0.01831145319268167,
+              0.008021245884598804
+            ],
+            "bootstrap_sd": 0.006830707478562016,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.003586334796215318,
+            "interval_95_percentile": [
+              -0.008268388619013033,
+              0.0008580727581891073
+            ],
+            "bootstrap_sd": 0.0023657004045961752,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 4.816946142264202,
+          "df": 5,
+          "p_value": 0.4386265039952042,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      }
+    },
+    "controls_six_years_later": {
+      "Y1": {
+        "label": "Refusal share, major dwellings",
+        "config": "Never-treated plus authorities treated at least six years later",
+        "group_time_cells": 149,
+        "events": {
+          "-8": {
+            "estimate": -0.01727561385186779,
+            "interval_95_percentile": [
+              -0.0504377115608836,
+              0.013809974282269892
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "-7": {
+            "estimate": -0.03224419168512173,
+            "interval_95_percentile": [
+              -0.05997784059693084,
+              -0.0047179689483811274
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "-6": {
+            "estimate": -0.017794721941008194,
+            "interval_95_percentile": [
+              -0.048826078146116676,
+              0.009758086115427604
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-5": {
+            "estimate": -0.010324829773442273,
+            "interval_95_percentile": [
+              -0.037783676230252895,
+              0.016959945128894184
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-4": {
+            "estimate": -0.0007664478298060175,
+            "interval_95_percentile": [
+              -0.022973994476306565,
+              0.020089917748898536
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-2": {
+            "estimate": -0.012643758381205366,
+            "interval_95_percentile": [
+              -0.03603364428025603,
+              0.010015943850521528
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-1": {
+            "estimate": 0.007986477121576109,
+            "interval_95_percentile": [
+              -0.02002362490146959,
+              0.03350641081090391
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "0": {
+            "estimate": -0.007924185176619386,
+            "interval_95_percentile": [
+              -0.03604891056495158,
+              0.025595131907821693
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "1": {
+            "estimate": -0.007065943359555479,
+            "interval_95_percentile": [
+              -0.04344803828455484,
+              0.033603478683406164
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "2": {
+            "estimate": 0.005550877769132761,
+            "interval_95_percentile": [
+              -0.031868983660780614,
+              0.051493733764230935
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "3": {
+            "estimate": 0.010754434585268438,
+            "interval_95_percentile": [
+              -0.04052943081367857,
+              0.06632799624453202
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "4": {
+            "estimate": -0.011047157315098336,
+            "interval_95_percentile": [
+              -0.06396691186188719,
+              0.04477408350459711
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          },
+          "5": {
+            "estimate": -0.03956971647808838,
+            "interval_95_percentile": [
+              -0.1071335112599361,
+              0.03076849331309819
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 6
+          },
+          "6": {
+            "estimate": -0.014490128330195555,
+            "interval_95_percentile": [
+              -0.08880545045078526,
+              0.06594238864176287
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 5
+          },
+          "7": {
+            "estimate": -0.0069834031309130035,
+            "interval_95_percentile": [
+              -0.08220685756299892,
+              0.07246313550813814
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 4
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.008216948329160064,
+            "interval_95_percentile": [
+              -0.043629501754277204,
+              0.034328371843878686
+            ],
+            "bootstrap_sd": 0.021278781578774227,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.6966666666666667,
+            "mde_80pct_power_two_sided_5pct": 0.05958058842056783
+          },
+          "longer_run": {
+            "estimate": -0.012267194133805368,
+            "interval_95_percentile": [
+              -0.06731146083059614,
+              0.04412013791430702
+            ],
+            "bootstrap_sd": 0.030060284342301426,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.015681161016249202,
+            "interval_95_percentile": [
+              -0.03732406596099635,
+              0.006273029434091776
+            ],
+            "bootstrap_sd": 0.01174974095315937,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 5.450638595867167,
+          "df": 5,
+          "p_value": 0.3633889024769166,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y2": {
+        "label": "Net additional dwellings per 1,000 stock",
+        "config": "Never-treated plus authorities treated at least six years later",
+        "group_time_cells": 149,
+        "events": {
+          "-8": {
+            "estimate": -0.49770589935432485,
+            "interval_95_percentile": [
+              -1.3109192848019513,
+              0.3345904062327296
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "-7": {
+            "estimate": -0.6580746515508686,
+            "interval_95_percentile": [
+              -1.5178252535636285,
+              0.22174811485807056
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "-6": {
+            "estimate": -0.9475937471463952,
+            "interval_95_percentile": [
+              -1.6056430039081682,
+              -0.2780119657264464
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-5": {
+            "estimate": -0.3413014077083756,
+            "interval_95_percentile": [
+              -0.9105713137097751,
+              0.33956493754258743
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-4": {
+            "estimate": -0.35425578377907646,
+            "interval_95_percentile": [
+              -0.7925836421499662,
+              0.06032853772051849
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-2": {
+            "estimate": 0.09936354299338054,
+            "interval_95_percentile": [
+              -0.3414980792123311,
+              0.5651205044971407
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-1": {
+            "estimate": 0.8105391360594637,
+            "interval_95_percentile": [
+              0.19594862515091777,
+              1.4461345037741793
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "0": {
+            "estimate": 0.7966550755965618,
+            "interval_95_percentile": [
+              0.03251873195975498,
+              1.4991366271522162
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "1": {
+            "estimate": 0.5177517934059707,
+            "interval_95_percentile": [
+              -0.2848884953166496,
+              1.3871699792237113
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "2": {
+            "estimate": 1.0329226037096058,
+            "interval_95_percentile": [
+              -0.044465634392935216,
+              2.2336238628877627
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "3": {
+            "estimate": 0.44102805533455874,
+            "interval_95_percentile": [
+              -0.7521301119564429,
+              1.6047449697550862
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "4": {
+            "estimate": -0.004445672305593393,
+            "interval_95_percentile": [
+              -1.240118307169413,
+              1.2587191815451064
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          },
+          "5": {
+            "estimate": 0.29240810576001236,
+            "interval_95_percentile": [
+              -1.2700872454184204,
+              1.8074138173817504
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 6
+          },
+          "6": {
+            "estimate": 1.460110176835003,
+            "interval_95_percentile": [
+              -0.39554202465532273,
+              3.223145244132986
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 5
+          },
+          "7": {
+            "estimate": 1.761225683256621,
+            "interval_95_percentile": [
+              -0.4856672543225021,
+              4.139213050957152
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 4
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.5127199935835193,
+            "interval_95_percentile": [
+              -0.3455851780981764,
+              1.4383201886987582
+            ],
+            "bootstrap_sd": 0.46948270605130094,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.2733333333333333,
+            "mde_80pct_power_two_sided_5pct": 1.3145515769436424
+          },
+          "longer_run": {
+            "estimate": 0.7900652697761203,
+            "interval_95_percentile": [
+              -0.6053039928793996,
+              2.2065874595911987
+            ],
+            "bootstrap_sd": 0.7116202206095554,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.5597862979078082,
+            "interval_95_percentile": [
+              -1.0894299880610558,
+              0.02891084457652711
+            ],
+            "bootstrap_sd": 0.2887846773650965,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 9.38685391869089,
+          "df": 5,
+          "p_value": 0.09459365054432903,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y3": {
+        "label": "Major dwelling permissions per 1,000 stock",
+        "config": "Never-treated plus authorities treated at least six years later",
+        "group_time_cells": 149,
+        "events": {
+          "-8": {
+            "estimate": -0.0019920619778299206,
+            "interval_95_percentile": [
+              -0.034954538568994636,
+              0.039677717686873164
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "-7": {
+            "estimate": -0.024002457307006734,
+            "interval_95_percentile": [
+              -0.05118733364464947,
+              0.004073457399946403
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "-6": {
+            "estimate": -0.013922025821005844,
+            "interval_95_percentile": [
+              -0.03629150596667413,
+              0.01019522832098229
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-5": {
+            "estimate": -0.004041351199179912,
+            "interval_95_percentile": [
+              -0.021898177933455214,
+              0.014509598661485193
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-4": {
+            "estimate": 0.0012699837042116431,
+            "interval_95_percentile": [
+              -0.016328130522318702,
+              0.020835144639352876
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-2": {
+            "estimate": 0.01615915503799531,
+            "interval_95_percentile": [
+              0.001329986724929796,
+              0.03338003697760876
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-1": {
+            "estimate": 0.02381753761778496,
+            "interval_95_percentile": [
+              0.006260955574914426,
+              0.0433830571307323
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "0": {
+            "estimate": 0.02460511280721709,
+            "interval_95_percentile": [
+              0.0017919589735936952,
+              0.047066080352114625
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "1": {
+            "estimate": 0.014069232324401354,
+            "interval_95_percentile": [
+              -0.012151967248390634,
+              0.04251772752230905
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "2": {
+            "estimate": 0.014854668918061545,
+            "interval_95_percentile": [
+              -0.017270635596569106,
+              0.051605692195716396
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "3": {
+            "estimate": -0.012741780694160812,
+            "interval_95_percentile": [
+              -0.05047546967088922,
+              0.029706543503632245
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "4": {
+            "estimate": -0.0047186414479848185,
+            "interval_95_percentile": [
+              -0.0489748707921004,
+              0.04757541374998495
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          },
+          "5": {
+            "estimate": 0.003362197557540255,
+            "interval_95_percentile": [
+              -0.056513778140147415,
+              0.06680528534974264
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 6
+          },
+          "6": {
+            "estimate": 0.03556440052647481,
+            "interval_95_percentile": [
+              -0.04262268250184822,
+              0.11462414746710395
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 5
+          },
+          "7": {
+            "estimate": 0.061376314771423135,
+            "interval_95_percentile": [
+              -0.031130926880539825,
+              0.1533323310468406
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 4
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.006571798244179102,
+            "interval_95_percentile": [
+              -0.026672485926972293,
+              0.04136315084969591
+            ],
+            "bootstrap_sd": 0.017890269819888588,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.74,
+            "mde_80pct_power_two_sided_5pct": 0.05009275549568804
+          },
+          "longer_run": {
+            "estimate": 0.016568498142658514,
+            "interval_95_percentile": [
+              -0.0400895770348233,
+              0.08028326064675367
+            ],
+            "bootstrap_sd": 0.030210152978659383,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.008537582520162155,
+            "interval_95_percentile": [
+              -0.027558049461853324,
+              0.014053398029617538
+            ],
+            "bootstrap_sd": 0.010631194670952181,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 5.564372698475281,
+          "df": 5,
+          "p_value": 0.3509388024438241,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "P1": {
+        "label": "Refusal share, householder developments",
+        "config": "Never-treated plus authorities treated at least six years later",
+        "group_time_cells": 149,
+        "events": {
+          "-8": {
+            "estimate": -0.00263150603668548,
+            "interval_95_percentile": [
+              -0.011545222741714718,
+              0.0069961962420766735
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "-7": {
+            "estimate": -0.0044276467698181644,
+            "interval_95_percentile": [
+              -0.012781444613562796,
+              0.00405851046637973
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "-6": {
+            "estimate": -0.005792260863000808,
+            "interval_95_percentile": [
+              -0.01312193539170405,
+              0.0012004661863587777
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-5": {
+            "estimate": -0.003231852228259611,
+            "interval_95_percentile": [
+              -0.009519081380808397,
+              0.0021552855165730984
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-4": {
+            "estimate": -0.0039531338722144285,
+            "interval_95_percentile": [
+              -0.008365463081027515,
+              0.0003769954297476394
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-2": {
+            "estimate": -0.0007205403719365706,
+            "interval_95_percentile": [
+              -0.005283175548840847,
+              0.003623005556305939
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-1": {
+            "estimate": 0.002611046228114855,
+            "interval_95_percentile": [
+              -0.0032747599883885987,
+              0.008511123338748679
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "0": {
+            "estimate": 0.0006026618838971897,
+            "interval_95_percentile": [
+              -0.006601896208846455,
+              0.008049296837518118
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "1": {
+            "estimate": 0.0019390704950420076,
+            "interval_95_percentile": [
+              -0.007076227380559846,
+              0.013614872382972595
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "2": {
+            "estimate": 0.0003863691069127697,
+            "interval_95_percentile": [
+              -0.011155725761272448,
+              0.013793317095417921
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "3": {
+            "estimate": -0.0042915683197806784,
+            "interval_95_percentile": [
+              -0.01853075889613078,
+              0.009726100618063232
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "4": {
+            "estimate": -0.00563043878043485,
+            "interval_95_percentile": [
+              -0.02339821097043771,
+              0.012064978268188187
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          },
+          "5": {
+            "estimate": -0.0024276848566268604,
+            "interval_95_percentile": [
+              -0.024080816839186052,
+              0.01934832698640908
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 6
+          },
+          "6": {
+            "estimate": -0.007570512464039247,
+            "interval_95_percentile": [
+              -0.02865540426792567,
+              0.013000744325466993
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 5
+          },
+          "7": {
+            "estimate": -0.02206458325420561,
+            "interval_95_percentile": [
+              -0.04943649726820546,
+              0.0010580921194344665
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 4
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.0015702650784984037,
+            "interval_95_percentile": [
+              -0.014742564275864052,
+              0.01154144436719952
+            ],
+            "bootstrap_sd": 0.006670324276522788,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.8466666666666667,
+            "mde_80pct_power_two_sided_5pct": 0.018676907974263805
+          },
+          "longer_run": {
+            "estimate": -0.008396957535017449,
+            "interval_95_percentile": [
+              -0.026427382043039203,
+              0.008420837036640537
+            ],
+            "bootstrap_sd": 0.009350063672620314,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.004007279953995699,
+            "interval_95_percentile": [
+              -0.010312483736167376,
+              0.0019730077808698602
+            ],
+            "bootstrap_sd": 0.0030087510132243557,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 5.9631420923583205,
+          "df": 5,
+          "p_value": 0.30982189329006793,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      }
+    },
+    "within_region_demeaned": {
+      "Y1": {
+        "label": "Refusal share, major dwellings",
+        "config": "Outcomes demeaned by two-region group and year",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": 0.0015345518202557443,
+            "interval_95_percentile": [
+              -0.02730233632582262,
+              0.027790508504002005
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.010115031444997565,
+            "interval_95_percentile": [
+              -0.035217598654913265,
+              0.014259293287411058
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": 0.0003566501842521103,
+            "interval_95_percentile": [
+              -0.02540738819968525,
+              0.0234565129346117
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": 0.0035459565845816702,
+            "interval_95_percentile": [
+              -0.023049539402748762,
+              0.03029728322866843
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.0076062903483271795,
+            "interval_95_percentile": [
+              -0.013833194392292662,
+              0.02832334665835073
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.014241516597530986,
+            "interval_95_percentile": [
+              -0.03787893532772421,
+              0.007963627558761647
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": -0.0053743154244099344,
+            "interval_95_percentile": [
+              -0.032149969737849574,
+              0.017446957040593476
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": -0.037029629415563904,
+            "interval_95_percentile": [
+              -0.06376224215286386,
+              -0.010617443771604493
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": -0.03806303736022906,
+            "interval_95_percentile": [
+              -0.06764756331529073,
+              -0.010736778625226089
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": -0.021872881595045843,
+            "interval_95_percentile": [
+              -0.05217984162321653,
+              0.00908981262034593
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.014880496281051356,
+            "interval_95_percentile": [
+              -0.045964760686868764,
+              0.018377616909345394
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.02710906271453063,
+            "interval_95_percentile": [
+              -0.062720636926251,
+              0.008999514878515498
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.026289661017098998,
+            "interval_95_percentile": [
+              -0.06456661941923932,
+              0.01706125766447221
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.015651336745901964,
+            "interval_95_percentile": [
+              -0.0609499896543677,
+              0.031241428570255008
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.026850275865781405,
+            "interval_95_percentile": [
+              -0.07117990426620005,
+              0.021579196804356375
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.02754079473058663,
+            "interval_95_percentile": [
+              -0.05253737554165448,
+              -0.0004831653212589922
+            ],
+            "bootstrap_sd": 0.013478495619402639,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.05,
+            "mde_80pct_power_two_sided_5pct": 0.03773978773432739
+          },
+          "longer_run": {
+            "estimate": -0.022156166524872872,
+            "interval_95_percentile": [
+              -0.05533663042572013,
+              0.014102715386680427
+            ],
+            "bootstrap_sd": 0.01757936268958326,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": 0.0005856834984838278,
+            "interval_95_percentile": [
+              -0.01927808049605348,
+              0.019017012356530562
+            ],
+            "bootstrap_sd": 0.010151397084136071,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 2.2438984395570154,
+          "df": 5,
+          "p_value": 0.8144703681243533,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y2": {
+        "label": "Net additional dwellings per 1,000 stock",
+        "config": "Outcomes demeaned by two-region group and year",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.3514121757112158,
+            "interval_95_percentile": [
+              -1.061465592803927,
+              0.35519672558112825
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.33673061045507213,
+            "interval_95_percentile": [
+              -1.0439421742144521,
+              0.38279223883463653
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.6595340323379485,
+            "interval_95_percentile": [
+              -1.2133116846391896,
+              -0.09597932678322271
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.044491524377201434,
+            "interval_95_percentile": [
+              -0.5817956527096007,
+              0.5926283090022955
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.20992775168419212,
+            "interval_95_percentile": [
+              -0.6507133492866778,
+              0.2271814821239149
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.11958341415139816,
+            "interval_95_percentile": [
+              -0.6035505571530827,
+              0.31768378569809463
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.3854889662457365,
+            "interval_95_percentile": [
+              -0.1861675171399629,
+              0.8351653834527908
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.287849210041608,
+            "interval_95_percentile": [
+              -0.45497403327619745,
+              0.9071454697668654
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.14382003526546966,
+            "interval_95_percentile": [
+              -0.7599924901164202,
+              0.9917455956231064
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": 0.7866526828143242,
+            "interval_95_percentile": [
+              -0.3361553377096904,
+              1.8040598846068026
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": 1.0183545778381975,
+            "interval_95_percentile": [
+              -0.038481005576881624,
+              1.9986393173190682
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": 0.24851913721409838,
+            "interval_95_percentile": [
+              -1.0010952180908579,
+              1.3751393315431952
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.24509631878582588,
+            "interval_95_percentile": [
+              -1.829956886887279,
+              1.0138329797096377
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.27062628085603996,
+            "interval_95_percentile": [
+              -1.7121702261725043,
+              1.0520839596511475
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.04404595079720849,
+            "interval_95_percentile": [
+              -1.7323026955396954,
+              1.5651292887964308
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.37334988739797864,
+            "interval_95_percentile": [
+              -0.5941419560749387,
+              1.251728644084342
+            ],
+            "bootstrap_sd": 0.5007474721625119,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.47333333333333333,
+            "mde_80pct_power_two_sided_5pct": 1.4020929220550333
+          },
+          "longer_run": {
+            "estimate": 0.1414210329226443,
+            "interval_95_percentile": [
+              -1.1014296895526128,
+              1.3434713169587416
+            ],
+            "bootstrap_sd": 0.6319583454470051,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.32041921891312597,
+            "interval_95_percentile": [
+              -0.7721355322781606,
+              0.15472302791305717
+            ],
+            "bootstrap_sd": 0.24109508828949355,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 8.163504508923268,
+          "df": 5,
+          "p_value": 0.14745180925832965,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y3": {
+        "label": "Major dwelling permissions per 1,000 stock",
+        "config": "Outcomes demeaned by two-region group and year",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": 0.0053291427344869,
+            "interval_95_percentile": [
+              -0.022135057965648387,
+              0.04080561496467094
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.020194296503456822,
+            "interval_95_percentile": [
+              -0.043271756092097234,
+              0.003407817216438023
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.01031502049943622,
+            "interval_95_percentile": [
+              -0.032312007667343795,
+              0.011830677745531122
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": 0.0008252444613293746,
+            "interval_95_percentile": [
+              -0.01742048396335675,
+              0.019649894778759544
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.0032676269283536275,
+            "interval_95_percentile": [
+              -0.016847688798043572,
+              0.02490814544787761
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": 0.014170384512648928,
+            "interval_95_percentile": [
+              0.00038992944371334554,
+              0.029101517827828643
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.02185141461760911,
+            "interval_95_percentile": [
+              0.005183497802838221,
+              0.043987589810965594
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.03555537009537674,
+            "interval_95_percentile": [
+              0.016904345363047912,
+              0.060271761673209745
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.015652385465058618,
+            "interval_95_percentile": [
+              -0.008693955111799793,
+              0.04159819857472125
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": -0.00027453165171868445,
+            "interval_95_percentile": [
+              -0.029399662828037236,
+              0.02885327183172292
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.022424171405260658,
+            "interval_95_percentile": [
+              -0.05209187718200333,
+              0.008993134420248348
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.012806939238642104,
+            "interval_95_percentile": [
+              -0.04808910891405388,
+              0.02498360421669993
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.00705575034596605,
+            "interval_95_percentile": [
+              -0.046168215845536355,
+              0.0343177926171366
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.017965987294258964,
+            "interval_95_percentile": [
+              -0.06492299907729739,
+              0.03246193835156975
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.015499289240975106,
+            "interval_95_percentile": [
+              -0.06848168114468384,
+              0.03941961761569302
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.0014410604864746434,
+            "interval_95_percentile": [
+              -0.024569550133470317,
+              0.030299396234934863
+            ],
+            "bootstrap_sd": 0.01338795438986106,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.92,
+            "mde_80pct_power_two_sided_5pct": 0.037486272291610966
+          },
+          "longer_run": {
+            "estimate": -0.015150427505020575,
+            "interval_95_percentile": [
+              -0.05140075640457519,
+              0.024948487106516655
+            ],
+            "bootstrap_sd": 0.019707566244731117,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.0042174605757446275,
+            "interval_95_percentile": [
+              -0.023599050147448297,
+              0.01583335427238844
+            ],
+            "bootstrap_sd": 0.009810395372509634,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 6.682960044664672,
+          "df": 5,
+          "p_value": 0.24530663078298004,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "P1": {
+        "label": "Refusal share, householder developments",
+        "config": "Outcomes demeaned by two-region group and year",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.004186449719226328,
+            "interval_95_percentile": [
+              -0.010893794365993706,
+              0.002600396958489423
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.005194753245104933,
+            "interval_95_percentile": [
+              -0.01144989577445383,
+              0.0013683665922361115
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.005116073354273051,
+            "interval_95_percentile": [
+              -0.010659585016055724,
+              0.00014533203860202687
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.0022731117922515885,
+            "interval_95_percentile": [
+              -0.007448970800297332,
+              0.002715078226051133
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.0033199960366376577,
+            "interval_95_percentile": [
+              -0.0073440194935084765,
+              0.0004642887179932709
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.0013001967481745382,
+            "interval_95_percentile": [
+              -0.005536919004293339,
+              0.0026649944752717737
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.0008237070136224044,
+            "interval_95_percentile": [
+              -0.0045870371153753555,
+              0.0059395608965813725
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": -0.0003922219344023872,
+            "interval_95_percentile": [
+              -0.006114262957287513,
+              0.005452611762572709
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.001798784559109387,
+            "interval_95_percentile": [
+              -0.0054596558440099035,
+              0.00961773192569703
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": 0.0011220869243247847,
+            "interval_95_percentile": [
+              -0.007962510858185065,
+              0.010106243182328306
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.00021917283646965467,
+            "interval_95_percentile": [
+              -0.00971279196771714,
+              0.009479631290017946
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.0016815730736562107,
+            "interval_95_percentile": [
+              -0.013486798107643246,
+              0.010210682517639284
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.0024495559916941855,
+            "interval_95_percentile": [
+              -0.01789054162643348,
+              0.012555223163269093
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.00790016135332856,
+            "interval_95_percentile": [
+              -0.025646271531783855,
+              0.007997229648031495
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.009150559020691774,
+            "interval_95_percentile": [
+              -0.029347601997785258,
+              0.007086466577865899
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.00030360872546471106,
+            "interval_95_percentile": [
+              -0.008677088345487617,
+              0.008470918219938095
+            ],
+            "bootstrap_sd": 0.004531257179864866,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.96,
+            "mde_80pct_power_two_sided_5pct": 0.012687520103621626
+          },
+          "longer_run": {
+            "estimate": -0.004280204455168077,
+            "interval_95_percentile": [
+              -0.01834963683175184,
+              0.008157826427443298
+            ],
+            "bootstrap_sd": 0.0068407477480106164,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.004018076829498711,
+            "interval_95_percentile": [
+              -0.008632918167001992,
+              0.0003913941711656178
+            ],
+            "bootstrap_sd": 0.0023528074393811254,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 5.648219526295224,
+          "df": 5,
+          "p_value": 0.34196661030159536,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      }
+    },
+    "exclude_2020_2021": {
+      "Y1": {
+        "label": "Refusal share, major dwellings",
+        "config": "Financial years 2020-21 and 2021-22 excluded",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.009081990355276544,
+            "interval_95_percentile": [
+              -0.040024700231775956,
+              0.018289802284461823
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.019363178240824362,
+            "interval_95_percentile": [
+              -0.04618133430810685,
+              0.005137202637394783
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.00555867304047703,
+            "interval_95_percentile": [
+              -0.03202727542834061,
+              0.016889718383338095
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": 0.0004502926848787579,
+            "interval_95_percentile": [
+              -0.027138411602395978,
+              0.028690152104278808
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.007288678450372734,
+            "interval_95_percentile": [
+              -0.01409649652473682,
+              0.02809463008348066
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.01582630535643569,
+            "interval_95_percentile": [
+              -0.040189327465535836,
+              0.006848271824988648
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": -0.009304137485060237,
+            "interval_95_percentile": [
+              -0.036149458829018995,
+              0.013159807751703416
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": -0.04352838994059722,
+            "interval_95_percentile": [
+              -0.0705314305088835,
+              -0.018384062049043536
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": -0.04734513310922435,
+            "interval_95_percentile": [
+              -0.07651735362767705,
+              -0.018830581514803952
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": -0.03250919769693363,
+            "interval_95_percentile": [
+              -0.06397794800625821,
+              -0.0015106823416497495
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.02574373390928521,
+            "interval_95_percentile": [
+              -0.06013189576074444,
+              0.007658777522670059
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.035714441795086704,
+            "interval_95_percentile": [
+              -0.07218605660747807,
+              0.001727381482192662
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.0326138562355652,
+            "interval_95_percentile": [
+              -0.07074225506517044,
+              0.012365963683438288
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.017491154879155396,
+            "interval_95_percentile": [
+              -0.06093813843700836,
+              0.029356473472054934
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.026490337699695523,
+            "interval_95_percentile": [
+              -0.07703596582350836,
+              0.029921771283663537
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.03624245878111539,
+            "interval_95_percentile": [
+              -0.0621071135593477,
+              -0.009012297072237765
+            ],
+            "bootstrap_sd": 0.014046522130280818,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.01,
+            "mde_80pct_power_two_sided_5pct": 0.03933026196478629
+          },
+          "longer_run": {
+            "estimate": -0.027610704903757603,
+            "interval_95_percentile": [
+              -0.05999278937596197,
+              0.010184858660668658
+            ],
+            "bootstrap_sd": 0.018465274156709836,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.00525297410026529,
+            "interval_95_percentile": [
+              -0.025767749668655016,
+              0.013768697561092067
+            ],
+            "bootstrap_sd": 0.010461937855366029,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 4.582313119600794,
+          "df": 5,
+          "p_value": 0.4689463281441417,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y2": {
+        "label": "Net additional dwellings per 1,000 stock",
+        "config": "Financial years 2020-21 and 2021-22 excluded",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.41165535547115534,
+            "interval_95_percentile": [
+              -1.1456127204604145,
+              0.3022055692648764
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.39031601753167855,
+            "interval_95_percentile": [
+              -1.0993385782089036,
+              0.35190094722628085
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.7309842125412264,
+            "interval_95_percentile": [
+              -1.288375936087883,
+              -0.16103441010325265
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.08891254628567799,
+            "interval_95_percentile": [
+              -0.6223941426639031,
+              0.5350333704746328
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.21917836466993204,
+            "interval_95_percentile": [
+              -0.6794911167396926,
+              0.19005545912634514
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.10256797571700957,
+            "interval_95_percentile": [
+              -0.5707019002777847,
+              0.3399919612751781
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.39555444041129445,
+            "interval_95_percentile": [
+              -0.17642436601799608,
+              0.8690626517294261
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.33163197802249667,
+            "interval_95_percentile": [
+              -0.42616544482867574,
+              0.9720116699329826
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.1855463050139473,
+            "interval_95_percentile": [
+              -0.7184083819655032,
+              1.0498920192440555
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": 0.8149543560230724,
+            "interval_95_percentile": [
+              -0.2851830097819834,
+              1.8374084487118887
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": 1.0859406504895146,
+            "interval_95_percentile": [
+              0.0199312951879898,
+              2.0581737132923528
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": 0.2882283099670757,
+            "interval_95_percentile": [
+              -0.9489266075154366,
+              1.4175708856063767
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.1915046533212366,
+            "interval_95_percentile": [
+              -1.7672570831330758,
+              1.0874574982437242
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.24130348147822628,
+            "interval_95_percentile": [
+              -1.6076335018863206,
+              1.0314737251216186
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.03441159348068599,
+            "interval_95_percentile": [
+              -1.704683272098347,
+              1.5548967485078276
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.4191328243658117,
+            "interval_95_percentile": [
+              -0.5750238947629458,
+              1.3071046260992076
+            ],
+            "bootstrap_sd": 0.5011425280041567,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.4166666666666667,
+            "mde_80pct_power_two_sided_5pct": 1.4031990784116386
+          },
+          "longer_run": {
+            "estimate": 0.1813898464352883,
+            "interval_95_percentile": [
+              -1.037156476562382,
+              1.3706910043519416
+            ],
+            "bootstrap_sd": 0.6295844512327401,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.36820929929993407,
+            "interval_95_percentile": [
+              -0.8364297432466499,
+              0.11310014378159139
+            ],
+            "bootstrap_sd": 0.2422908626982559,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 9.193573252263283,
+          "df": 5,
+          "p_value": 0.10158783766255104,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y3": {
+        "label": "Major dwelling permissions per 1,000 stock",
+        "config": "Financial years 2020-21 and 2021-22 excluded",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": 0.005928073527747443,
+            "interval_95_percentile": [
+              -0.021651447182692827,
+              0.040531294444995966
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.0194497636336477,
+            "interval_95_percentile": [
+              -0.042181154826248554,
+              0.003844191922652678
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.009924360215892965,
+            "interval_95_percentile": [
+              -0.03232072044187138,
+              0.011549221951691804
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": 0.0011003325361786207,
+            "interval_95_percentile": [
+              -0.017186854781845354,
+              0.019896581429272916
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.00331123670544376,
+            "interval_95_percentile": [
+              -0.016806260477521266,
+              0.02475131085777789
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": 0.014502067436341895,
+            "interval_95_percentile": [
+              0.0007777496846213222,
+              0.029829803243108632
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.022236672152700938,
+            "interval_95_percentile": [
+              0.005601805627637442,
+              0.04398901881352322
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.035844234639282206,
+            "interval_95_percentile": [
+              0.016594120035678648,
+              0.06004437542021561
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.015400915478505793,
+            "interval_95_percentile": [
+              -0.008312873345938932,
+              0.04102920725427839
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": -0.00099204146909245,
+            "interval_95_percentile": [
+              -0.030663730395362437,
+              0.028368686144381365
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.023346129783491158,
+            "interval_95_percentile": [
+              -0.05333109276883648,
+              0.0075697959537353665
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.01341777886491267,
+            "interval_95_percentile": [
+              -0.04764147489026591,
+              0.024253719444983654
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.007586229681781428,
+            "interval_95_percentile": [
+              -0.04634863422236809,
+              0.032907913974763996
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.01918446334630082,
+            "interval_95_percentile": [
+              -0.06769273446660135,
+              0.03000316913625988
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.01666234570690183,
+            "interval_95_percentile": [
+              -0.06834334907928484,
+              0.036218786017638276
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.0009838283864183818,
+            "interval_95_percentile": [
+              -0.02412690763618326,
+              0.029947517436443902
+            ],
+            "bootstrap_sd": 0.013175009710806629,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.94,
+            "mde_80pct_power_two_sided_5pct": 0.03689002719025856
+          },
+          "longer_run": {
+            "estimate": -0.016039389476677584,
+            "interval_95_percentile": [
+              -0.05140918912592256,
+              0.023527830773226045
+            ],
+            "bootstrap_sd": 0.019241702008151906,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.0038068962160341677,
+            "interval_95_percentile": [
+              -0.022899822444527183,
+              0.015767086861464177
+            ],
+            "bootstrap_sd": 0.00974557888465012,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 6.489501820181504,
+          "df": 5,
+          "p_value": 0.26145677245937354,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "P1": {
+        "label": "Refusal share, householder developments",
+        "config": "Financial years 2020-21 and 2021-22 excluded",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.0033896967428658623,
+            "interval_95_percentile": [
+              -0.009996370080495911,
+              0.0034577127827074275
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.004540932877677877,
+            "interval_95_percentile": [
+              -0.010722796691776568,
+              0.00187036301425245
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.004739885897200873,
+            "interval_95_percentile": [
+              -0.010324302428797037,
+              0.00047806402559387993
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.0021377522162395616,
+            "interval_95_percentile": [
+              -0.007382888457177779,
+              0.0027103248522346965
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.0031234062470924164,
+            "interval_95_percentile": [
+              -0.007332468294816221,
+              0.0007370629315665308
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.0014915656572287261,
+            "interval_95_percentile": [
+              -0.005750581274852499,
+              0.002474018712069598
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.00048773762400321685,
+            "interval_95_percentile": [
+              -0.004924486623831459,
+              0.0056095296632560476
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": -0.0008767009756920525,
+            "interval_95_percentile": [
+              -0.006808524752788235,
+              0.005153627066305092
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.0014997650941494663,
+            "interval_95_percentile": [
+              -0.0058103803460788925,
+              0.009241431956778186
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": 0.0008484007489566132,
+            "interval_95_percentile": [
+              -0.008150133483025037,
+              0.00993237295259377
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.0004274347658461741,
+            "interval_95_percentile": [
+              -0.009964635661458467,
+              0.009293350937067351
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.0015836228298570921,
+            "interval_95_percentile": [
+              -0.01341230818261299,
+              0.010529197295099485
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.00269093830273601,
+            "interval_95_percentile": [
+              -0.01793829026327251,
+              0.012598706454453224
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.007918504275382873,
+            "interval_95_percentile": [
+              -0.0256462975210208,
+              0.008067723373650063
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.009055959906980666,
+            "interval_95_percentile": [
+              -0.029189302767132042,
+              0.007155804851115169
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.0005384218385042082,
+            "interval_95_percentile": [
+              -0.009017874643032001,
+              0.008013636375338095
+            ],
+            "bootstrap_sd": 0.004530575128867797,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.9133333333333333,
+            "mde_80pct_power_two_sided_5pct": 0.012685610360829831
+          },
+          "longer_run": {
+            "estimate": -0.0043352920161605635,
+            "interval_95_percentile": [
+              -0.01831145319268167,
+              0.008021245884598804
+            ],
+            "bootstrap_sd": 0.006830707478562016,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.003586334796215318,
+            "interval_95_percentile": [
+              -0.008268388619013033,
+              0.0008580727581891073
+            ],
+            "bootstrap_sd": 0.0023657004045961752,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 4.816946142264202,
+          "df": 5,
+          "p_value": 0.4386265039952042,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      }
+    },
+    "no_anticipation": {
+      "Y1": {
+        "label": "Refusal share, major dwellings",
+        "config": "No anticipation; base year g-1",
+        "group_time_cells": 206,
+        "events": {
+          "-8": {
+            "estimate": -0.006417154915528429,
+            "interval_95_percentile": [
+              -0.03229683218097653,
+              0.01735911873621911
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.013788061399125218,
+            "interval_95_percentile": [
+              -0.040139809907709975,
+              0.013943166635218598
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.007806866146950853,
+            "interval_95_percentile": [
+              -0.030588808394768095,
+              0.014754569945009802
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": 0.0032065775075038054,
+            "interval_95_percentile": [
+              -0.024483547821831438,
+              0.03271566490965878
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.010266160306776288,
+            "interval_95_percentile": [
+              -0.010601456830320858,
+              0.03703807390207985
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-3": {
+            "estimate": 0.005883213260522775,
+            "interval_95_percentile": [
+              -0.016248719652922686,
+              0.030461659043072797
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.007728444839645021,
+            "interval_95_percentile": [
+              -0.029811228851039633,
+              0.017274894286759365
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "0": {
+            "estimate": -0.03147109455680106,
+            "interval_95_percentile": [
+              -0.05242544650861537,
+              -0.009352767273583699
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "1": {
+            "estimate": -0.03620249360293163,
+            "interval_95_percentile": [
+              -0.05691455243268611,
+              -0.012328714343244477
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "2": {
+            "estimate": -0.035698411546262805,
+            "interval_95_percentile": [
+              -0.060148958321960766,
+              -0.010411557262857467
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "3": {
+            "estimate": -0.04555904508550819,
+            "interval_95_percentile": [
+              -0.07177388173760181,
+              -0.017037081126025547
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "4": {
+            "estimate": -0.06686019520873088,
+            "interval_95_percentile": [
+              -0.09581969463890563,
+              -0.037655652706752904
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "5": {
+            "estimate": -0.0592021663692821,
+            "interval_95_percentile": [
+              -0.09239574625856765,
+              -0.026530145925544632
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "6": {
+            "estimate": -0.04578739339732012,
+            "interval_95_percentile": [
+              -0.08204689602680126,
+              -0.00840934653591178
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "7": {
+            "estimate": -0.035951326875414365,
+            "interval_95_percentile": [
+              -0.08156838195817226,
+              0.004984938993550608
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.04583223439491945,
+            "interval_95_percentile": [
+              -0.06529777936705913,
+              -0.025030427548016775
+            ],
+            "bootstrap_sd": 0.011196421604418581,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.0033333333333333335,
+            "mde_80pct_power_two_sided_5pct": 0.031349980492372025
+          },
+          "longer_run": {
+            "estimate": -0.05067202538725113,
+            "interval_95_percentile": [
+              -0.08052602012817413,
+              -0.019261117771021786
+            ],
+            "bootstrap_sd": 0.015277534475222912,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.002907868929464882,
+            "interval_95_percentile": [
+              -0.02193235266238132,
+              0.01660123588128046
+            ],
+            "bootstrap_sd": 0.0099791353648567,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 3.554245215043332,
+          "df": 5,
+          "p_value": 0.6151960036408418,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y2": {
+        "label": "Net additional dwellings per 1,000 stock",
+        "config": "No anticipation; base year g-1",
+        "group_time_cells": 206,
+        "events": {
+          "-8": {
+            "estimate": -0.7621738294226744,
+            "interval_95_percentile": [
+              -1.5235378097741448,
+              0.14324604855750117
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.8051851095600783,
+            "interval_95_percentile": [
+              -1.4768531859931264,
+              -0.016152956348205256
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -1.1172220257104664,
+            "interval_95_percentile": [
+              -1.7295337286233112,
+              -0.47759327137952734
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.4646407184721691,
+            "interval_95_percentile": [
+              -1.1012040811251982,
+              0.15313922300055718
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.6180830201264509,
+            "interval_95_percentile": [
+              -1.0801132803316107,
+              -0.08637712496125322
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-3": {
+            "estimate": -0.40826828261476394,
+            "interval_95_percentile": [
+              -0.8131815357282026,
+              0.113184038095912
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.509199270402526,
+            "interval_95_percentile": [
+              -0.8634528234947222,
+              -0.1071033353507617
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "0": {
+            "estimate": -0.09765758651857186,
+            "interval_95_percentile": [
+              -0.5039272049060973,
+              0.3307809935510401
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "1": {
+            "estimate": -0.36302458222879697,
+            "interval_95_percentile": [
+              -0.8866535947094286,
+              0.2627545986194067
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "2": {
+            "estimate": -0.022296490674554675,
+            "interval_95_percentile": [
+              -0.829586180031236,
+              0.7808271483282857
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "3": {
+            "estimate": -0.1182248332667911,
+            "interval_95_percentile": [
+              -1.0104123655069652,
+              0.722118919729042
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "4": {
+            "estimate": -0.6091501626031913,
+            "interval_95_percentile": [
+              -1.5979568533707036,
+              0.2632227427407696
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "5": {
+            "estimate": -0.6669605993717121,
+            "interval_95_percentile": [
+              -2.1115553402852605,
+              0.3736322944191671
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "6": {
+            "estimate": -0.5495048917056484,
+            "interval_95_percentile": [
+              -1.9761137681665946,
+              0.6813925585398437
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "7": {
+            "estimate": 0.07389074111794768,
+            "interval_95_percentile": [
+              -1.6018357277518662,
+              1.58558715975658
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.31288570911060304,
+            "interval_95_percentile": [
+              -0.9912527859650677,
+              0.31860405922669305
+            ],
+            "bootstrap_sd": 0.3518886828537179,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.4,
+            "mde_80pct_power_two_sided_5pct": 0.98528831199041
+          },
+          "longer_run": {
+            "estimate": -0.373989949165879,
+            "interval_95_percentile": [
+              -1.584293761801606,
+              0.6479726677401546
+            ],
+            "bootstrap_sd": 0.5637838391075748,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.7534609406583679,
+            "interval_95_percentile": [
+              -1.2586037298350083,
+              -0.15913231552372056
+            ],
+            "bootstrap_sd": 0.2842473091020248,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 14.095155794899762,
+          "df": 5,
+          "p_value": 0.015016139072282103,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": true
+      },
+      "Y3": {
+        "label": "Major dwelling permissions per 1,000 stock",
+        "config": "No anticipation; base year g-1",
+        "group_time_cells": 206,
+        "events": {
+          "-8": {
+            "estimate": -0.010126432537865687,
+            "interval_95_percentile": [
+              -0.036821591392043995,
+              0.02284805497365192
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.036830210575401395,
+            "interval_95_percentile": [
+              -0.06067761286605346,
+              -0.012285444244716002
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.02759159305863251,
+            "interval_95_percentile": [
+              -0.050580364803388164,
+              -0.006208590520689169
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.017093431925291037,
+            "interval_95_percentile": [
+              -0.03653612057515225,
+              0.0026245712405985463
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.015266742908450303,
+            "interval_95_percentile": [
+              -0.03567024915440404,
+              0.006744003039928427
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-3": {
+            "estimate": -0.01749111670881608,
+            "interval_95_percentile": [
+              -0.037008174627718556,
+              -0.002540701207238253
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.0030214747252587126,
+            "interval_95_percentile": [
+              -0.018087846479668053,
+              0.01112806962823508
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "0": {
+            "estimate": 0.009221521863787016,
+            "interval_95_percentile": [
+              -0.005880172502621569,
+              0.022869134230781785
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "1": {
+            "estimate": -0.017136244267967803,
+            "interval_95_percentile": [
+              -0.03603122072805682,
+              -0.0003049982583352984
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "2": {
+            "estimate": -0.037749093483211184,
+            "interval_95_percentile": [
+              -0.060818381643136736,
+              -0.015067894609680964
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "3": {
+            "estimate": -0.05843460186460327,
+            "interval_95_percentile": [
+              -0.08282798178593245,
+              -0.033343864327877525
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "4": {
+            "estimate": -0.0537245411965255,
+            "interval_95_percentile": [
+              -0.07934473768681843,
+              -0.025455592226496918
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "5": {
+            "estimate": -0.06099987702020133,
+            "interval_95_percentile": [
+              -0.09432162484137666,
+              -0.023781611420075642
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "6": {
+            "estimate": -0.054047892692011074,
+            "interval_95_percentile": [
+              -0.08877263008030402,
+              -0.020366731631722142
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "7": {
+            "estimate": -0.04757762054863081,
+            "interval_95_percentile": [
+              -0.08259570504899254,
+              -0.01181344771244566
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.03647047266145368,
+            "interval_95_percentile": [
+              -0.05609992833733347,
+              -0.015959514240486482
+            ],
+            "bootstrap_sd": 0.01030719847342793,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.0033333333333333335,
+            "mde_80pct_power_two_sided_5pct": 0.028860155725598205
+          },
+          "longer_run": {
+            "estimate": -0.05495690666439439,
+            "interval_95_percentile": [
+              -0.08093729123126724,
+              -0.0268656342224986
+            ],
+            "bootstrap_sd": 0.014765750052179758,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.021381682201128186,
+            "interval_95_percentile": [
+              -0.041664474126529516,
+              -0.0007453241983292782
+            ],
+            "bootstrap_sd": 0.010264398161979297,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 13.199369467701164,
+          "df": 5,
+          "p_value": 0.021580398633847014,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": true
+      },
+      "P1": {
+        "label": "Refusal share, householder developments",
+        "config": "No anticipation; base year g-1",
+        "group_time_cells": 206,
+        "events": {
+          "-8": {
+            "estimate": -0.002264842172857433,
+            "interval_95_percentile": [
+              -0.00977306791293524,
+              0.0050134128849944025
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.004663453688737337,
+            "interval_95_percentile": [
+              -0.01148706384002573,
+              0.002709137706403415
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.004005252774915058,
+            "interval_95_percentile": [
+              -0.009840822661911828,
+              0.0013573726808010329
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.0016498687862638907,
+            "interval_95_percentile": [
+              -0.0070564237800203435,
+              0.004016787546417132
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.0026461410143680353,
+            "interval_95_percentile": [
+              -0.0069310534893694195,
+              0.0027362089440155562
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-3": {
+            "estimate": 0.0004331804711698243,
+            "interval_95_percentile": [
+              -0.0038998849041585438,
+              0.005644376275271037
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.0010806442940951482,
+            "interval_95_percentile": [
+              -0.004414587598903257,
+              0.003044264813407946
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "0": {
+            "estimate": -0.0021165276336615746,
+            "interval_95_percentile": [
+              -0.005656945749139664,
+              0.0018409363531106415
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "1": {
+            "estimate": -0.001450452479810136,
+            "interval_95_percentile": [
+              -0.006405286028433902,
+              0.004447973702399505
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "2": {
+            "estimate": -0.003189718814132695,
+            "interval_95_percentile": [
+              -0.009515408514575673,
+              0.0031514450199389373
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "3": {
+            "estimate": -0.0036178465286366398,
+            "interval_95_percentile": [
+              -0.010840890191539063,
+              0.004174938008072692
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "4": {
+            "estimate": -0.006218723908516316,
+            "interval_95_percentile": [
+              -0.013955628393189631,
+              0.003302511817730939
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "5": {
+            "estimate": -0.0054447847844557255,
+            "interval_95_percentile": [
+              -0.015303866600106589,
+              0.00563434598743187
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "6": {
+            "estimate": -0.008576649450876165,
+            "interval_95_percentile": [
+              -0.017832690839452343,
+              0.003626020779428337
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "7": {
+            "estimate": -0.008016145620789863,
+            "interval_95_percentile": [
+              -0.019938232268160508,
+              0.005479497845765429
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.003673009024868848,
+            "interval_95_percentile": [
+              -0.009194863677435083,
+              0.002195541373376407
+            ],
+            "bootstrap_sd": 0.0029967596010110533,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.22333333333333333,
+            "mde_80pct_power_two_sided_5pct": 0.008390926882830949
+          },
+          "longer_run": {
+            "estimate": -0.006374830058654943,
+            "interval_95_percentile": [
+              -0.01506409554013452,
+              0.0038906044633244996
+            ],
+            "bootstrap_sd": 0.004642158713281539,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.0030459116874283513,
+            "interval_95_percentile": [
+              -0.008232334295704222,
+              0.0023342851170704538
+            ],
+            "bootstrap_sd": 0.0026498279131112598,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 4.5798658680234805,
+          "df": 5,
+          "p_value": 0.46926928881874475,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      }
+    },
+    "post_nppf": {
+      "Y1": {
+        "label": "Refusal share, major dwellings",
+        "config": "First-adoption dates after 31 March 2012 only",
+        "group_time_cells": 105,
+        "events": {
+          "-8": {
+            "estimate": -0.019205380122101264,
+            "interval_95_percentile": [
+              -0.0553225420715686,
+              0.012029971567857163
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-7": {
+            "estimate": -0.02878142160564463,
+            "interval_95_percentile": [
+              -0.06345401227759655,
+              0.002964304321429297
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-6": {
+            "estimate": -0.010929391775274015,
+            "interval_95_percentile": [
+              -0.04305182205290072,
+              0.020289537888350896
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-5": {
+            "estimate": -0.0017219135225450416,
+            "interval_95_percentile": [
+              -0.03793053132604665,
+              0.034281615621102796
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-4": {
+            "estimate": 0.00905648642114349,
+            "interval_95_percentile": [
+              -0.020034007237636785,
+              0.03431677244556865
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-2": {
+            "estimate": -0.024982140025189913,
+            "interval_95_percentile": [
+              -0.060033946444434445,
+              0.003232980698807229
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-1": {
+            "estimate": -0.015394246262643988,
+            "interval_95_percentile": [
+              -0.0486989562649959,
+              0.013819263155538632
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "0": {
+            "estimate": -0.0566141051105473,
+            "interval_95_percentile": [
+              -0.09482865125462168,
+              -0.016361661710845812
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "1": {
+            "estimate": -0.04968494889891631,
+            "interval_95_percentile": [
+              -0.09549076257899876,
+              -0.013362025178723433
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          },
+          "2": {
+            "estimate": -0.04294132227482944,
+            "interval_95_percentile": [
+              -0.09617457992151954,
+              0.0013718248551279665
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 6
+          },
+          "3": {
+            "estimate": -0.019154316364071174,
+            "interval_95_percentile": [
+              -0.07561646819228802,
+              0.029105651790247402
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 5
+          },
+          "4": {
+            "estimate": -0.0016639184281457544,
+            "interval_95_percentile": [
+              -0.0629168628472152,
+              0.04773509172297711
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 4
+          },
+          "5": {
+            "estimate": 0.020940471219448763,
+            "interval_95_percentile": [
+              -0.051767483971694915,
+              0.08708189295025806
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 3
+          },
+          "6": {
+            "estimate": 0.02845074091213892,
+            "interval_95_percentile": [
+              -0.07575675047564212,
+              0.1488157530341708
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 2
+          },
+          "7": {
+            "estimate": 0.008237577534389945,
+            "interval_95_percentile": [
+              -0.12896885759317409,
+              0.15504514263276215
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 1
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.0248530233095102,
+            "interval_95_percentile": [
+              -0.06750190564145832,
+              0.01592741371169661
+            ],
+            "bootstrap_sd": 0.022276941576903457,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.27,
+            "mde_80pct_power_two_sided_5pct": 0.06237543641532967
+          },
+          "longer_run": {
+            "estimate": 0.00736211097475214,
+            "interval_95_percentile": [
+              -0.06201128779257456,
+              0.08075948226401522
+            ],
+            "bootstrap_sd": 0.03727493041717417,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.010316324120884292,
+            "interval_95_percentile": [
+              -0.03510694686049726,
+              0.011981507575866914
+            ],
+            "bootstrap_sd": 0.01244019997977291,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 6.135377009313267,
+          "df": 5,
+          "p_value": 0.2932681808226018,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y2": {
+        "label": "Net additional dwellings per 1,000 stock",
+        "config": "First-adoption dates after 31 March 2012 only",
+        "group_time_cells": 105,
+        "events": {
+          "-8": {
+            "estimate": -0.6628378452878947,
+            "interval_95_percentile": [
+              -1.4608833571592157,
+              0.042794547339388145
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-7": {
+            "estimate": -0.31894850230754296,
+            "interval_95_percentile": [
+              -1.2982938418983947,
+              0.5637917189063131
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-6": {
+            "estimate": -0.7324589110365267,
+            "interval_95_percentile": [
+              -1.5084998653604975,
+              0.026759844236939806
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-5": {
+            "estimate": -0.1184709048415522,
+            "interval_95_percentile": [
+              -0.8286945206650179,
+              0.5521534842301733
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-4": {
+            "estimate": -0.05776483999639315,
+            "interval_95_percentile": [
+              -0.6161591013138441,
+              0.46160549647257465
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-2": {
+            "estimate": -0.1986882220955427,
+            "interval_95_percentile": [
+              -0.8343283060460724,
+              0.28611550496955807
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-1": {
+            "estimate": 0.22796434805828028,
+            "interval_95_percentile": [
+              -0.5857420925464595,
+              0.9749158459281082
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "0": {
+            "estimate": 0.8498383081140817,
+            "interval_95_percentile": [
+              -0.19618228451990857,
+              1.7607555508869541
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "1": {
+            "estimate": 0.5046113894192256,
+            "interval_95_percentile": [
+              -1.0025291177595195,
+              1.779102765586506
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          },
+          "2": {
+            "estimate": 1.0249771619659271,
+            "interval_95_percentile": [
+              -0.851194748147045,
+              2.5977828302375574
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 6
+          },
+          "3": {
+            "estimate": 1.7699465009270414,
+            "interval_95_percentile": [
+              -0.44486486830889105,
+              3.496459932317468
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 5
+          },
+          "4": {
+            "estimate": 0.7452016879352005,
+            "interval_95_percentile": [
+              -2.2766051614009855,
+              2.9332130757195776
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 4
+          },
+          "5": {
+            "estimate": 0.4885766616047304,
+            "interval_95_percentile": [
+              -3.356033393091301,
+              3.3801989095414577
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 3
+          },
+          "6": {
+            "estimate": -0.144400448157756,
+            "interval_95_percentile": [
+              -3.9860844508029447,
+              2.917340329441438
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 2
+          },
+          "7": {
+            "estimate": 0.6340269449929736,
+            "interval_95_percentile": [
+              -4.380630552008129,
+              4.928680232159234
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 1
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.8971919516610344,
+            "interval_95_percentile": [
+              -1.1798932540522877,
+              2.5511215793382283
+            ],
+            "bootstrap_sd": 0.984019233058544,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.37333333333333335,
+            "mde_80pct_power_two_sided_5pct": 2.755253852563923
+          },
+          "longer_run": {
+            "estimate": 0.698670269460438,
+            "interval_95_percentile": [
+              -2.6426842485474222,
+              3.2944447708764404
+            ],
+            "bootstrap_sd": 1.6143590541158979,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.3780962006939819,
+            "interval_95_percentile": [
+              -1.0375291298295757,
+              0.20001531248807244
+            ],
+            "bootstrap_sd": 0.3059688817593139,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 9.256253824452193,
+          "df": 5,
+          "p_value": 0.09926933533025714,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y3": {
+        "label": "Major dwelling permissions per 1,000 stock",
+        "config": "First-adoption dates after 31 March 2012 only",
+        "group_time_cells": 105,
+        "events": {
+          "-8": {
+            "estimate": -0.005330635799615813,
+            "interval_95_percentile": [
+              -0.03670056042887004,
+              0.025723403169700454
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-7": {
+            "estimate": -0.01750105596124577,
+            "interval_95_percentile": [
+              -0.045307564829151846,
+              0.008186583882116408
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-6": {
+            "estimate": -0.011376106340040559,
+            "interval_95_percentile": [
+              -0.033809142599560714,
+              0.009067262379712941
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-5": {
+            "estimate": 3.459934206127362e-05,
+            "interval_95_percentile": [
+              -0.02034379307377325,
+              0.019572334619757253
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-4": {
+            "estimate": 0.0038162027337184973,
+            "interval_95_percentile": [
+              -0.014658003404773589,
+              0.022344797240186915
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-2": {
+            "estimate": 0.029652619557205696,
+            "interval_95_percentile": [
+              0.012187183375341333,
+              0.048321693912561386
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-1": {
+            "estimate": 0.04088374947074176,
+            "interval_95_percentile": [
+              0.01483434898083107,
+              0.07082770618713682
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "0": {
+            "estimate": 0.0639047593927527,
+            "interval_95_percentile": [
+              0.032166085972201976,
+              0.09816490455909559
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "1": {
+            "estimate": 0.03875026159770376,
+            "interval_95_percentile": [
+              0.0024441706467655195,
+              0.0740797120995117
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          },
+          "2": {
+            "estimate": 0.017994643479757395,
+            "interval_95_percentile": [
+              -0.024080185220799417,
+              0.05750530155724509
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 6
+          },
+          "3": {
+            "estimate": -0.015450248781825786,
+            "interval_95_percentile": [
+              -0.06483743698424035,
+              0.024998322142743487
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 5
+          },
+          "4": {
+            "estimate": -0.00657670190913322,
+            "interval_95_percentile": [
+              -0.06057483569479226,
+              0.045347738977295195
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 4
+          },
+          "5": {
+            "estimate": -0.0034085705441500055,
+            "interval_95_percentile": [
+              -0.05411574554700878,
+              0.04033889713784106
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 3
+          },
+          "6": {
+            "estimate": -0.031114751513425545,
+            "interval_95_percentile": [
+              -0.1038514484543131,
+              0.036817125239631834
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 2
+          },
+          "7": {
+            "estimate": 0.030395613665094953,
+            "interval_95_percentile": [
+              -0.04385071172252185,
+              0.12691310146484158
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 1
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.015869023872517474,
+            "interval_95_percentile": [
+              -0.021293312255183213,
+              0.051363252857387395
+            ],
+            "bootstrap_sd": 0.017998337151801377,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.37333333333333335,
+            "mde_80pct_power_two_sided_5pct": 0.05039534402504385
+          },
+          "longer_run": {
+            "estimate": -0.00523093181668792,
+            "interval_95_percentile": [
+              -0.05062388467885504,
+              0.04565887846186513
+            ],
+            "bootstrap_sd": 0.024706025404098678,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.006071399205024476,
+            "interval_95_percentile": [
+              -0.02573882469978573,
+              0.013522902253992424
+            ],
+            "bootstrap_sd": 0.009644133263638983,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 4.649546414104367,
+          "df": 5,
+          "p_value": 0.4601272675568665,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "P1": {
+        "label": "Refusal share, householder developments",
+        "config": "First-adoption dates after 31 March 2012 only",
+        "group_time_cells": 105,
+        "events": {
+          "-8": {
+            "estimate": -0.0043009873206350906,
+            "interval_95_percentile": [
+              -0.01201574190004551,
+              0.0038512537969224783
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-7": {
+            "estimate": -0.004584590864513323,
+            "interval_95_percentile": [
+              -0.011204657988379607,
+              0.002669384920225991
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-6": {
+            "estimate": -0.005798037505725672,
+            "interval_95_percentile": [
+              -0.012585907515505344,
+              0.0001767165079062706
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-5": {
+            "estimate": -0.002073932177174705,
+            "interval_95_percentile": [
+              -0.007734728458774453,
+              0.003456793566874453
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-4": {
+            "estimate": -0.0021637720770359475,
+            "interval_95_percentile": [
+              -0.007330759627456585,
+              0.0028765824629641175
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-2": {
+            "estimate": -0.0001201766623810089,
+            "interval_95_percentile": [
+              -0.004823944238143342,
+              0.004793747392625114
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "-1": {
+            "estimate": -0.00030646791420047383,
+            "interval_95_percentile": [
+              -0.006135810063162122,
+              0.00604966558210749
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "0": {
+            "estimate": -0.0010939299638089593,
+            "interval_95_percentile": [
+              -0.008030190231652233,
+              0.006217207806771436
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "1": {
+            "estimate": 0.0055936243808918104,
+            "interval_95_percentile": [
+              -0.0053319982266924705,
+              0.015958182336962803
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          },
+          "2": {
+            "estimate": 0.004123185691244959,
+            "interval_95_percentile": [
+              -0.0068771995129503554,
+              0.01865544903009891
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 6
+          },
+          "3": {
+            "estimate": 0.0012448744826168451,
+            "interval_95_percentile": [
+              -0.014535673840723852,
+              0.015975100438934894
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 5
+          },
+          "4": {
+            "estimate": 0.006395768666519081,
+            "interval_95_percentile": [
+              -0.012178736709401422,
+              0.0269534464514954
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 4
+          },
+          "5": {
+            "estimate": 0.0020968388540371996,
+            "interval_95_percentile": [
+              -0.020031781039557262,
+              0.024999752298774318
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 3
+          },
+          "6": {
+            "estimate": -0.003277996840017209,
+            "interval_95_percentile": [
+              -0.02940610502119587,
+              0.02587593004309541
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 2
+          },
+          "7": {
+            "estimate": -0.002612720885365863,
+            "interval_95_percentile": [
+              -0.0387747606075796,
+              0.03623937039114676
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 1
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.0030600603519168232,
+            "interval_95_percentile": [
+              -0.010469480778342252,
+              0.015440676431320776
+            ],
+            "bootstrap_sd": 0.006720925355660036,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.64,
+            "mde_80pct_power_two_sided_5pct": 0.0188185909958481
+          },
+          "longer_run": {
+            "estimate": 0.0007693528555580108,
+            "interval_95_percentile": [
+              -0.020125766572249123,
+              0.021957969876582443
+            ],
+            "bootstrap_sd": 0.011140864619941654,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.0037842639890169477,
+            "interval_95_percentile": [
+              -0.009168001560152662,
+              0.0012314792498645854
+            ],
+            "bootstrap_sd": 0.002691000474650712,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 3.993178634625918,
+          "df": 5,
+          "p_value": 0.5503984817578418,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      }
+    },
+    "stock_weighted": {
+      "Y1": {
+        "label": "Refusal share, major dwellings",
+        "config": "Authority effects weighted by base-year dwelling stock",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.001613337235525069,
+            "interval_95_percentile": [
+              -0.029407479151705416,
+              0.022467966667879504
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.008600271218737335,
+            "interval_95_percentile": [
+              -0.03620494358217293,
+              0.014248295859477433
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.001363054053359147,
+            "interval_95_percentile": [
+              -0.028981680530225103,
+              0.020968830316269404
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.0004021466599655893,
+            "interval_95_percentile": [
+              -0.02766146155794265,
+              0.025360315829675323
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.004065831900805387,
+            "interval_95_percentile": [
+              -0.016391521236292634,
+              0.024893767889648442
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.022214659432911607,
+            "interval_95_percentile": [
+              -0.04380505686600404,
+              -0.004860630977412431
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": -0.009320461847561093,
+            "interval_95_percentile": [
+              -0.032580191384365235,
+              0.010371252290789952
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": -0.03263671521623332,
+            "interval_95_percentile": [
+              -0.05832247370318974,
+              -0.010667752314731783
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": -0.04310320021197809,
+            "interval_95_percentile": [
+              -0.0744920112441857,
+              -0.016021846489831508
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": -0.026687333981535156,
+            "interval_95_percentile": [
+              -0.056989913243803786,
+              0.006084344445938336
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.03493840795082604,
+            "interval_95_percentile": [
+              -0.06341267222929488,
+              -0.003312356394132289
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.04257053797629827,
+            "interval_95_percentile": [
+              -0.07564151508669874,
+              -0.009256233486148945
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.03162717225530629,
+            "interval_95_percentile": [
+              -0.07503157150527327,
+              0.01078431571856045
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.024069957086910822,
+            "interval_95_percentile": [
+              -0.06707886759769882,
+              0.023442590999876393
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.026506360712500454,
+            "interval_95_percentile": [
+              -0.07164263793237786,
+              0.03209780394025552
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": -0.03526056126536286,
+            "interval_95_percentile": [
+              -0.06190186285559807,
+              -0.006168199982208004
+            ],
+            "bootstrap_sd": 0.014222488497787098,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.013333333333333334,
+            "mde_80pct_power_two_sided_5pct": 0.03982296779380387
+          },
+          "longer_run": {
+            "estimate": -0.03194248719636837,
+            "interval_95_percentile": [
+              -0.06371051878967329,
+              0.0057051593278625475
+            ],
+            "bootstrap_sd": 0.018276891998864432,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.001582595453356351,
+            "interval_95_percentile": [
+              -0.024628683567711102,
+              0.017339997452780705
+            ],
+            "bootstrap_sd": 0.010216079318214359,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 1.0617535789722246,
+          "df": 5,
+          "p_value": 0.9574327340388046,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y2": {
+        "label": "Net additional dwellings per 1,000 stock",
+        "config": "Authority effects weighted by base-year dwelling stock",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": 0.13706923832982554,
+            "interval_95_percentile": [
+              -0.5804157302072269,
+              0.8668022074428212
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.045059942395919504,
+            "interval_95_percentile": [
+              -0.7871436416586605,
+              0.6940188761848489
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.2300902335449049,
+            "interval_95_percentile": [
+              -0.8927461093977668,
+              0.3529514674789578
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": 0.39308474467980764,
+            "interval_95_percentile": [
+              -0.32613954666436157,
+              0.9946483639093532
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.07308715026076122,
+            "interval_95_percentile": [
+              -0.5052141290698603,
+              0.31209961314989104
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.11831190461553631,
+            "interval_95_percentile": [
+              -0.6087344600002773,
+              0.3764446304733585
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.49858461460478515,
+            "interval_95_percentile": [
+              -0.20261014558092064,
+              0.9787254903924957
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.2566174841281528,
+            "interval_95_percentile": [
+              -0.5395021676424643,
+              0.9015617978448629
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.06068584291960889,
+            "interval_95_percentile": [
+              -0.872953231258979,
+              1.0145263724418434
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": 0.3234422511266478,
+            "interval_95_percentile": [
+              -0.8764553341533836,
+              1.5247795775472668
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": 0.5054154587425065,
+            "interval_95_percentile": [
+              -0.7656494479364488,
+              1.666028126507016
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.04146871281503789,
+            "interval_95_percentile": [
+              -1.6826624289181678,
+              1.2901726692105042
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.11830415758932754,
+            "interval_95_percentile": [
+              -2.1768150923830327,
+              1.481277052401313
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": 0.004925407533167189,
+            "interval_95_percentile": [
+              -1.6879071862707216,
+              1.4138864807756362
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": 0.34645261336067235,
+            "interval_95_percentile": [
+              -1.8297003331174797,
+              1.89942218673703
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.16439802775209175,
+            "interval_95_percentile": [
+              -1.0853485409810042,
+              1.2324352244112244
+            ],
+            "bootstrap_sd": 0.6118256223786573,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.8333333333333334,
+            "mde_80pct_power_two_sided_5pct": 1.7131117426602405
+          },
+          "longer_run": {
+            "estimate": 0.1394041218463961,
+            "interval_95_percentile": [
+              -1.4299970454176918,
+              1.4231696244216345
+            ],
+            "bootstrap_sd": 0.7663544614747683,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": 0.036383331361609504,
+            "interval_95_percentile": [
+              -0.4786718399583818,
+              0.470305991001726
+            ],
+            "bootstrap_sd": 0.24788666199982423,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 5.555455092854627,
+          "df": 5,
+          "p_value": 0.3519033401630335,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "Y3": {
+        "label": "Major dwelling permissions per 1,000 stock",
+        "config": "Authority effects weighted by base-year dwelling stock",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.0012483875068638167,
+            "interval_95_percentile": [
+              -0.024331109383708513,
+              0.022236630500963528
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.022186622241515488,
+            "interval_95_percentile": [
+              -0.04420728066717679,
+              -0.00044701319009458787
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.013246209949524308,
+            "interval_95_percentile": [
+              -0.03362672823655555,
+              0.006094627131332528
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.001878009651845542,
+            "interval_95_percentile": [
+              -0.0187996255398935,
+              0.013060519759571529
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": 0.0027326595079890607,
+            "interval_95_percentile": [
+              -0.011884307594576366,
+              0.01757107472802407
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": 0.011912848567286966,
+            "interval_95_percentile": [
+              0.00020792305702949177,
+              0.02449717801554563
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.016198895384716406,
+            "interval_95_percentile": [
+              0.002835820093815601,
+              0.03366850195168665
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.027043929746674435,
+            "interval_95_percentile": [
+              0.008969856039485122,
+              0.04569381902210626
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.009666400097326876,
+            "interval_95_percentile": [
+              -0.009291510145154086,
+              0.032936379621705786
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": -0.00648777380034648,
+            "interval_95_percentile": [
+              -0.029771897554532637,
+              0.016181099379875635
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": -0.015159758892105125,
+            "interval_95_percentile": [
+              -0.043406155347177594,
+              0.012041837697260855
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": -0.0048645323741414535,
+            "interval_95_percentile": [
+              -0.03780361315251541,
+              0.028393350313816193
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": -0.00751654677001529,
+            "interval_95_percentile": [
+              -0.04857712738078602,
+              0.03155879708812717
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.012779825247688848,
+            "interval_95_percentile": [
+              -0.06088418193489767,
+              0.036845537145854194
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.014226353228617514,
+            "interval_95_percentile": [
+              -0.0682237820304945,
+              0.03741431840158727
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.000446953001232161,
+            "interval_95_percentile": [
+              -0.022616889841399652,
+              0.02496330067520458
+            ],
+            "bootstrap_sd": 0.012511390388629189,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.9833333333333333,
+            "mde_80pct_power_two_sided_5pct": 0.03503189308816172
+          },
+          "longer_run": {
+            "estimate": -0.010909403302513646,
+            "interval_95_percentile": [
+              -0.047678957701432954,
+              0.028888397031169438
+            ],
+            "bootstrap_sd": 0.019672716472386245,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.007165313968352019,
+            "interval_95_percentile": [
+              -0.0244052824003107,
+              0.008480381468679698
+            ],
+            "bootstrap_sd": 0.007885712601508612,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 8.68699864728997,
+          "df": 5,
+          "p_value": 0.12221910884054218,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      },
+      "P1": {
+        "label": "Refusal share, householder developments",
+        "config": "Authority effects weighted by base-year dwelling stock",
+        "group_time_cells": 189,
+        "events": {
+          "-8": {
+            "estimate": -0.0017113900404050117,
+            "interval_95_percentile": [
+              -0.009746536071227881,
+              0.006225481036903032
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "-7": {
+            "estimate": -0.0019248320279835046,
+            "interval_95_percentile": [
+              -0.008660283240383943,
+              0.005474032426162768
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "-6": {
+            "estimate": -0.005525000711359187,
+            "interval_95_percentile": [
+              -0.012288819141150988,
+              0.0009303854257075842
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "-5": {
+            "estimate": -0.0017238551433011685,
+            "interval_95_percentile": [
+              -0.006897998776626422,
+              0.0037049627574851636
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-4": {
+            "estimate": -0.0032237408129119722,
+            "interval_95_percentile": [
+              -0.0075373503109306145,
+              0.001627978902423629
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-2": {
+            "estimate": -0.0013358158265168426,
+            "interval_95_percentile": [
+              -0.00614840358661518,
+              0.003632379326160888
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 16
+          },
+          "-1": {
+            "estimate": 0.0016044264868927292,
+            "interval_95_percentile": [
+              -0.0038849337862135345,
+              0.007261732500285487
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 15
+          },
+          "0": {
+            "estimate": 0.000742325973269285,
+            "interval_95_percentile": [
+              -0.006333819683617867,
+              0.006938536434025742
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 14
+          },
+          "1": {
+            "estimate": 0.0031587349275411613,
+            "interval_95_percentile": [
+              -0.0044880370133950145,
+              0.012282433882054118
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 13
+          },
+          "2": {
+            "estimate": 0.0023857318719757263,
+            "interval_95_percentile": [
+              -0.0068818871308897935,
+              0.013380894463294537
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 12
+          },
+          "3": {
+            "estimate": 0.0034554396806385917,
+            "interval_95_percentile": [
+              -0.006018445414264772,
+              0.015222580770759284
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 11
+          },
+          "4": {
+            "estimate": 0.0012665149173503932,
+            "interval_95_percentile": [
+              -0.012266085165788454,
+              0.015515175850133314
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 10
+          },
+          "5": {
+            "estimate": 0.00021288468949231455,
+            "interval_95_percentile": [
+              -0.01658922305105724,
+              0.016714379173123583
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 9
+          },
+          "6": {
+            "estimate": -0.0038951948458124065,
+            "interval_95_percentile": [
+              -0.022504949682109403,
+              0.014201628705768953
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 8
+          },
+          "7": {
+            "estimate": -0.0072616903794618035,
+            "interval_95_percentile": [
+              -0.027769881586004096,
+              0.011622318896612164
+            ],
+            "bootstrap_draws_valid": 299,
+            "cohorts": 7
+          }
+        },
+        "summaries": {
+          "headline": {
+            "estimate": 0.0018702720100445787,
+            "interval_95_percentile": [
+              -0.0074201200281989385,
+              0.011358080061580041
+            ],
+            "bootstrap_sd": 0.005351246487704903,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "event_years_available": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "p_value_centered_bootstrap_two_sided": 0.7233333333333334,
+            "mde_80pct_power_two_sided_5pct": 0.014983490165573727
+          },
+          "longer_run": {
+            "estimate": -0.001244409187558582,
+            "interval_95_percentile": [
+              -0.016370731863576068,
+              0.013142149473683012
+            ],
+            "bootstrap_sd": 0.007929956391547118,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "event_years_available": [
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "average_pretrend": {
+            "estimate": -0.0028217637471921694,
+            "interval_95_percentile": [
+              -0.007841402271202308,
+              0.002386420655975997
+            ],
+            "bootstrap_sd": 0.0026402772473641464,
+            "bootstrap_draws_valid": 299,
+            "event_years_requested": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ],
+            "event_years_available": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4
+            ]
+          }
+        },
+        "pretrend_joint_test": {
+          "event_years": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4
+          ],
+          "wald_chi2": 6.024407997226429,
+          "df": 5,
+          "p_value": 0.30385115537180324,
+          "bootstrap_rows": 299
+        },
+        "not_interpretable_by_pretrend_rule": false
+      }
+    }
+  },
+  "evidence_assessment": {
+    "classification": "supports 11.1",
+    "reason": "At least one interpretable primary outcome is beneficial and significant after Holm correction, while P1 is reassuring under the stated operational rule.",
+    "y1_beneficial_holm_significant": true,
+    "y2_beneficial_holm_significant": false,
+    "p1_reassuring": true,
+    "y1_smallest_effect_of_interest": -0.03,
+    "y2_pre_adoption_mean": 8.057720244527275,
+    "y2_smallest_effect_of_interest": 0.8057720244527276,
+    "mde": {
+      "Y1": 0.03933026196478629,
+      "Y2": 1.4031990784116386
+    }
+  },
+  "robustness_notes": {
+    "covid_exclusion_identical_to_baseline": true,
+    "covid_exclusion_reason": "The minimum-ten-controls rule already removes every otherwise relevant group-time cell with 2020 or 2021 as base or comparison year."
+  },
+  "robustness_7_replacement_plan_dose": {
+    "status": "not estimable from supplied data",
+    "reason": "No second or replacement plan dates are present in units.csv or the other supplied files."
+  },
+  "ambiguities": [
+    {
+      "issue": "Exact no-covariate group-time estimating equation",
+      "choice": "Used the panel two-period DID: the cohort mean change from base to t minus the eligible-control mean change over the same two years, using complete cases for those two years."
+    },
+    {
+      "issue": "Meaning of the minimum 10 controls",
+      "choice": "Required at least 10 distinct eligible authorities with non-missing outcomes in both the base year and comparison year. The focal cohort is always excluded from its own control group, including in placebo years."
+    },
+    {
+      "issue": "Cohort-size weights with outcome missingness",
+      "choice": "Weighted each group-time cell by the number of cohort authorities actually contributing a two-period change, not the nominal cohort size."
+    },
+    {
+      "issue": "Bootstrap implementation",
+      "choice": "Used an ordinary authority-cluster bootstrap represented by multinomial authority multiplicities. Original cohort and cell eligibility were held fixed; means and aggregation weights were re-estimated in every draw."
+    },
+    {
+      "issue": "Bootstrap p-values for the two primary outcomes",
+      "choice": "Used two-sided centered bootstrap p-values, with a plus-one correction, then applied Holm's step-down correction to Y1 and Y2. Percentile intervals remain the specified unadjusted 95% intervals."
+    },
+    {
+      "issue": "Pre-trend joint test",
+      "choice": "Used a Wald test of the five aggregated event effects (-8 through -4) against zero, with covariance estimated from the cluster bootstrap and a chi-square reference distribution using the covariance rank."
+    },
+    {
+      "issue": "P1 sparse-decision rule",
+      "choice": "Applied the explicit fewer-than-three-decisions rule only to Y1. P1 is missing only when its denominator is zero or a required quarterly cell is missing."
+    },
+    {
+      "issue": "All-four-quarters rule with non-numeric cells",
+      "choice": "Required all four distinct calendar-quarter rows and all four numeric values for the numerator and denominator components used by an outcome."
+    },
+    {
+      "issue": "Nearest earlier dwelling stock",
+      "choice": "Used stock at 31 March of financial year t as directed by Amendment 1; if that cell was unavailable, used the nearest earlier non-missing stock for the same authority, as allowed by the original outcome definition."
+    },
+    {
+      "issue": "Within-region demeaning",
+      "choice": "Formed two regions (London/South East/East of England versus all other regions) and subtracted the unweighted available-authority mean separately for each financial year before estimating effects."
+    },
+    {
+      "issue": "Controls in the at-least-six-years-later robustness check",
+      "choice": "Required a control adoption year at least six years after the later of the comparison year and base year; never-treated authorities also qualify."
+    },
+    {
+      "issue": "No-anticipation robustness controls",
+      "choice": "Changed the base to g-1 and required controls to be untreated after the later of base and comparison years, with no additional clean-period gap."
+    },
+    {
+      "issue": "Post-NPPF adoption cutoff",
+      "choice": "Included treated cohorts whose exact first-adoption date is after 31 March 2012; earlier-treated authorities remain in the universe but can never qualify as not-yet-treated controls."
+    },
+    {
+      "issue": "Dwelling-stock weighting",
+      "choice": "Used the authority's stock in the cell's base year for treated and control means and for cohort aggregation, avoiding a post-treatment weight."
+    },
+    {
+      "issue": "Pre-adoption mean for the Y2 smallest effect of interest",
+      "choice": "Used the unweighted mean of all available treated-authority Y2 observations strictly before each authority's adoption year."
+    },
+    {
+      "issue": "Meaning of a P1 effect of similar size",
+      "choice": "Treated P1 as reassuring only when its headline interval includes zero and its point estimate is smaller than 3 percentage points in absolute value."
+    },
+    {
+      "issue": "Smallest effect the design could have detected",
+      "choice": "Reported the conventional two-sided 5% test, 80% power approximation (1.96 + 0.84) times the bootstrap standard deviation."
+    },
+    {
+      "issue": "Replacement-plan dose robustness check",
+      "choice": "Not estimated: the supplied files contain first-adoption dates only and no second/replacement-plan event dates."
+    }
+  ]
+}
