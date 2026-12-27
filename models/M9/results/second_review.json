@@ -38,23 +38,23 @@
  },
  "shared_figures": {
   "ES": [
-   "M\u00e1laga",
    "Marbella",
+   "M\u00e1laga",
    "Alicante/Alacant",
    "Elche/Elx",
-   "Oviedo",
-   "Gij\u00f3n"
+   "Gij\u00f3n",
+   "Oviedo"
   ],
   "KOR": [
-   "Jeonju",
    "Iksan",
-   "Wonju",
+   "Jeonju",
    "Chuncheon",
+   "Wonju",
    "Changwon",
    "Jinju",
+   "Gumi",
    "Gyeongsan",
-   "Pohang",
-   "Gumi"
+   "Pohang"
   ]
  },
  "shared_n": 15,

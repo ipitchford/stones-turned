@@ -12,4 +12,6 @@ In each comparison one number was changed on purpose by one part in ten thousand
 
 Four result files are published but are not written by these runs: `models/M10/results/pride_in_place.json`, `models/M2/results/m2.v1.json`, `models/M2/results/synth_validation.json` and `models/M4/results/sector_a1.json`. Times, software versions, text encodings and the fingerprints of input files are not compared.
 
-These are repeat runs by the project itself on one computer. The workflow in `.github/workflows` runs the standard check again on Linux. Nobody outside the project has reproduced the results.
+**On Linux.** The workflow in `.github/workflows` runs the standard check again on Ubuntu 24.04. Its first run gave every number as published but listed some cities with equal figures in another order (`models/M9/results/second_review.json`). The program now puts them in alphabetical order, and no number changed.
+
+These are repeat runs by the project itself. Nobody outside the project has reproduced the results.

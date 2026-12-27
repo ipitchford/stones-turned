@@ -14,5 +14,5 @@ for c in a['anchor2']['peers']:
     q=p[p.cc==c]; big=q[q.rk.between(2,9)]; sm=q[q['pop'].between(250e3,600e3)&(q.rk>9)]
     if len(sm)<3: continue
     g=np.exp(sm.lp.mean()+bp*(big.ls-sm.ls.mean())-big.lp)-1; v=big['prod']*big.emp.fillna(big['pop']*.47); z[c]=float(100*(g*v).sum()/v.sum())
-R['same_measure_elsewhere']=z; d=p.copy(); d['r']=d['prod'].round(2); s=d[d.duplicated(['cc','r'],keep=False)].sort_values('r'); R['shared_figures']={c:g.name.tolist() for c,g in s.groupby('cc')}; R['shared_n']=int(len(s))
+R['same_measure_elsewhere']=z; d=p.copy(); d['r']=d['prod'].round(2); s=d[d.duplicated(['cc','r'],keep=False)].sort_values(['r','name'],kind='stable'); R['shared_figures']={c:g.name.tolist() for c,g in s.groupby('cc')}; R['shared_n']=int(len(s))
 b=json.load(open('models/M9/results/part_b.json')); R['part_b_keys']=str(b['2023']['eight_v_london'])[:600]; print(json.dumps(R,indent=0)); json.dump(R,open('models/M9/results/second_review.json','w'),indent=1)
